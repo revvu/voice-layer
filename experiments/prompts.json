@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "notes": "Written before any run. 16 single everyday turns (the headline warm median is over these) and 2 four-turn conversations that test memory (scored for quality only). In a conversation, each turn's history carries that model's own earlier replies.",
+  "single": [
+    { "id": "s01-greeting", "kind": "greeting", "text": "Hey, good morning! How's it going?" },
+    { "id": "s02-fact", "kind": "fact", "text": "How far away is the moon, roughly?" },
+    { "id": "s03-advice", "kind": "advice", "text": "I keep waking up tired even after eight hours of sleep. Any idea what I should try?" },
+    { "id": "s04-opinion", "kind": "opinion", "text": "Do you think it's better to read a book before watching the movie?" },
+    { "id": "s05-story", "kind": "story", "text": "Tell me a very short story about a cat who learns to fly." },
+    { "id": "s06-why", "kind": "why", "text": "Why is the sky blue?" },
+    { "id": "s07-howto", "kind": "how-to", "text": "What's the quickest way to boil an egg so the yolk is still soft?" },
+    { "id": "s08-recommend", "kind": "recommendation", "text": "I want to pick up a new hobby this winter. What would you suggest?" },
+    { "id": "s09-explain", "kind": "explain", "text": "Can you explain what inflation is in simple words?" },
+    { "id": "s10-math", "kind": "arithmetic", "text": "If I save forty dollars a week, how much will I have after a year?" },
+    { "id": "s11-feeling", "kind": "feelings", "text": "I'm a bit nervous about a job interview tomorrow." },
+    { "id": "s12-joke", "kind": "humour", "text": "Tell me a joke." },
+    { "id": "s13-define", "kind": "definition", "text": "What does the word serendipity mean?" },
+    { "id": "s14-compare", "kind": "comparison", "text": "Which is healthier, coffee or tea?" },
+    { "id": "s15-plan", "kind": "planning", "text": "I have a free Saturday in the city. What should I do?" },
+    { "id": "s16-curious", "kind": "curiosity", "text": "What's something surprising about octopuses?" }
+  ],
+  "conversations": [
+    {
+      "id": "c01-name-chess",
+      "turns": [
+        { "id": "c01-t1", "text": "Hi there. My name is Sam and I really like chess." },
+        { "id": "c01-t2", "text": "What's a good opening for a beginner?" },
+        { "id": "c01-t3", "text": "Thanks. By the way, it's raining here today." },
+        { "id": "c01-t4", "text": "Quick check, what's my name, and what do I like?", "memory": true }
+      ]
+    },
+    {
+      "id": "c02-trip-dog",
+      "turns": [
+        { "id": "c02-t1", "text": "I'm planning a trip to Lisbon next month with my dog, Pepper." },
+        { "id": "c02-t2", "text": "What food should I try while I'm there?" },
+        { "id": "c02-t3", "text": "Sounds great. How warm will it be, do you think?" },
+        { "id": "c02-t4", "text": "Remind me, where am I going, and what's my dog called?", "memory": true }
+      ]
+    }
+  ]
+}

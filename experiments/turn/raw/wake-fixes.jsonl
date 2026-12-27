@@ -1,0 +1,476 @@
+{"fix": "B1", "mic": "airpods", "active": "brindle", "id": "z01", "to": null, "addressed": []}
+{"fix": "B1", "mic": "airpods", "active": "brindle", "id": "q01", "to": "brindle", "addressed": [0.93]}
+{"fix": "B1", "mic": "airpods", "active": "brindle", "id": "q02", "to": "brindle", "addressed": [0.85]}
+{"fix": "B1", "mic": "airpods", "active": "brindle", "id": "q03", "to": null, "addressed": [0.34]}
+{"fix": "B1", "mic": "airpods", "active": "brindle", "id": "n01", "to": "brindle", "addressed": [0.59]}
+{"fix": "B1", "mic": "airpods", "active": "brindle", "id": "n02", "to": "clock", "addressed": [0.93]}
+{"fix": "B1", "mic": "airpods", "active": "brindle", "id": "n03", "to": "brindle", "addressed": [0.92]}
+{"fix": "B1", "mic": "airpods", "active": "brindle", "id": "p01", "to": "brindle", "addressed": [0.57, 0.19, 0.12]}
+{"fix": "B1", "mic": "airpods", "active": "brindle", "id": "p02", "to": "brindle", "addressed": [0.65, 0.32, 0.21]}
+{"fix": "B1", "mic": "airpods", "active": "brindle", "id": "p03", "to": "brindle", "addressed": [0.84, 0.33]}
+{"fix": "B1", "mic": "airpods", "active": "brindle", "id": "p04", "to": null, "addressed": [0.19, 0.1]}
+{"fix": "B1", "mic": "airpods", "active": "brindle", "id": "s01", "to": null, "addressed": []}
+{"fix": "B1", "mic": "airpods", "active": "brindle", "id": "s02", "to": null, "addressed": []}
+{"fix": "B1", "mic": "airpods", "active": "brindle", "id": "x01", "to": null, "addressed": [0.25]}
+{"fix": "B1", "mic": "airpods", "active": "brindle", "id": "x02", "to": null, "addressed": [0.12]}
+{"fix": "B1", "mic": "airpods", "active": "brindle", "id": "x03", "to": null, "addressed": [0.05]}
+{"fix": "B1", "mic": "airpods", "active": "brindle", "id": "x04", "to": null, "addressed": [0.05]}
+{"fix": "B1", "mic": "airpods", "active": "brindle", "id": "b01", "to": "brindle", "addressed": [0.73]}
+{"fix": "B1", "mic": "airpods", "active": "brindle", "id": "b02", "to": "clock", "addressed": [0.85]}
+{"fix": "B1", "mic": "airpods", "active": "brindle", "id": "b03", "to": null, "addressed": []}
+{"fix": "B1", "mic": "airpods", "active": "clock", "id": "z01", "to": null, "addressed": []}
+{"fix": "B1", "mic": "airpods", "active": "clock", "id": "q01", "to": "clock", "addressed": [0.93]}
+{"fix": "B1", "mic": "airpods", "active": "clock", "id": "q02", "to": "clock", "addressed": [0.85]}
+{"fix": "B1", "mic": "airpods", "active": "clock", "id": "q03", "to": null, "addressed": [0.34]}
+{"fix": "B1", "mic": "airpods", "active": "clock", "id": "n01", "to": "clock", "addressed": [0.59]}
+{"fix": "B1", "mic": "airpods", "active": "clock", "id": "n02", "to": "clock", "addressed": [0.93]}
+{"fix": "B1", "mic": "airpods", "active": "clock", "id": "n03", "to": "clock", "addressed": [0.92]}
+{"fix": "B1", "mic": "airpods", "active": "clock", "id": "p01", "to": "clock", "addressed": [0.57, 0.19, 0.12]}
+{"fix": "B1", "mic": "airpods", "active": "clock", "id": "p02", "to": "clock", "addressed": [0.65, 0.32, 0.21]}
+{"fix": "B1", "mic": "airpods", "active": "clock", "id": "p03", "to": "clock", "addressed": [0.84, 0.33]}
+{"fix": "B1", "mic": "airpods", "active": "clock", "id": "p04", "to": null, "addressed": [0.19, 0.1]}
+{"fix": "B1", "mic": "airpods", "active": "clock", "id": "s01", "to": null, "addressed": []}
+{"fix": "B1", "mic": "airpods", "active": "clock", "id": "s02", "to": null, "addressed": []}
+{"fix": "B1", "mic": "airpods", "active": "clock", "id": "x01", "to": null, "addressed": [0.25]}
+{"fix": "B1", "mic": "airpods", "active": "clock", "id": "x02", "to": null, "addressed": [0.12]}
+{"fix": "B1", "mic": "airpods", "active": "clock", "id": "x03", "to": null, "addressed": [0.05]}
+{"fix": "B1", "mic": "airpods", "active": "clock", "id": "x04", "to": null, "addressed": [0.05]}
+{"fix": "B1", "mic": "airpods", "active": "clock", "id": "b01", "to": "clock", "addressed": [0.73]}
+{"fix": "B1", "mic": "airpods", "active": "clock", "id": "b02", "to": "clock", "addressed": [0.85]}
+{"fix": "B1", "mic": "airpods", "active": "clock", "id": "b03", "to": null, "addressed": []}
+{"fix": "A0", "engine": "parakeet", "mic": "airpods", "id": "z01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.116, "rescore_s": 0, "audio_s": 15.999}
+{"fix": "A0", "engine": "parakeet", "mic": "airpods", "id": "q01", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 6, "detected": [], "asr_s": 0.072, "rescore_s": 0, "audio_s": 5.759}
+{"fix": "A0", "engine": "parakeet", "mic": "airpods", "id": "q02", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 6, "detected": [], "asr_s": 0.0635, "rescore_s": 0, "audio_s": 5.247}
+{"fix": "A0", "engine": "parakeet", "mic": "airpods", "id": "q03", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 7, "detected": [], "asr_s": 0.0689, "rescore_s": 0, "audio_s": 7.871}
+{"fix": "A0", "engine": "parakeet", "mic": "airpods", "id": "n01", "name_first": "brindle", "name_anywhere": "brindle", "jev_gate": true, "words": 8, "detected": [], "asr_s": 0.0726, "rescore_s": 0, "audio_s": 4.991}
+{"fix": "A0", "engine": "parakeet", "mic": "airpods", "id": "n02", "name_first": "clock", "name_anywhere": "clock", "jev_gate": true, "words": 8, "detected": [], "asr_s": 0.0667, "rescore_s": 0, "audio_s": 4.607}
+{"fix": "A0", "engine": "parakeet", "mic": "airpods", "id": "n03", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 5, "detected": [], "asr_s": 0.0698, "rescore_s": 0, "audio_s": 4.543}
+{"fix": "A0", "engine": "parakeet", "mic": "airpods", "id": "p01", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 10, "detected": [], "asr_s": 0.0753, "rescore_s": 0, "audio_s": 9.471}
+{"fix": "A0", "engine": "parakeet", "mic": "airpods", "id": "p02", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 12, "detected": [], "asr_s": 0.0749, "rescore_s": 0, "audio_s": 9.599}
+{"fix": "A0", "engine": "parakeet", "mic": "airpods", "id": "p03", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 8, "detected": [], "asr_s": 0.0691, "rescore_s": 0, "audio_s": 6.591}
+{"fix": "A0", "engine": "parakeet", "mic": "airpods", "id": "p04", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 10, "detected": [], "asr_s": 0.0721, "rescore_s": 0, "audio_s": 11.775}
+{"fix": "A0", "engine": "parakeet", "mic": "airpods", "id": "s01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 1, "detected": [], "asr_s": 0.06, "rescore_s": 0, "audio_s": 2.879}
+{"fix": "A0", "engine": "parakeet", "mic": "airpods", "id": "s02", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 3, "detected": [], "asr_s": 0.0641, "rescore_s": 0, "audio_s": 2.751}
+{"fix": "A0", "engine": "parakeet", "mic": "airpods", "id": "x01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 9, "detected": [], "asr_s": 0.068, "rescore_s": 0, "audio_s": 4.223}
+{"fix": "A0", "engine": "parakeet", "mic": "airpods", "id": "x02", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 6, "detected": [], "asr_s": 0.0641, "rescore_s": 0, "audio_s": 2.943}
+{"fix": "A0", "engine": "parakeet", "mic": "airpods", "id": "x03", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 8, "detected": [], "asr_s": 0.0714, "rescore_s": 0, "audio_s": 6.271}
+{"fix": "A0", "engine": "parakeet", "mic": "airpods", "id": "x04", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 8, "detected": [], "asr_s": 0.0674, "rescore_s": 0, "audio_s": 5.247}
+{"fix": "A0", "engine": "parakeet", "mic": "airpods", "id": "b01", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 6, "detected": [], "asr_s": 0.068, "rescore_s": 0, "audio_s": 3.327}
+{"fix": "A0", "engine": "parakeet", "mic": "airpods", "id": "b02", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 4, "detected": [], "asr_s": 0.0622, "rescore_s": 0, "audio_s": 2.879}
+{"fix": "A0", "engine": "parakeet", "mic": "airpods", "id": "b03", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.0707, "rescore_s": 0, "audio_s": 9.471}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "airpods", "id": "z01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.1203, "rescore_s": 0.0, "audio_s": 15.999}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "airpods", "id": "q01", "name_first": "brindle", "name_anywhere": "brindle", "jev_gate": true, "words": 6, "detected": [], "asr_s": 0.0817, "rescore_s": 0.0476, "audio_s": 5.759}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "airpods", "id": "q02", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 6, "detected": [], "asr_s": 0.0659, "rescore_s": 0.0362, "audio_s": 5.247}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "airpods", "id": "q03", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 7, "detected": [], "asr_s": 0.0695, "rescore_s": 0.046, "audio_s": 7.871}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "airpods", "id": "n01", "name_first": "brindle", "name_anywhere": "brindle", "jev_gate": true, "words": 8, "detected": [], "asr_s": 0.0753, "rescore_s": 0.0359, "audio_s": 4.991}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "airpods", "id": "n02", "name_first": "clock", "name_anywhere": "clock", "jev_gate": true, "words": 8, "detected": ["clock"], "asr_s": 0.0685, "rescore_s": 0.0351, "audio_s": 4.607}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "airpods", "id": "n03", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 5, "detected": ["brindle"], "asr_s": 0.0702, "rescore_s": 0.0344, "audio_s": 4.543}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "airpods", "id": "p01", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 10, "detected": [], "asr_s": 0.0753, "rescore_s": 0.0511, "audio_s": 9.471}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "airpods", "id": "p02", "name_first": null, "name_anywhere": "clock", "jev_gate": true, "words": 12, "detected": ["clock"], "asr_s": 0.0742, "rescore_s": 0.0529, "audio_s": 9.599}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "airpods", "id": "p03", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 8, "detected": [], "asr_s": 0.068, "rescore_s": 0.0403, "audio_s": 6.591}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "airpods", "id": "p04", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 10, "detected": [], "asr_s": 0.0731, "rescore_s": 0.0583, "audio_s": 11.775}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "airpods", "id": "s01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 1, "detected": [], "asr_s": 0.061, "rescore_s": 0.0279, "audio_s": 2.879}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "airpods", "id": "s02", "name_first": null, "name_anywhere": "clock", "jev_gate": false, "words": 3, "detected": [], "asr_s": 0.0628, "rescore_s": 0.0288, "audio_s": 2.751}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "airpods", "id": "x01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 9, "detected": [], "asr_s": 0.0668, "rescore_s": 0.0336, "audio_s": 4.223}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "airpods", "id": "x02", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 6, "detected": [], "asr_s": 0.0639, "rescore_s": 0.0297, "audio_s": 2.943}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "airpods", "id": "x03", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 8, "detected": ["brindle", "clock"], "asr_s": 0.0735, "rescore_s": 0.0399, "audio_s": 6.271}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "airpods", "id": "x04", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 8, "detected": [], "asr_s": 0.0684, "rescore_s": 0.0362, "audio_s": 5.247}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "airpods", "id": "b01", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 6, "detected": [], "asr_s": 0.0682, "rescore_s": 0.0297, "audio_s": 3.327}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "airpods", "id": "b02", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 4, "detected": [], "asr_s": 0.0615, "rescore_s": 0.0288, "audio_s": 2.879}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "airpods", "id": "b03", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.0639, "rescore_s": 0.0, "audio_s": 9.471}
+{"fix": "A2-plain", "engine": "apple", "mic": "airpods", "id": "z01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.2243, "rescore_s": 0, "audio_s": 15.999}
+{"fix": "A2-plain", "engine": "apple", "mic": "airpods", "id": "q01", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 6, "detected": [], "asr_s": 0.1304, "rescore_s": 0, "audio_s": 5.759}
+{"fix": "A2-plain", "engine": "apple", "mic": "airpods", "id": "q02", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 6, "detected": [], "asr_s": 0.1155, "rescore_s": 0, "audio_s": 5.247}
+{"fix": "A2-plain", "engine": "apple", "mic": "airpods", "id": "q03", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 6, "detected": [], "asr_s": 0.1379, "rescore_s": 0, "audio_s": 7.871}
+{"fix": "A2-plain", "engine": "apple", "mic": "airpods", "id": "n01", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 6, "detected": [], "asr_s": 0.1294, "rescore_s": 0, "audio_s": 4.991}
+{"fix": "A2-plain", "engine": "apple", "mic": "airpods", "id": "n02", "name_first": "clock", "name_anywhere": "clock", "jev_gate": true, "words": 8, "detected": [], "asr_s": 0.1309, "rescore_s": 0, "audio_s": 4.607}
+{"fix": "A2-plain", "engine": "apple", "mic": "airpods", "id": "n03", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 5, "detected": [], "asr_s": 0.1216, "rescore_s": 0, "audio_s": 4.543}
+{"fix": "A2-plain", "engine": "apple", "mic": "airpods", "id": "p01", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 9, "detected": [], "asr_s": 0.1698, "rescore_s": 0, "audio_s": 9.471}
+{"fix": "A2-plain", "engine": "apple", "mic": "airpods", "id": "p02", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 11, "detected": [], "asr_s": 0.1938, "rescore_s": 0, "audio_s": 9.599}
+{"fix": "A2-plain", "engine": "apple", "mic": "airpods", "id": "p03", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 8, "detected": [], "asr_s": 0.1417, "rescore_s": 0, "audio_s": 6.591}
+{"fix": "A2-plain", "engine": "apple", "mic": "airpods", "id": "p04", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 10, "detected": [], "asr_s": 0.1897, "rescore_s": 0, "audio_s": 11.775}
+{"fix": "A2-plain", "engine": "apple", "mic": "airpods", "id": "s01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 1, "detected": [], "asr_s": 0.0923, "rescore_s": 0, "audio_s": 2.879}
+{"fix": "A2-plain", "engine": "apple", "mic": "airpods", "id": "s02", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 3, "detected": [], "asr_s": 0.0967, "rescore_s": 0, "audio_s": 2.751}
+{"fix": "A2-plain", "engine": "apple", "mic": "airpods", "id": "x01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 9, "detected": [], "asr_s": 0.1313, "rescore_s": 0, "audio_s": 4.223}
+{"fix": "A2-plain", "engine": "apple", "mic": "airpods", "id": "x02", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 6, "detected": [], "asr_s": 0.1058, "rescore_s": 0, "audio_s": 2.943}
+{"fix": "A2-plain", "engine": "apple", "mic": "airpods", "id": "x03", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 8, "detected": [], "asr_s": 0.1484, "rescore_s": 0, "audio_s": 6.271}
+{"fix": "A2-plain", "engine": "apple", "mic": "airpods", "id": "x04", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 9, "detected": [], "asr_s": 0.1459, "rescore_s": 0, "audio_s": 5.247}
+{"fix": "A2-plain", "engine": "apple", "mic": "airpods", "id": "b01", "name_first": "brindle", "name_anywhere": "brindle", "jev_gate": true, "words": 4, "detected": [], "asr_s": 0.1186, "rescore_s": 0, "audio_s": 3.327}
+{"fix": "A2-plain", "engine": "apple", "mic": "airpods", "id": "b02", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 4, "detected": [], "asr_s": 0.0988, "rescore_s": 0, "audio_s": 2.879}
+{"fix": "A2-plain", "engine": "apple", "mic": "airpods", "id": "b03", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.1203, "rescore_s": 0, "audio_s": 9.471}
+{"fix": "A2", "engine": "apple-context", "mic": "airpods", "id": "z01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.2208, "rescore_s": 0, "audio_s": 15.999}
+{"fix": "A2", "engine": "apple-context", "mic": "airpods", "id": "q01", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 6, "detected": [], "asr_s": 0.1299, "rescore_s": 0, "audio_s": 5.759}
+{"fix": "A2", "engine": "apple-context", "mic": "airpods", "id": "q02", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 6, "detected": [], "asr_s": 0.114, "rescore_s": 0, "audio_s": 5.247}
+{"fix": "A2", "engine": "apple-context", "mic": "airpods", "id": "q03", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 6, "detected": [], "asr_s": 0.1389, "rescore_s": 0, "audio_s": 7.871}
+{"fix": "A2", "engine": "apple-context", "mic": "airpods", "id": "n01", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 6, "detected": [], "asr_s": 0.1258, "rescore_s": 0, "audio_s": 4.991}
+{"fix": "A2", "engine": "apple-context", "mic": "airpods", "id": "n02", "name_first": "clock", "name_anywhere": "clock", "jev_gate": true, "words": 8, "detected": [], "asr_s": 0.1319, "rescore_s": 0, "audio_s": 4.607}
+{"fix": "A2", "engine": "apple-context", "mic": "airpods", "id": "n03", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 5, "detected": [], "asr_s": 0.1211, "rescore_s": 0, "audio_s": 4.543}
+{"fix": "A2", "engine": "apple-context", "mic": "airpods", "id": "p01", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 9, "detected": [], "asr_s": 0.1593, "rescore_s": 0, "audio_s": 9.471}
+{"fix": "A2", "engine": "apple-context", "mic": "airpods", "id": "p02", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 11, "detected": [], "asr_s": 0.1933, "rescore_s": 0, "audio_s": 9.599}
+{"fix": "A2", "engine": "apple-context", "mic": "airpods", "id": "p03", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 8, "detected": [], "asr_s": 0.1468, "rescore_s": 0, "audio_s": 6.591}
+{"fix": "A2", "engine": "apple-context", "mic": "airpods", "id": "p04", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 10, "detected": [], "asr_s": 0.1843, "rescore_s": 0, "audio_s": 11.775}
+{"fix": "A2", "engine": "apple-context", "mic": "airpods", "id": "s01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 1, "detected": [], "asr_s": 0.0897, "rescore_s": 0, "audio_s": 2.879}
+{"fix": "A2", "engine": "apple-context", "mic": "airpods", "id": "s02", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 3, "detected": [], "asr_s": 0.0945, "rescore_s": 0, "audio_s": 2.751}
+{"fix": "A2", "engine": "apple-context", "mic": "airpods", "id": "x01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 9, "detected": [], "asr_s": 0.1276, "rescore_s": 0, "audio_s": 4.223}
+{"fix": "A2", "engine": "apple-context", "mic": "airpods", "id": "x02", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 6, "detected": [], "asr_s": 0.1036, "rescore_s": 0, "audio_s": 2.943}
+{"fix": "A2", "engine": "apple-context", "mic": "airpods", "id": "x03", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 8, "detected": [], "asr_s": 0.1461, "rescore_s": 0, "audio_s": 6.271}
+{"fix": "A2", "engine": "apple-context", "mic": "airpods", "id": "x04", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 9, "detected": [], "asr_s": 0.1455, "rescore_s": 0, "audio_s": 5.247}
+{"fix": "A2", "engine": "apple-context", "mic": "airpods", "id": "b01", "name_first": "brindle", "name_anywhere": "brindle", "jev_gate": true, "words": 4, "detected": [], "asr_s": 0.1132, "rescore_s": 0, "audio_s": 3.327}
+{"fix": "A2", "engine": "apple-context", "mic": "airpods", "id": "b02", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 4, "detected": [], "asr_s": 0.0976, "rescore_s": 0, "audio_s": 2.879}
+{"fix": "A2", "engine": "apple-context", "mic": "airpods", "id": "b03", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.1219, "rescore_s": 0, "audio_s": 9.471}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "airpods", "id": "z01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 1.7199, "rescore_s": 0, "audio_s": 15.999}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "airpods", "id": "q01", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 0, "detected": [], "asr_s": 0.4641, "rescore_s": 0, "audio_s": 5.759}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "airpods", "id": "q02", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 0, "detected": [], "asr_s": 0.2267, "rescore_s": 0, "audio_s": 5.247}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "airpods", "id": "q03", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.8433, "rescore_s": 0, "audio_s": 7.871}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "airpods", "id": "n01", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 0, "detected": [], "asr_s": 0.345, "rescore_s": 0, "audio_s": 4.991}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "airpods", "id": "n02", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 0, "detected": [], "asr_s": 0.2226, "rescore_s": 0, "audio_s": 4.607}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "airpods", "id": "n03", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 0, "detected": [], "asr_s": 0.2073, "rescore_s": 0, "audio_s": 4.543}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "airpods", "id": "p01", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 0, "detected": [], "asr_s": 0.3564, "rescore_s": 0, "audio_s": 9.471}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "airpods", "id": "p02", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 0, "detected": [], "asr_s": 0.382, "rescore_s": 0, "audio_s": 9.599}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "airpods", "id": "p03", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 0, "detected": [], "asr_s": 0.2615, "rescore_s": 0, "audio_s": 6.591}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "airpods", "id": "p04", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.3661, "rescore_s": 0, "audio_s": 11.775}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "airpods", "id": "s01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.1658, "rescore_s": 0, "audio_s": 2.879}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "airpods", "id": "s02", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.1673, "rescore_s": 0, "audio_s": 2.751}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "airpods", "id": "x01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.2495, "rescore_s": 0, "audio_s": 4.223}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "airpods", "id": "x02", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.1882, "rescore_s": 0, "audio_s": 2.943}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "airpods", "id": "x03", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.2973, "rescore_s": 0, "audio_s": 6.271}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "airpods", "id": "x04", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.2287, "rescore_s": 0, "audio_s": 5.247}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "airpods", "id": "b01", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 0, "detected": [], "asr_s": 0.2194, "rescore_s": 0, "audio_s": 3.327}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "airpods", "id": "b02", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 0, "detected": [], "asr_s": 0.1717, "rescore_s": 0, "audio_s": 2.879}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "airpods", "id": "b03", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.2996, "rescore_s": 0, "audio_s": 9.471}
+{"fix": "combined", "mic": "airpods", "active": "brindle", "id": "z01", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "airpods", "active": "brindle", "id": "q01", "to": "brindle", "by": "name"}
+{"fix": "combined", "mic": "airpods", "active": "brindle", "id": "q02", "to": "brindle", "by": "B1"}
+{"fix": "combined", "mic": "airpods", "active": "brindle", "id": "q03", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "airpods", "active": "brindle", "id": "n01", "to": "brindle", "by": "name"}
+{"fix": "combined", "mic": "airpods", "active": "brindle", "id": "n02", "to": "clock", "by": "name"}
+{"fix": "combined", "mic": "airpods", "active": "brindle", "id": "n03", "to": "brindle", "by": "B1"}
+{"fix": "combined", "mic": "airpods", "active": "brindle", "id": "p01", "to": "brindle", "by": "B1"}
+{"fix": "combined", "mic": "airpods", "active": "brindle", "id": "p02", "to": "brindle", "by": "B1"}
+{"fix": "combined", "mic": "airpods", "active": "brindle", "id": "p03", "to": "brindle", "by": "B1"}
+{"fix": "combined", "mic": "airpods", "active": "brindle", "id": "p04", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "airpods", "active": "brindle", "id": "s01", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "airpods", "active": "brindle", "id": "s02", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "airpods", "active": "brindle", "id": "x01", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "airpods", "active": "brindle", "id": "x02", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "airpods", "active": "brindle", "id": "x03", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "airpods", "active": "brindle", "id": "x04", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "airpods", "active": "brindle", "id": "b01", "to": "brindle", "by": "B1"}
+{"fix": "combined", "mic": "airpods", "active": "brindle", "id": "b02", "to": "clock", "by": "B1"}
+{"fix": "combined", "mic": "airpods", "active": "brindle", "id": "b03", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "airpods", "active": "clock", "id": "z01", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "airpods", "active": "clock", "id": "q01", "to": "brindle", "by": "name"}
+{"fix": "combined", "mic": "airpods", "active": "clock", "id": "q02", "to": "clock", "by": "B1"}
+{"fix": "combined", "mic": "airpods", "active": "clock", "id": "q03", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "airpods", "active": "clock", "id": "n01", "to": "brindle", "by": "name"}
+{"fix": "combined", "mic": "airpods", "active": "clock", "id": "n02", "to": "clock", "by": "name"}
+{"fix": "combined", "mic": "airpods", "active": "clock", "id": "n03", "to": "clock", "by": "B1"}
+{"fix": "combined", "mic": "airpods", "active": "clock", "id": "p01", "to": "clock", "by": "B1"}
+{"fix": "combined", "mic": "airpods", "active": "clock", "id": "p02", "to": "clock", "by": "B1"}
+{"fix": "combined", "mic": "airpods", "active": "clock", "id": "p03", "to": "clock", "by": "B1"}
+{"fix": "combined", "mic": "airpods", "active": "clock", "id": "p04", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "airpods", "active": "clock", "id": "s01", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "airpods", "active": "clock", "id": "s02", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "airpods", "active": "clock", "id": "x01", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "airpods", "active": "clock", "id": "x02", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "airpods", "active": "clock", "id": "x03", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "airpods", "active": "clock", "id": "x04", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "airpods", "active": "clock", "id": "b01", "to": "clock", "by": "B1"}
+{"fix": "combined", "mic": "airpods", "active": "clock", "id": "b02", "to": "clock", "by": "B1"}
+{"fix": "combined", "mic": "airpods", "active": "clock", "id": "b03", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "brindle", "id": "z01", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "brindle", "id": "q01", "to": "brindle", "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "brindle", "id": "q02", "to": "brindle", "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "brindle", "id": "q03", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "brindle", "id": "n01", "to": "brindle", "by": "name"}
+{"fix": "combined-plain", "mic": "airpods", "active": "brindle", "id": "n02", "to": "clock", "by": "name"}
+{"fix": "combined-plain", "mic": "airpods", "active": "brindle", "id": "n03", "to": "brindle", "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "brindle", "id": "p01", "to": "brindle", "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "brindle", "id": "p02", "to": "brindle", "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "brindle", "id": "p03", "to": "brindle", "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "brindle", "id": "p04", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "brindle", "id": "s01", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "brindle", "id": "s02", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "brindle", "id": "x01", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "brindle", "id": "x02", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "brindle", "id": "x03", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "brindle", "id": "x04", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "brindle", "id": "b01", "to": "brindle", "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "brindle", "id": "b02", "to": "clock", "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "brindle", "id": "b03", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "clock", "id": "z01", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "clock", "id": "q01", "to": "clock", "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "clock", "id": "q02", "to": "clock", "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "clock", "id": "q03", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "clock", "id": "n01", "to": "brindle", "by": "name"}
+{"fix": "combined-plain", "mic": "airpods", "active": "clock", "id": "n02", "to": "clock", "by": "name"}
+{"fix": "combined-plain", "mic": "airpods", "active": "clock", "id": "n03", "to": "clock", "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "clock", "id": "p01", "to": "clock", "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "clock", "id": "p02", "to": "clock", "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "clock", "id": "p03", "to": "clock", "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "clock", "id": "p04", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "clock", "id": "s01", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "clock", "id": "s02", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "clock", "id": "x01", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "clock", "id": "x02", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "clock", "id": "x03", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "clock", "id": "x04", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "clock", "id": "b01", "to": "clock", "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "clock", "id": "b02", "to": "clock", "by": "B1"}
+{"fix": "combined-plain", "mic": "airpods", "active": "clock", "id": "b03", "to": null, "by": "B1"}
+{"fix": "B1", "mic": "laptop", "active": "brindle", "id": "z01", "to": null, "addressed": []}
+{"fix": "B1", "mic": "laptop", "active": "brindle", "id": "q01", "to": "brindle", "addressed": [0.92]}
+{"fix": "B1", "mic": "laptop", "active": "brindle", "id": "q02", "to": "brindle", "addressed": [0.9]}
+{"fix": "B1", "mic": "laptop", "active": "brindle", "id": "q03", "to": null, "addressed": [0.14]}
+{"fix": "B1", "mic": "laptop", "active": "brindle", "id": "n01", "to": null, "addressed": [0.24]}
+{"fix": "B1", "mic": "laptop", "active": "brindle", "id": "n02", "to": "clock", "addressed": [0.88]}
+{"fix": "B1", "mic": "laptop", "active": "brindle", "id": "n03", "to": "brindle", "addressed": [0.92]}
+{"fix": "B1", "mic": "laptop", "active": "brindle", "id": "p01", "to": null, "addressed": [0.28]}
+{"fix": "B1", "mic": "laptop", "active": "brindle", "id": "p02", "to": "brindle", "addressed": [0.67, 0.33]}
+{"fix": "B1", "mic": "laptop", "active": "brindle", "id": "p03", "to": "brindle", "addressed": [0.82]}
+{"fix": "B1", "mic": "laptop", "active": "brindle", "id": "p04", "to": null, "addressed": []}
+{"fix": "B1", "mic": "laptop", "active": "brindle", "id": "s01", "to": null, "addressed": []}
+{"fix": "B1", "mic": "laptop", "active": "brindle", "id": "s02", "to": null, "addressed": []}
+{"fix": "B1", "mic": "laptop", "active": "brindle", "id": "x01", "to": null, "addressed": [0.1]}
+{"fix": "B1", "mic": "laptop", "active": "brindle", "id": "x02", "to": null, "addressed": []}
+{"fix": "B1", "mic": "laptop", "active": "brindle", "id": "x03", "to": null, "addressed": [0.05]}
+{"fix": "B1", "mic": "laptop", "active": "brindle", "id": "x04", "to": null, "addressed": []}
+{"fix": "B1", "mic": "laptop", "active": "brindle", "id": "b01", "to": null, "addressed": [0.44]}
+{"fix": "B1", "mic": "laptop", "active": "brindle", "id": "b02", "to": null, "addressed": [0.25]}
+{"fix": "B1", "mic": "laptop", "active": "brindle", "id": "b03", "to": null, "addressed": [0.15]}
+{"fix": "B1", "mic": "laptop", "active": "clock", "id": "z01", "to": null, "addressed": []}
+{"fix": "B1", "mic": "laptop", "active": "clock", "id": "q01", "to": "clock", "addressed": [0.92]}
+{"fix": "B1", "mic": "laptop", "active": "clock", "id": "q02", "to": "clock", "addressed": [0.9]}
+{"fix": "B1", "mic": "laptop", "active": "clock", "id": "q03", "to": null, "addressed": [0.14]}
+{"fix": "B1", "mic": "laptop", "active": "clock", "id": "n01", "to": null, "addressed": [0.24]}
+{"fix": "B1", "mic": "laptop", "active": "clock", "id": "n02", "to": "clock", "addressed": [0.88]}
+{"fix": "B1", "mic": "laptop", "active": "clock", "id": "n03", "to": "clock", "addressed": [0.92]}
+{"fix": "B1", "mic": "laptop", "active": "clock", "id": "p01", "to": null, "addressed": [0.28]}
+{"fix": "B1", "mic": "laptop", "active": "clock", "id": "p02", "to": "clock", "addressed": [0.67, 0.33]}
+{"fix": "B1", "mic": "laptop", "active": "clock", "id": "p03", "to": "clock", "addressed": [0.82]}
+{"fix": "B1", "mic": "laptop", "active": "clock", "id": "p04", "to": null, "addressed": []}
+{"fix": "B1", "mic": "laptop", "active": "clock", "id": "s01", "to": null, "addressed": []}
+{"fix": "B1", "mic": "laptop", "active": "clock", "id": "s02", "to": null, "addressed": []}
+{"fix": "B1", "mic": "laptop", "active": "clock", "id": "x01", "to": null, "addressed": [0.1]}
+{"fix": "B1", "mic": "laptop", "active": "clock", "id": "x02", "to": null, "addressed": []}
+{"fix": "B1", "mic": "laptop", "active": "clock", "id": "x03", "to": null, "addressed": [0.05]}
+{"fix": "B1", "mic": "laptop", "active": "clock", "id": "x04", "to": null, "addressed": []}
+{"fix": "B1", "mic": "laptop", "active": "clock", "id": "b01", "to": null, "addressed": [0.44]}
+{"fix": "B1", "mic": "laptop", "active": "clock", "id": "b02", "to": null, "addressed": [0.25]}
+{"fix": "B1", "mic": "laptop", "active": "clock", "id": "b03", "to": null, "addressed": [0.15]}
+{"fix": "A0", "engine": "parakeet", "mic": "laptop", "id": "z01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.0683, "rescore_s": 0, "audio_s": 11.903}
+{"fix": "A0", "engine": "parakeet", "mic": "laptop", "id": "q01", "name_first": "brindle", "name_anywhere": "brindle", "jev_gate": true, "words": 6, "detected": [], "asr_s": 0.072, "rescore_s": 0, "audio_s": 4.095}
+{"fix": "A0", "engine": "parakeet", "mic": "laptop", "id": "q02", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 6, "detected": [], "asr_s": 0.0634, "rescore_s": 0, "audio_s": 3.903}
+{"fix": "A0", "engine": "parakeet", "mic": "laptop", "id": "q03", "name_first": "brindle", "name_anywhere": "brindle", "jev_gate": false, "words": 4, "detected": [], "asr_s": 0.0679, "rescore_s": 0, "audio_s": 4.223}
+{"fix": "A0", "engine": "parakeet", "mic": "laptop", "id": "n01", "name_first": "brindle", "name_anywhere": "brindle", "jev_gate": false, "words": 6, "detected": [], "asr_s": 0.0727, "rescore_s": 0, "audio_s": 3.839}
+{"fix": "A0", "engine": "parakeet", "mic": "laptop", "id": "n02", "name_first": "clock", "name_anywhere": "clock", "jev_gate": true, "words": 8, "detected": [], "asr_s": 0.0666, "rescore_s": 0, "audio_s": 3.775}
+{"fix": "A0", "engine": "parakeet", "mic": "laptop", "id": "n03", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 5, "detected": [], "asr_s": 0.0681, "rescore_s": 0, "audio_s": 3.135}
+{"fix": "A0", "engine": "parakeet", "mic": "laptop", "id": "p01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 9, "detected": [], "asr_s": 0.0741, "rescore_s": 0, "audio_s": 8.447}
+{"fix": "A0", "engine": "parakeet", "mic": "laptop", "id": "p02", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 12, "detected": [], "asr_s": 0.0723, "rescore_s": 0, "audio_s": 6.655}
+{"fix": "A0", "engine": "parakeet", "mic": "laptop", "id": "p03", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 8, "detected": [], "asr_s": 0.0673, "rescore_s": 0, "audio_s": 6.783}
+{"fix": "A0", "engine": "parakeet", "mic": "laptop", "id": "p04", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 9, "detected": [], "asr_s": 0.071, "rescore_s": 0, "audio_s": 6.911}
+{"fix": "A0", "engine": "parakeet", "mic": "laptop", "id": "s01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.0575, "rescore_s": 0, "audio_s": 2.047}
+{"fix": "A0", "engine": "parakeet", "mic": "laptop", "id": "s02", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 4, "detected": [], "asr_s": 0.0659, "rescore_s": 0, "audio_s": 2.559}
+{"fix": "A0", "engine": "parakeet", "mic": "laptop", "id": "x01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 9, "detected": [], "asr_s": 0.0668, "rescore_s": 0, "audio_s": 3.327}
+{"fix": "A0", "engine": "parakeet", "mic": "laptop", "id": "x02", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 6, "detected": [], "asr_s": 0.065, "rescore_s": 0, "audio_s": 2.751}
+{"fix": "A0", "engine": "parakeet", "mic": "laptop", "id": "x03", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 9, "detected": [], "asr_s": 0.0782, "rescore_s": 0, "audio_s": 4.735}
+{"fix": "A0", "engine": "parakeet", "mic": "laptop", "id": "x04", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 9, "detected": [], "asr_s": 0.0719, "rescore_s": 0, "audio_s": 3.711}
+{"fix": "A0", "engine": "parakeet", "mic": "laptop", "id": "b01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 22, "detected": [], "asr_s": 0.183, "rescore_s": 0, "audio_s": 19.455}
+{"fix": "A0", "engine": "parakeet", "mic": "laptop", "id": "b02", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 7, "detected": [], "asr_s": 0.0731, "rescore_s": 0, "audio_s": 2.367}
+{"fix": "A0", "engine": "parakeet", "mic": "laptop", "id": "b03", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 12, "detected": [], "asr_s": 0.0822, "rescore_s": 0, "audio_s": 7.423}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "laptop", "id": "z01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.0683, "rescore_s": 0.0, "audio_s": 11.903}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "laptop", "id": "q01", "name_first": "brindle", "name_anywhere": "brindle", "jev_gate": true, "words": 6, "detected": ["brindle"], "asr_s": 0.0731, "rescore_s": 0.035, "audio_s": 4.095}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "laptop", "id": "q02", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 6, "detected": [], "asr_s": 0.0638, "rescore_s": 0.032, "audio_s": 3.903}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "laptop", "id": "q03", "name_first": "brindle", "name_anywhere": "brindle", "jev_gate": false, "words": 4, "detected": ["brindle"], "asr_s": 0.0684, "rescore_s": 0.034, "audio_s": 4.223}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "laptop", "id": "n01", "name_first": "brindle", "name_anywhere": "brindle", "jev_gate": false, "words": 6, "detected": ["brindle"], "asr_s": 0.0714, "rescore_s": 0.0313, "audio_s": 3.839}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "laptop", "id": "n02", "name_first": "clock", "name_anywhere": "clock", "jev_gate": true, "words": 8, "detected": ["clock"], "asr_s": 0.0673, "rescore_s": 0.0326, "audio_s": 3.775}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "laptop", "id": "n03", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 5, "detected": [], "asr_s": 0.0678, "rescore_s": 0.029, "audio_s": 3.135}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "laptop", "id": "p01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 9, "detected": [], "asr_s": 0.0721, "rescore_s": 0.0478, "audio_s": 8.447}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "laptop", "id": "p02", "name_first": null, "name_anywhere": "clock", "jev_gate": true, "words": 12, "detected": [], "asr_s": 0.0728, "rescore_s": 0.042, "audio_s": 6.655}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "laptop", "id": "p03", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 8, "detected": [], "asr_s": 0.0685, "rescore_s": 0.0429, "audio_s": 6.783}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "laptop", "id": "p04", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 9, "detected": [], "asr_s": 0.071, "rescore_s": 0.0426, "audio_s": 6.911}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "laptop", "id": "s01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.0571, "rescore_s": 0.0, "audio_s": 2.047}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "laptop", "id": "s02", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 4, "detected": [], "asr_s": 0.0637, "rescore_s": 0.0267, "audio_s": 2.559}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "laptop", "id": "x01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 9, "detected": [], "asr_s": 0.0663, "rescore_s": 0.0301, "audio_s": 3.327}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "laptop", "id": "x02", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 6, "detected": ["brindle"], "asr_s": 0.0642, "rescore_s": 0.0292, "audio_s": 2.751}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "laptop", "id": "x03", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 9, "detected": ["brindle"], "asr_s": 0.0703, "rescore_s": 0.0347, "audio_s": 4.735}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "laptop", "id": "x04", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 9, "detected": [], "asr_s": 0.0687, "rescore_s": 0.0314, "audio_s": 3.711}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "laptop", "id": "b01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 22, "detected": ["brindle"], "asr_s": 0.1772, "rescore_s": 0.1212, "audio_s": 19.455}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "laptop", "id": "b02", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 7, "detected": [], "asr_s": 0.0629, "rescore_s": 0.0272, "audio_s": 2.367}
+{"fix": "A1", "engine": "parakeet-vocab", "mic": "laptop", "id": "b03", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 12, "detected": [], "asr_s": 0.0816, "rescore_s": 0.045, "audio_s": 7.423}
+{"fix": "A2-plain", "engine": "apple", "mic": "laptop", "id": "z01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.2047, "rescore_s": 0, "audio_s": 11.903}
+{"fix": "A2-plain", "engine": "apple", "mic": "laptop", "id": "q01", "name_first": "brindle", "name_anywhere": "brindle", "jev_gate": true, "words": 6, "detected": [], "asr_s": 0.1217, "rescore_s": 0, "audio_s": 4.095}
+{"fix": "A2-plain", "engine": "apple", "mic": "laptop", "id": "q02", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 6, "detected": [], "asr_s": 0.1157, "rescore_s": 0, "audio_s": 3.903}
+{"fix": "A2-plain", "engine": "apple", "mic": "laptop", "id": "q03", "name_first": "brindle", "name_anywhere": "brindle", "jev_gate": false, "words": 5, "detected": [], "asr_s": 0.128, "rescore_s": 0, "audio_s": 4.223}
+{"fix": "A2-plain", "engine": "apple", "mic": "laptop", "id": "n01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 8, "detected": [], "asr_s": 0.1242, "rescore_s": 0, "audio_s": 3.839}
+{"fix": "A2-plain", "engine": "apple", "mic": "laptop", "id": "n02", "name_first": "clock", "name_anywhere": "clock", "jev_gate": true, "words": 8, "detected": [], "asr_s": 0.1267, "rescore_s": 0, "audio_s": 3.775}
+{"fix": "A2-plain", "engine": "apple", "mic": "laptop", "id": "n03", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 5, "detected": [], "asr_s": 0.1105, "rescore_s": 0, "audio_s": 3.135}
+{"fix": "A2-plain", "engine": "apple", "mic": "laptop", "id": "p01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 9, "detected": [], "asr_s": 0.1658, "rescore_s": 0, "audio_s": 8.447}
+{"fix": "A2-plain", "engine": "apple", "mic": "laptop", "id": "p02", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 12, "detected": [], "asr_s": 0.1717, "rescore_s": 0, "audio_s": 6.655}
+{"fix": "A2-plain", "engine": "apple", "mic": "laptop", "id": "p03", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 8, "detected": [], "asr_s": 0.1405, "rescore_s": 0, "audio_s": 6.783}
+{"fix": "A2-plain", "engine": "apple", "mic": "laptop", "id": "p04", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 10, "detected": [], "asr_s": 0.1461, "rescore_s": 0, "audio_s": 6.911}
+{"fix": "A2-plain", "engine": "apple", "mic": "laptop", "id": "s01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 1, "detected": [], "asr_s": 0.0865, "rescore_s": 0, "audio_s": 2.047}
+{"fix": "A2-plain", "engine": "apple", "mic": "laptop", "id": "s02", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 3, "detected": [], "asr_s": 0.0955, "rescore_s": 0, "audio_s": 2.559}
+{"fix": "A2-plain", "engine": "apple", "mic": "laptop", "id": "x01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 9, "detected": [], "asr_s": 0.1148, "rescore_s": 0, "audio_s": 3.327}
+{"fix": "A2-plain", "engine": "apple", "mic": "laptop", "id": "x02", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 6, "detected": [], "asr_s": 0.1051, "rescore_s": 0, "audio_s": 2.751}
+{"fix": "A2-plain", "engine": "apple", "mic": "laptop", "id": "x03", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 8, "detected": [], "asr_s": 0.1385, "rescore_s": 0, "audio_s": 4.735}
+{"fix": "A2-plain", "engine": "apple", "mic": "laptop", "id": "x04", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 7, "detected": [], "asr_s": 0.125, "rescore_s": 0, "audio_s": 3.711}
+{"fix": "A2-plain", "engine": "apple", "mic": "laptop", "id": "b01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 28, "detected": [], "asr_s": 0.3422, "rescore_s": 0, "audio_s": 19.455}
+{"fix": "A2-plain", "engine": "apple", "mic": "laptop", "id": "b02", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 4, "detected": [], "asr_s": 0.0988, "rescore_s": 0, "audio_s": 2.367}
+{"fix": "A2-plain", "engine": "apple", "mic": "laptop", "id": "b03", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 3, "detected": [], "asr_s": 0.1155, "rescore_s": 0, "audio_s": 7.423}
+{"fix": "A2", "engine": "apple-context", "mic": "laptop", "id": "z01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.2029, "rescore_s": 0, "audio_s": 11.903}
+{"fix": "A2", "engine": "apple-context", "mic": "laptop", "id": "q01", "name_first": "brindle", "name_anywhere": "brindle", "jev_gate": true, "words": 6, "detected": [], "asr_s": 0.1206, "rescore_s": 0, "audio_s": 4.095}
+{"fix": "A2", "engine": "apple-context", "mic": "laptop", "id": "q02", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 6, "detected": [], "asr_s": 0.1169, "rescore_s": 0, "audio_s": 3.903}
+{"fix": "A2", "engine": "apple-context", "mic": "laptop", "id": "q03", "name_first": "brindle", "name_anywhere": "brindle", "jev_gate": false, "words": 5, "detected": [], "asr_s": 0.1272, "rescore_s": 0, "audio_s": 4.223}
+{"fix": "A2", "engine": "apple-context", "mic": "laptop", "id": "n01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 8, "detected": [], "asr_s": 0.1246, "rescore_s": 0, "audio_s": 3.839}
+{"fix": "A2", "engine": "apple-context", "mic": "laptop", "id": "n02", "name_first": "clock", "name_anywhere": "clock", "jev_gate": true, "words": 8, "detected": [], "asr_s": 0.1183, "rescore_s": 0, "audio_s": 3.775}
+{"fix": "A2", "engine": "apple-context", "mic": "laptop", "id": "n03", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 5, "detected": [], "asr_s": 0.1068, "rescore_s": 0, "audio_s": 3.135}
+{"fix": "A2", "engine": "apple-context", "mic": "laptop", "id": "p01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 9, "detected": [], "asr_s": 0.1638, "rescore_s": 0, "audio_s": 8.447}
+{"fix": "A2", "engine": "apple-context", "mic": "laptop", "id": "p02", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 12, "detected": [], "asr_s": 0.1719, "rescore_s": 0, "audio_s": 6.655}
+{"fix": "A2", "engine": "apple-context", "mic": "laptop", "id": "p03", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 8, "detected": [], "asr_s": 0.1409, "rescore_s": 0, "audio_s": 6.783}
+{"fix": "A2", "engine": "apple-context", "mic": "laptop", "id": "p04", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 10, "detected": [], "asr_s": 0.1465, "rescore_s": 0, "audio_s": 6.911}
+{"fix": "A2", "engine": "apple-context", "mic": "laptop", "id": "s01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 1, "detected": [], "asr_s": 0.0871, "rescore_s": 0, "audio_s": 2.047}
+{"fix": "A2", "engine": "apple-context", "mic": "laptop", "id": "s02", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 3, "detected": [], "asr_s": 0.094, "rescore_s": 0, "audio_s": 2.559}
+{"fix": "A2", "engine": "apple-context", "mic": "laptop", "id": "x01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 9, "detected": [], "asr_s": 0.1124, "rescore_s": 0, "audio_s": 3.327}
+{"fix": "A2", "engine": "apple-context", "mic": "laptop", "id": "x02", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 6, "detected": [], "asr_s": 0.1035, "rescore_s": 0, "audio_s": 2.751}
+{"fix": "A2", "engine": "apple-context", "mic": "laptop", "id": "x03", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 8, "detected": [], "asr_s": 0.1393, "rescore_s": 0, "audio_s": 4.735}
+{"fix": "A2", "engine": "apple-context", "mic": "laptop", "id": "x04", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 7, "detected": [], "asr_s": 0.1249, "rescore_s": 0, "audio_s": 3.711}
+{"fix": "A2", "engine": "apple-context", "mic": "laptop", "id": "b01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 28, "detected": [], "asr_s": 0.3366, "rescore_s": 0, "audio_s": 19.455}
+{"fix": "A2", "engine": "apple-context", "mic": "laptop", "id": "b02", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 4, "detected": [], "asr_s": 0.1007, "rescore_s": 0, "audio_s": 2.367}
+{"fix": "A2", "engine": "apple-context", "mic": "laptop", "id": "b03", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 3, "detected": [], "asr_s": 0.1161, "rescore_s": 0, "audio_s": 7.423}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "laptop", "id": "z01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.4261, "rescore_s": 0, "audio_s": 11.903}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "laptop", "id": "q01", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 0, "detected": [], "asr_s": 0.2937, "rescore_s": 0, "audio_s": 4.095}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "laptop", "id": "q02", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 0, "detected": [], "asr_s": 0.1886, "rescore_s": 0, "audio_s": 3.903}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "laptop", "id": "q03", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.3056, "rescore_s": 0, "audio_s": 4.223}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "laptop", "id": "n01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.2911, "rescore_s": 0, "audio_s": 3.839}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "laptop", "id": "n02", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 0, "detected": [], "asr_s": 0.1998, "rescore_s": 0, "audio_s": 3.775}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "laptop", "id": "n03", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 0, "detected": [], "asr_s": 0.1803, "rescore_s": 0, "audio_s": 3.135}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "laptop", "id": "p01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.4511, "rescore_s": 0, "audio_s": 8.447}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "laptop", "id": "p02", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 0, "detected": [], "asr_s": 0.3048, "rescore_s": 0, "audio_s": 6.655}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "laptop", "id": "p03", "name_first": null, "name_anywhere": null, "jev_gate": true, "words": 0, "detected": [], "asr_s": 0.2698, "rescore_s": 0, "audio_s": 6.783}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "laptop", "id": "p04", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.3162, "rescore_s": 0, "audio_s": 6.911}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "laptop", "id": "s01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.1499, "rescore_s": 0, "audio_s": 2.047}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "laptop", "id": "s02", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.1631, "rescore_s": 0, "audio_s": 2.559}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "laptop", "id": "x01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.1951, "rescore_s": 0, "audio_s": 3.327}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "laptop", "id": "x02", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.1674, "rescore_s": 0, "audio_s": 2.751}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "laptop", "id": "x03", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.3654, "rescore_s": 0, "audio_s": 4.735}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "laptop", "id": "x04", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.1948, "rescore_s": 0, "audio_s": 3.711}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "laptop", "id": "b01", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.9752, "rescore_s": 0, "audio_s": 19.455}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "laptop", "id": "b02", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.1562, "rescore_s": 0, "audio_s": 2.367}
+{"fix": "A2-dictation", "engine": "dictation-context", "mic": "laptop", "id": "b03", "name_first": null, "name_anywhere": null, "jev_gate": false, "words": 0, "detected": [], "asr_s": 0.255, "rescore_s": 0, "audio_s": 7.423}
+{"fix": "combined", "mic": "laptop", "active": "brindle", "id": "z01", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "laptop", "active": "brindle", "id": "q01", "to": "brindle", "by": "name"}
+{"fix": "combined", "mic": "laptop", "active": "brindle", "id": "q02", "to": "brindle", "by": "B1"}
+{"fix": "combined", "mic": "laptop", "active": "brindle", "id": "q03", "to": "brindle", "by": "name"}
+{"fix": "combined", "mic": "laptop", "active": "brindle", "id": "n01", "to": "brindle", "by": "name"}
+{"fix": "combined", "mic": "laptop", "active": "brindle", "id": "n02", "to": "clock", "by": "name"}
+{"fix": "combined", "mic": "laptop", "active": "brindle", "id": "n03", "to": "brindle", "by": "B1"}
+{"fix": "combined", "mic": "laptop", "active": "brindle", "id": "p01", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "laptop", "active": "brindle", "id": "p02", "to": "brindle", "by": "B1"}
+{"fix": "combined", "mic": "laptop", "active": "brindle", "id": "p03", "to": "brindle", "by": "B1"}
+{"fix": "combined", "mic": "laptop", "active": "brindle", "id": "p04", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "laptop", "active": "brindle", "id": "s01", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "laptop", "active": "brindle", "id": "s02", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "laptop", "active": "brindle", "id": "x01", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "laptop", "active": "brindle", "id": "x02", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "laptop", "active": "brindle", "id": "x03", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "laptop", "active": "brindle", "id": "x04", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "laptop", "active": "brindle", "id": "b01", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "laptop", "active": "brindle", "id": "b02", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "laptop", "active": "brindle", "id": "b03", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "laptop", "active": "clock", "id": "z01", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "laptop", "active": "clock", "id": "q01", "to": "brindle", "by": "name"}
+{"fix": "combined", "mic": "laptop", "active": "clock", "id": "q02", "to": "clock", "by": "B1"}
+{"fix": "combined", "mic": "laptop", "active": "clock", "id": "q03", "to": "brindle", "by": "name"}
+{"fix": "combined", "mic": "laptop", "active": "clock", "id": "n01", "to": "brindle", "by": "name"}
+{"fix": "combined", "mic": "laptop", "active": "clock", "id": "n02", "to": "clock", "by": "name"}
+{"fix": "combined", "mic": "laptop", "active": "clock", "id": "n03", "to": "clock", "by": "B1"}
+{"fix": "combined", "mic": "laptop", "active": "clock", "id": "p01", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "laptop", "active": "clock", "id": "p02", "to": "clock", "by": "B1"}
+{"fix": "combined", "mic": "laptop", "active": "clock", "id": "p03", "to": "clock", "by": "B1"}
+{"fix": "combined", "mic": "laptop", "active": "clock", "id": "p04", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "laptop", "active": "clock", "id": "s01", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "laptop", "active": "clock", "id": "s02", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "laptop", "active": "clock", "id": "x01", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "laptop", "active": "clock", "id": "x02", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "laptop", "active": "clock", "id": "x03", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "laptop", "active": "clock", "id": "x04", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "laptop", "active": "clock", "id": "b01", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "laptop", "active": "clock", "id": "b02", "to": null, "by": "B1"}
+{"fix": "combined", "mic": "laptop", "active": "clock", "id": "b03", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "laptop", "active": "brindle", "id": "z01", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "laptop", "active": "brindle", "id": "q01", "to": "brindle", "by": "name"}
+{"fix": "combined-plain", "mic": "laptop", "active": "brindle", "id": "q02", "to": "brindle", "by": "B1"}
+{"fix": "combined-plain", "mic": "laptop", "active": "brindle", "id": "q03", "to": "brindle", "by": "name"}
+{"fix": "combined-plain", "mic": "laptop", "active": "brindle", "id": "n01", "to": "brindle", "by": "name"}
+{"fix": "combined-plain", "mic": "laptop", "active": "brindle", "id": "n02", "to": "clock", "by": "name"}
+{"fix": "combined-plain", "mic": "laptop", "active": "brindle", "id": "n03", "to": "brindle", "by": "B1"}
+{"fix": "combined-plain", "mic": "laptop", "active": "brindle", "id": "p01", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "laptop", "active": "brindle", "id": "p02", "to": "brindle", "by": "B1"}
+{"fix": "combined-plain", "mic": "laptop", "active": "brindle", "id": "p03", "to": "brindle", "by": "B1"}
+{"fix": "combined-plain", "mic": "laptop", "active": "brindle", "id": "p04", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "laptop", "active": "brindle", "id": "s01", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "laptop", "active": "brindle", "id": "s02", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "laptop", "active": "brindle", "id": "x01", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "laptop", "active": "brindle", "id": "x02", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "laptop", "active": "brindle", "id": "x03", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "laptop", "active": "brindle", "id": "x04", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "laptop", "active": "brindle", "id": "b01", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "laptop", "active": "brindle", "id": "b02", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "laptop", "active": "brindle", "id": "b03", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "laptop", "active": "clock", "id": "z01", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "laptop", "active": "clock", "id": "q01", "to": "brindle", "by": "name"}
+{"fix": "combined-plain", "mic": "laptop", "active": "clock", "id": "q02", "to": "clock", "by": "B1"}
+{"fix": "combined-plain", "mic": "laptop", "active": "clock", "id": "q03", "to": "brindle", "by": "name"}
+{"fix": "combined-plain", "mic": "laptop", "active": "clock", "id": "n01", "to": "brindle", "by": "name"}
+{"fix": "combined-plain", "mic": "laptop", "active": "clock", "id": "n02", "to": "clock", "by": "name"}
+{"fix": "combined-plain", "mic": "laptop", "active": "clock", "id": "n03", "to": "clock", "by": "B1"}
+{"fix": "combined-plain", "mic": "laptop", "active": "clock", "id": "p01", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "laptop", "active": "clock", "id": "p02", "to": "clock", "by": "B1"}
+{"fix": "combined-plain", "mic": "laptop", "active": "clock", "id": "p03", "to": "clock", "by": "B1"}
+{"fix": "combined-plain", "mic": "laptop", "active": "clock", "id": "p04", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "laptop", "active": "clock", "id": "s01", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "laptop", "active": "clock", "id": "s02", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "laptop", "active": "clock", "id": "x01", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "laptop", "active": "clock", "id": "x02", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "laptop", "active": "clock", "id": "x03", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "laptop", "active": "clock", "id": "x04", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "laptop", "active": "clock", "id": "b01", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "laptop", "active": "clock", "id": "b02", "to": null, "by": "B1"}
+{"fix": "combined-plain", "mic": "laptop", "active": "clock", "id": "b03", "to": null, "by": "B1"}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "q01", "variant": "as-app", "addressed": 0.93, "app": "none", "app_p": 0.76, "model": "jev-1.14.0", "tokens_in": 456, "seconds": 0.105}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "q01", "variant": "active-brindle", "addressed": 0.93, "app": "none", "app_p": 0.57, "model": "jev-1.14.0", "tokens_in": 463, "seconds": 0.093}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "q02", "variant": "as-app", "addressed": 0.91, "app": "none", "app_p": 0.88, "model": "jev-1.14.0", "tokens_in": 452, "seconds": 0.106}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "q02", "variant": "active-brindle", "addressed": 0.93, "app": "none", "app_p": 0.75, "model": "jev-1.14.0", "tokens_in": 459, "seconds": 0.058}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "q03", "variant": "as-app", "addressed": 0.06, "app": "com.example.brindle", "app_p": 0.81, "model": "jev-1.14.0", "tokens_in": 451, "seconds": 0.091}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "q03", "variant": "active-brindle", "addressed": 0.16, "app": "com.example.brindle", "app_p": 0.56, "model": "jev-1.14.0", "tokens_in": 458, "seconds": 0.085}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "n01", "variant": "as-app", "addressed": 0.3, "app": "com.example.brindle", "app_p": 0.68, "model": "jev-1.14.0", "tokens_in": 456, "seconds": 0.097}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "n01", "variant": "active-brindle", "addressed": 0.28, "app": "none", "app_p": 0.64, "model": "jev-1.14.0", "tokens_in": 463, "seconds": 0.097}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "n02", "variant": "as-app", "addressed": 0.92, "app": "com.example.clock", "app_p": 0.99, "model": "jev-1.14.0", "tokens_in": 455, "seconds": 0.089}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "n02", "variant": "active-brindle", "addressed": 0.93, "app": "com.example.clock", "app_p": 0.88, "model": "jev-1.14.0", "tokens_in": 462, "seconds": 0.083}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "n03", "variant": "as-app", "addressed": 0.91, "app": "none", "app_p": 0.86, "model": "jev-1.14.0", "tokens_in": 452, "seconds": 0.078}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "n03", "variant": "active-brindle", "addressed": 0.93, "app": "none", "app_p": 0.74, "model": "jev-1.14.0", "tokens_in": 459, "seconds": 0.093}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "p01", "variant": "as-app", "addressed": 0.57, "app": "none", "app_p": 0.96, "model": "jev-1.14.0", "tokens_in": 454, "seconds": 0.077}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "p01", "variant": "active-brindle", "addressed": 0.44, "app": "com.example.brindle", "app_p": 0.9, "model": "jev-1.14.0", "tokens_in": 461, "seconds": 0.099}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "p02", "variant": "as-app", "addressed": 0.9, "app": "none", "app_p": 0.94, "model": "jev-1.14.0", "tokens_in": 460, "seconds": 0.094}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "p02", "variant": "active-brindle", "addressed": 0.91, "app": "com.example.brindle", "app_p": 0.64, "model": "jev-1.14.0", "tokens_in": 467, "seconds": 0.073}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "p03", "variant": "as-app", "addressed": 0.59, "app": "none", "app_p": 0.51, "model": "jev-1.14.0", "tokens_in": 453, "seconds": 0.079}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "p03", "variant": "active-brindle", "addressed": 0.79, "app": "com.example.clock", "app_p": 0.43, "model": "jev-1.14.0", "tokens_in": 460, "seconds": 0.089}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "p04", "variant": "as-app", "addressed": 0.13, "app": "none", "app_p": 0.95, "model": "jev-1.14.0", "tokens_in": 457, "seconds": 0.103}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "p04", "variant": "active-brindle", "addressed": 0.23, "app": "none", "app_p": 0.81, "model": "jev-1.14.0", "tokens_in": 464, "seconds": 0.098}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "s01", "variant": "as-app", "addressed": 0.08, "app": "none", "app_p": 0.93, "model": "jev-1.14.0", "tokens_in": 445, "seconds": 0.066}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "s01", "variant": "active-brindle", "addressed": 0.16, "app": "com.example.brindle", "app_p": 0.82, "model": "jev-1.14.0", "tokens_in": 452, "seconds": 0.078}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "s02", "variant": "as-app", "addressed": 0.17, "app": "none", "app_p": 0.93, "model": "jev-1.14.0", "tokens_in": 451, "seconds": 0.09}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "s02", "variant": "active-brindle", "addressed": 0.32, "app": "com.example.brindle", "app_p": 0.66, "model": "jev-1.14.0", "tokens_in": 458, "seconds": 0.112}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "x01", "variant": "as-app", "addressed": 0.11, "app": "none", "app_p": 1.0, "model": "jev-1.14.0", "tokens_in": 455, "seconds": 0.085}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "x01", "variant": "active-brindle", "addressed": 0.11, "app": "none", "app_p": 0.54, "model": "jev-1.14.0", "tokens_in": 462, "seconds": 0.082}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "x02", "variant": "as-app", "addressed": 0.5, "app": "none", "app_p": 0.99, "model": "jev-1.14.0", "tokens_in": 452, "seconds": 0.079}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "x02", "variant": "active-brindle", "addressed": 0.68, "app": "none", "app_p": 0.84, "model": "jev-1.14.0", "tokens_in": 459, "seconds": 0.072}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "x03", "variant": "as-app", "addressed": 0.05, "app": "none", "app_p": 1.0, "model": "jev-1.14.0", "tokens_in": 455, "seconds": 0.108}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "x03", "variant": "active-brindle", "addressed": 0.09, "app": "none", "app_p": 0.77, "model": "jev-1.14.0", "tokens_in": 462, "seconds": 0.063}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "x04", "variant": "as-app", "addressed": 0.05, "app": "none", "app_p": 1.0, "model": "jev-1.14.0", "tokens_in": 458, "seconds": 0.105}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "x04", "variant": "active-brindle", "addressed": 0.08, "app": "none", "app_p": 0.89, "model": "jev-1.14.0", "tokens_in": 465, "seconds": 0.077}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "b01", "variant": "as-app", "addressed": 0.36, "app": "none", "app_p": 1.0, "model": "jev-1.14.0", "tokens_in": 471, "seconds": 0.083}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "b01", "variant": "active-brindle", "addressed": 0.4, "app": "com.example.brindle", "app_p": 0.72, "model": "jev-1.14.0", "tokens_in": 478, "seconds": 0.072}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "b02", "variant": "as-app", "addressed": 0.28, "app": "none", "app_p": 1.0, "model": "jev-1.14.0", "tokens_in": 452, "seconds": 0.156}
+{"fix": "B2", "mic": "laptop", "active": "brindle", "id": "b02", "variant": "active-brindle", "addressed": 0.35, "app": "com.example.brindle", "app_p": 0.73, "model": "jev-1.14.0", "tokens_in": 459, "seconds": 0.078}

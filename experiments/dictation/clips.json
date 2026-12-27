@@ -1,0 +1,2205 @@
+{
+ "sample_rate": 16000,
+ "seed": 20261202,
+ "voices": [
+  "Samantha",
+  "Daniel",
+  "Karen",
+  "Moira"
+ ],
+ "librispeech": "https://www.openslr.org/resources/12/test-clean.tar.gz",
+ "read_lines": 59,
+ "dictation_lines": 40,
+ "clips": [
+  {
+   "id": "ls-8230-279154-0014",
+   "file": "ls-8230-279154-0014.wav",
+   "text": "I COME NOW TO THE OTHER CHARACTERISTIC WHICH MEMORY IMAGES MUST HAVE IN ORDER TO ACCOUNT FOR OUR KNOWLEDGE OF THE PAST",
+   "voice": "librispeech speaker 8230",
+   "kind": "read",
+   "line": "ls-8230-279154-0014",
+   "end_s": 7.94,
+   "duration_s": 7.94
+  },
+  {
+   "id": "ls-5683-32879-0003",
+   "file": "ls-5683-32879-0003.wav",
+   "text": "WOMEN CAN HIDE THEIR PAIN BETTER THAN WE MEN AND BEAR IT BETTER TOO EXCEPT WHEN SHAME DROPS FIRE INTO THE DREADFUL CHALICE",
+   "voice": "librispeech speaker 5683",
+   "kind": "read",
+   "line": "ls-5683-32879-0003",
+   "end_s": 9.345,
+   "duration_s": 9.345
+  },
+  {
+   "id": "ls-3570-5694-0013",
+   "file": "ls-3570-5694-0013.wav",
+   "text": "THIS DIFFERENTIATION IS FURTHERED BY THE INHERITANCE OF WEALTH AND THE CONSEQUENT INHERITANCE OF GENTILITY",
+   "voice": "librispeech speaker 3570",
+   "kind": "read",
+   "line": "ls-3570-5694-0013",
+   "end_s": 5.61,
+   "duration_s": 5.61
+  },
+  {
+   "id": "ls-4992-41797-0011",
+   "file": "ls-4992-41797-0011.wav",
+   "text": "WHATEVER APPEALED TO HER SENSE OF BEAUTY WAS STRAIGHTWAY TRANSFERRED TO PAPER OR CANVAS",
+   "voice": "librispeech speaker 4992",
+   "kind": "read",
+   "line": "ls-4992-41797-0011",
+   "end_s": 5.445,
+   "duration_s": 5.445
+  },
+  {
+   "id": "ls-3729-6852-0042",
+   "file": "ls-3729-6852-0042.wav",
+   "text": "I AM A VERY UNPLEASANT PUPIL ALWAYS ASKING QUESTIONS CURIOUS TROUBLESOME INSATIABLE AND EVEN SUPPOSING THAT I COULD MEET WITH THE TEACHER I REQUIRE I AM AFRAID I AM NOT RICH ENOUGH TO PAY HIM",
+   "voice": "librispeech speaker 3729",
+   "kind": "read",
+   "line": "ls-3729-6852-0042",
+   "end_s": 15.165,
+   "duration_s": 15.165
+  },
+  {
+   "id": "ls-1320-122617-0020",
+   "file": "ls-1320-122617-0020.wav",
+   "text": "THE SCOUT WHO HAD LEFT DAVID AT THE DOOR TO ASCERTAIN THEY WERE NOT OBSERVED THOUGHT IT PRUDENT TO PRESERVE HIS DISGUISE UNTIL ASSURED OF THEIR PRIVACY",
+   "voice": "librispeech speaker 1320",
+   "kind": "read",
+   "line": "ls-1320-122617-0020",
+   "end_s": 8.895,
+   "duration_s": 8.895
+  },
+  {
+   "id": "ls-2830-3980-0056",
+   "file": "ls-2830-3980-0056.wav",
+   "text": "OTHERWISE PAUL SHOULD HAVE WRITTEN GRACE FROM GOD THE FATHER AND PEACE FROM OUR LORD JESUS CHRIST",
+   "voice": "librispeech speaker 2830",
+   "kind": "read",
+   "line": "ls-2830-3980-0056",
+   "end_s": 5.35,
+   "duration_s": 5.35
+  },
+  {
+   "id": "ls-4446-2273-0008",
+   "file": "ls-4446-2273-0008.wav",
+   "text": "I'VE MANAGED TO SAVE SOMETHING EVERY YEAR AND THAT WITH HELPING MY THREE SISTERS NOW AND THEN AND TIDING POOR COUSIN MIKE OVER BAD SEASONS",
+   "voice": "librispeech speaker 4446",
+   "kind": "read",
+   "line": "ls-4446-2273-0008",
+   "end_s": 7.715,
+   "duration_s": 7.715
+  },
+  {
+   "id": "ls-6829-68771-0011",
+   "file": "ls-6829-68771-0011.wav",
+   "text": "TABLES WERE SPREAD ON THE LAWN AND A DAINTY BUT SUBSTANTIAL REPAST WAS TO BE SERVED",
+   "voice": "librispeech speaker 6829",
+   "kind": "read",
+   "line": "ls-6829-68771-0011",
+   "end_s": 5.625,
+   "duration_s": 5.625
+  },
+  {
+   "id": "ls-1580-141084-0011",
+   "file": "ls-1580-141084-0011.wav",
+   "text": "WHEN WE WERE OUT IN THE DARKNESS OF THE QUADRANGLE WE AGAIN LOOKED UP AT THE WINDOWS",
+   "voice": "librispeech speaker 1580",
+   "kind": "read",
+   "line": "ls-1580-141084-0011",
+   "end_s": 5.0,
+   "duration_s": 5.0
+  },
+  {
+   "id": "ls-5142-33396-0042",
+   "file": "ls-5142-33396-0042.wav",
+   "text": "SO NO TALES GOT OUT TO THE NEIGHBORS BESIDES IT WAS A LONELY PLACE AND BY GOOD LUCK NO ONE CAME THAT WAY",
+   "voice": "librispeech speaker 5142",
+   "kind": "read",
+   "line": "ls-5142-33396-0042",
+   "end_s": 6.095,
+   "duration_s": 6.095
+  },
+  {
+   "id": "ls-8455-210777-0005",
+   "file": "ls-8455-210777-0005.wav",
+   "text": "WE HAVE OUR LITTLE STRUGGLES HERE AS ELSEWHERE AND ALL THINGS CANNOT BE DONE BY ROSE WATER",
+   "voice": "librispeech speaker 8455",
+   "kind": "read",
+   "line": "ls-8455-210777-0005",
+   "end_s": 5.685,
+   "duration_s": 5.685
+  },
+  {
+   "id": "ls-7127-75946-0015",
+   "file": "ls-7127-75946-0015.wav",
+   "text": "SUDDENLY FOR THE PURPOSE OF RESTORING PEACE AND ORDER SPRING ACCOMPANIED BY HIS WHOLE COURT MADE HIS APPEARANCE",
+   "voice": "librispeech speaker 7127",
+   "kind": "read",
+   "line": "ls-7127-75946-0015",
+   "end_s": 7.515,
+   "duration_s": 7.515
+  },
+  {
+   "id": "ls-1995-1836-0000",
+   "file": "ls-1995-1836-0000.wav",
+   "text": "THE HON CHARLES SMITH MISS SARAH'S BROTHER WAS WALKING SWIFTLY UPTOWN FROM MISTER EASTERLY'S WALL STREET OFFICE AND HIS FACE WAS PALE",
+   "voice": "librispeech speaker 1995",
+   "kind": "read",
+   "line": "ls-1995-1836-0000",
+   "end_s": 8.955,
+   "duration_s": 8.955
+  },
+  {
+   "id": "ls-1221-135766-0009",
+   "file": "ls-1221-135766-0009.wav",
+   "text": "AS TO ANY OTHER KIND OF DISCIPLINE WHETHER ADDRESSED TO HER MIND OR HEART LITTLE PEARL MIGHT OR MIGHT NOT BE WITHIN ITS REACH IN ACCORDANCE WITH THE CAPRICE THAT RULED THE MOMENT",
+   "voice": "librispeech speaker 1221",
+   "kind": "read",
+   "line": "ls-1221-135766-0009",
+   "end_s": 10.19,
+   "duration_s": 10.19
+  },
+  {
+   "id": "ls-2961-961-0011",
+   "file": "ls-2961-961-0011.wav",
+   "text": "THE GENEALOGIES WHICH YOU HAVE RECITED TO US OUT OF YOUR OWN ANNALS SOLON ARE A MERE CHILDREN'S STORY",
+   "voice": "librispeech speaker 2961",
+   "kind": "read",
+   "line": "ls-2961-961-0011",
+   "end_s": 7.815,
+   "duration_s": 7.815
+  },
+  {
+   "id": "ls-7021-85628-0003",
+   "file": "ls-7021-85628-0003.wav",
+   "text": "NOW THIS KNIFE WAS A SPLENDID ONE THOUGH HALF THE BLADE WAS GONE AND THE HANDLE WAS A LITTLE CRACKED AND ANDERS KNEW THAT ONE IS ALMOST A MAN AS SOON AS ONE HAS A JACK KNIFE",
+   "voice": "librispeech speaker 7021",
+   "kind": "read",
+   "line": "ls-7021-85628-0003",
+   "end_s": 15.29,
+   "duration_s": 15.29
+  },
+  {
+   "id": "ls-260-123288-0013",
+   "file": "ls-260-123288-0013.wav",
+   "text": "THE PILED UP VAPOURS CONDENSE INTO WATER AND THE AIR PUT INTO VIOLENT ACTION TO SUPPLY THE VACUUM LEFT BY THE CONDENSATION OF THE MISTS ROUSES ITSELF INTO A WHIRLWIND",
+   "voice": "librispeech speaker 260",
+   "kind": "read",
+   "line": "ls-260-123288-0013",
+   "end_s": 11.385,
+   "duration_s": 11.385
+  },
+  {
+   "id": "ls-2300-131720-0034",
+   "file": "ls-2300-131720-0034.wav",
+   "text": "THE OTHERS HAVING BEEN IN OPERATION TOO SHORT A TIME TO SHOW DEFINITE RESULTS ALTHOUGH THEY ALSO WENT QUICKLY TO A DIVIDEND BASIS",
+   "voice": "librispeech speaker 2300",
+   "kind": "read",
+   "line": "ls-2300-131720-0034",
+   "end_s": 8.605,
+   "duration_s": 8.605
+  },
+  {
+   "id": "ls-61-70968-0049",
+   "file": "ls-61-70968-0049.wav",
+   "text": "HAVE YOUR WILL CHILD IF THE BOY ALSO WILLS IT MONTFICHET ANSWERED FEELING TOO ILL TO OPPOSE ANYTHING VERY STRONGLY JUST THEN",
+   "voice": "librispeech speaker 61",
+   "kind": "read",
+   "line": "ls-61-70968-0049",
+   "end_s": 8.25,
+   "duration_s": 8.25
+  },
+  {
+   "id": "ls-5105-28240-0015",
+   "file": "ls-5105-28240-0015.wav",
+   "text": "FOR SOME MOMENTS HE SEEMED PERFECTLY STUPEFIED THEN RECOVERING HIMSELF HE BEGAN TO OVERWHELM THE COUNT WITH A TORRENT OF QUESTIONS",
+   "voice": "librispeech speaker 5105",
+   "kind": "read",
+   "line": "ls-5105-28240-0015",
+   "end_s": 8.525,
+   "duration_s": 8.525
+  },
+  {
+   "id": "ls-6930-81414-0008",
+   "file": "ls-6930-81414-0008.wav",
+   "text": "IT DID NOT BECKON OR INDEED MOVE AT ALL IT WAS AS STILL AS THE HAND OF DEATH",
+   "voice": "librispeech speaker 6930",
+   "kind": "read",
+   "line": "ls-6930-81414-0008",
+   "end_s": 6.055,
+   "duration_s": 6.055
+  },
+  {
+   "id": "ls-121-123859-0000",
+   "file": "ls-121-123859-0000.wav",
+   "text": "YOU ARE MY ALL THE WORLD AND I MUST STRIVE TO KNOW MY SHAMES AND PRAISES FROM YOUR TONGUE NONE ELSE TO ME NOR I TO NONE ALIVE THAT MY STEEL'D SENSE OR CHANGES RIGHT OR WRONG",
+   "voice": "librispeech speaker 121",
+   "kind": "read",
+   "line": "ls-121-123859-0000",
+   "end_s": 17.39,
+   "duration_s": 17.39
+  },
+  {
+   "id": "ls-5639-40744-0022",
+   "file": "ls-5639-40744-0022.wav",
+   "text": "TIME ROLLED ON THE HOUR OF HER DELIVERY ARRIVED IT TOOK PLACE IN THE UTMOST SECRECY HER MOTHER TAKING UPON HER THE OFFICE OF MIDWIFE AND SHE GAVE BIRTH TO A SON ONE OF THE MOST BEAUTIFUL EVER SEEN",
+   "voice": "librispeech speaker 5639",
+   "kind": "read",
+   "line": "ls-5639-40744-0022",
+   "end_s": 13.645,
+   "duration_s": 13.645
+  },
+  {
+   "id": "ls-1284-1181-0011",
+   "file": "ls-1284-1181-0011.wav",
+   "text": "VERY CAREFULLY THE MAGICIAN REMOVED THIS POWDER PLACING IT ALL TOGETHER IN A GOLDEN DISH WHERE HE MIXED IT WITH A GOLDEN SPOON",
+   "voice": "librispeech speaker 1284",
+   "kind": "read",
+   "line": "ls-1284-1181-0011",
+   "end_s": 7.75,
+   "duration_s": 7.75
+  },
+  {
+   "id": "ls-4970-29093-0001",
+   "file": "ls-4970-29093-0001.wav",
+   "text": "TO THE YOUNG AMERICAN HERE OR ELSEWHERE THE PATHS TO FORTUNE ARE INNUMERABLE AND ALL OPEN THERE IS INVITATION IN THE AIR AND SUCCESS IN ALL HIS WIDE HORIZON",
+   "voice": "librispeech speaker 4970",
+   "kind": "read",
+   "line": "ls-4970-29093-0001",
+   "end_s": 11.92,
+   "duration_s": 11.92
+  },
+  {
+   "id": "ls-908-31957-0014",
+   "file": "ls-908-31957-0014.wav",
+   "text": "A RING OF AMETHYST I COULD NOT WEAR HERE PLAINER TO MY SIGHT THAN THAT FIRST KISS",
+   "voice": "librispeech speaker 908",
+   "kind": "read",
+   "line": "ls-908-31957-0014",
+   "end_s": 7.56,
+   "duration_s": 7.56
+  },
+  {
+   "id": "ls-672-122797-0026",
+   "file": "ls-672-122797-0026.wav",
+   "text": "THERE TOO WERE LARGE EASY CHAIRS SILKEN SOFAS LARGE TABLES FULL OF PICTURE BOOKS AND FULL OF TOYS WORTH HUNDREDS AND HUNDREDS OF CROWNS AT LEAST THE CHILDREN SAID SO",
+   "voice": "librispeech speaker 672",
+   "kind": "read",
+   "line": "ls-672-122797-0026",
+   "end_s": 13.96,
+   "duration_s": 13.96
+  },
+  {
+   "id": "ls-1188-133604-0020",
+   "file": "ls-1188-133604-0020.wav",
+   "text": "BUT OBSERVE YOU CAN ONLY DO THIS ON ONE CONDITION THAT OF STRIVING ALSO TO CREATE IN REALITY THE BEAUTY WHICH YOU SEEK IN IMAGINATION",
+   "voice": "librispeech speaker 1188",
+   "kind": "read",
+   "line": "ls-1188-133604-0020",
+   "end_s": 10.26,
+   "duration_s": 10.26
+  },
+  {
+   "id": "ls-4077-13751-0009",
+   "file": "ls-4077-13751-0009.wav",
+   "text": "THE FIRST WELL ESTABLISHED SEAT OF THE CHURCH WAS IN THE PRETTY LITTLE TOWN OF KIRTLAND OHIO ALMOST WITHIN SIGHT OF LAKE ERIE AND HERE SOON ROSE THE FIRST TEMPLE OF MODERN TIMES",
+   "voice": "librispeech speaker 4077",
+   "kind": "read",
+   "line": "ls-4077-13751-0009",
+   "end_s": 12.15,
+   "duration_s": 12.15
+  },
+  {
+   "id": "ls-7729-102255-0017",
+   "file": "ls-7729-102255-0017.wav",
+   "text": "SHERIFF JONES HAD HIS POCKETS ALWAYS FULL OF WRITS ISSUED IN THE SPIRIT OF PERSECUTION BUT WAS OFTEN BAFFLED BY THE SHARP WITS AND READY RESOURCES OF THE FREE STATE PEOPLE AND SOMETIMES DEFIED OUTRIGHT",
+   "voice": "librispeech speaker 7729",
+   "kind": "read",
+   "line": "ls-7729-102255-0017",
+   "end_s": 15.11,
+   "duration_s": 15.11
+  },
+  {
+   "id": "ls-8555-284449-0011",
+   "file": "ls-8555-284449-0011.wav",
+   "text": "THE GUARDS HAD A TERRIBLE STRUGGLE WITH THE GOAT WHICH WAS LOOSE IN THE ROOM AND STILL WANTED TO FIGHT BUT FINALLY THEY SUBDUED THE ANIMAL AND THEN THEY TOOK THE BOOLOOROO OUT OF THE FRAME HE WAS TIED IN AND BROUGHT BOTH HIM AND THE GOAT BEFORE QUEEN TROT WHO AWAITED THEM IN THE THRONE ROOM OF THE PALACE",
+   "voice": "librispeech speaker 8555",
+   "kind": "read",
+   "line": "ls-8555-284449-0011",
+   "end_s": 16.52,
+   "duration_s": 16.52
+  },
+  {
+   "id": "ls-8463-287645-0013",
+   "file": "ls-8463-287645-0013.wav",
+   "text": "AS TO HIS AGE AND ALSO THE NAME OF HIS MASTER JACOB'S STATEMENT VARIED SOMEWHAT FROM THE ADVERTISEMENT",
+   "voice": "librispeech speaker 8463",
+   "kind": "read",
+   "line": "ls-8463-287645-0013",
+   "end_s": 6.665,
+   "duration_s": 6.665
+  },
+  {
+   "id": "ls-8224-274381-0007",
+   "file": "ls-8224-274381-0007.wav",
+   "text": "BY QUICK MARCHES THROUGH THESE INACCESSIBLE MOUNTAINS THAT GENERAL FREED HIMSELF FROM THE SUPERIOR FORCES OF THE COVENANTERS",
+   "voice": "librispeech speaker 8224",
+   "kind": "read",
+   "line": "ls-8224-274381-0007",
+   "end_s": 10.085,
+   "duration_s": 10.085
+  },
+  {
+   "id": "ls-3575-170457-0007",
+   "file": "ls-3575-170457-0007.wav",
+   "text": "HE SPOKE FRENCH PERFECTLY I HAVE BEEN TOLD WHEN NEED WAS BUT DELIGHTED USUALLY IN TALKING THE BROADEST YORKSHIRE",
+   "voice": "librispeech speaker 3575",
+   "kind": "read",
+   "line": "ls-3575-170457-0007",
+   "end_s": 7.775,
+   "duration_s": 7.775
+  },
+  {
+   "id": "ls-7176-92135-0036",
+   "file": "ls-7176-92135-0036.wav",
+   "text": "THE CROWD DRIFTS OFF LEAVING THE HERO AND HEROINE ALONE IN THE MIDDLE OF THE STAGE AND THEN YOU CAN BEGIN",
+   "voice": "librispeech speaker 7176",
+   "kind": "read",
+   "line": "ls-7176-92135-0036",
+   "end_s": 6.47,
+   "duration_s": 6.47
+  },
+  {
+   "id": "ls-2094-142345-0015",
+   "file": "ls-2094-142345-0015.wav",
+   "text": "TO ALL APPEARANCE MOLLY HAD GOT THROUGH HER AFTER DINNER WORK IN AN EXEMPLARY MANNER HAD CLEANED HERSELF WITH GREAT DISPATCH AND NOW CAME TO ASK SUBMISSIVELY IF SHE SHOULD SIT DOWN TO HER SPINNING TILL MILKING TIME",
+   "voice": "librispeech speaker 2094",
+   "kind": "read",
+   "line": "ls-2094-142345-0015",
+   "end_s": 15.015,
+   "duration_s": 15.015
+  },
+  {
+   "id": "ls-1089-134686-0015",
+   "file": "ls-1089-134686-0015.wav",
+   "text": "BUT THE DUSK DEEPENING IN THE SCHOOLROOM COVERED OVER HIS THOUGHTS THE BELL RANG",
+   "voice": "librispeech speaker 1089",
+   "kind": "read",
+   "line": "ls-1089-134686-0015",
+   "end_s": 5.815,
+   "duration_s": 5.815
+  },
+  {
+   "id": "ls-4507-16021-0035",
+   "file": "ls-4507-16021-0035.wav",
+   "text": "TRUE HISTORY BEING A MIXTURE OF ALL THINGS THE TRUE HISTORIAN MINGLES IN EVERYTHING",
+   "voice": "librispeech speaker 4507",
+   "kind": "read",
+   "line": "ls-4507-16021-0035",
+   "end_s": 7.535,
+   "duration_s": 7.535
+  },
+  {
+   "id": "ls-237-134500-0032",
+   "file": "ls-237-134500-0032.wav",
+   "text": "I GET TIRED OF SEEING MEN AND HORSES GOING UP AND DOWN UP AND DOWN",
+   "voice": "librispeech speaker 237",
+   "kind": "read",
+   "line": "ls-237-134500-0032",
+   "end_s": 5.025,
+   "duration_s": 5.025
+  },
+  {
+   "id": "ls-8230-279154-0005",
+   "file": "ls-8230-279154-0005.wav",
+   "text": "ALL THAT I AM DOING IS TO USE ITS LOGICAL TENABILITY AS A HELP IN THE ANALYSIS OF WHAT OCCURS WHEN WE REMEMBER",
+   "voice": "librispeech speaker 8230",
+   "kind": "read",
+   "line": "ls-8230-279154-0005",
+   "end_s": 7.72,
+   "duration_s": 7.72
+  },
+  {
+   "id": "ls-5683-32879-0011",
+   "file": "ls-5683-32879-0011.wav",
+   "text": "SHE SPOKE WITH A SUDDEN ENERGY WHICH PARTOOK OF FEAR AND PASSION AND FLUSHED HER THIN CHEEK AND MADE HER LANGUID EYES FLASH",
+   "voice": "librispeech speaker 5683",
+   "kind": "read",
+   "line": "ls-5683-32879-0011",
+   "end_s": 9.21,
+   "duration_s": 9.21
+  },
+  {
+   "id": "ls-3570-5696-0008",
+   "file": "ls-3570-5696-0008.wav",
+   "text": "BUT IT IS ON OTHER GROUNDS WORTH NOTING THAT THE TERM WASTE IN THE LANGUAGE OF EVERYDAY LIFE IMPLIES DEPRECATION OF WHAT IS CHARACTERIZED AS WASTEFUL",
+   "voice": "librispeech speaker 3570",
+   "kind": "read",
+   "line": "ls-3570-5696-0008",
+   "end_s": 7.26,
+   "duration_s": 7.26
+  },
+  {
+   "id": "ls-4992-41797-0009",
+   "file": "ls-4992-41797-0009.wav",
+   "text": "HENRY LORD WITH THE DEGREE OF PH D TO HIS CREDIT HAD BEEN PROFESSOR OF ZOOLOGY AT A NEW ENGLAND COLLEGE BUT HAD RESIGNED HIS POST IN ORDER TO WRITE A SERIES OF SCIENTIFIC TEXT BOOKS",
+   "voice": "librispeech speaker 4992",
+   "kind": "read",
+   "line": "ls-4992-41797-0009",
+   "end_s": 13.195,
+   "duration_s": 13.195
+  },
+  {
+   "id": "ls-3729-6852-0011",
+   "file": "ls-3729-6852-0011.wav",
+   "text": "I HAD A NAME I BELIEVE IN MY YOUNG DAYS BUT I HAVE FORGOTTEN IT SINCE I HAVE BEEN IN SERVICE",
+   "voice": "librispeech speaker 3729",
+   "kind": "read",
+   "line": "ls-3729-6852-0011",
+   "end_s": 7.37,
+   "duration_s": 7.37
+  },
+  {
+   "id": "ls-1320-122617-0035",
+   "file": "ls-1320-122617-0035.wav",
+   "text": "THEN HEAVING A HEAVY SIGH PROBABLY AMONG THE LAST HE EVER DREW IN PINING FOR A CONDITION HE HAD SO LONG ABANDONED HE ADDED IT IS WHAT I WOULD WISH TO PRACTISE MYSELF AS ONE WITHOUT A CROSS OF BLOOD THOUGH IT IS NOT ALWAYS EASY TO DEAL WITH AN INDIAN AS YOU WOULD WITH A FELLOW CHRISTIAN",
+   "voice": "librispeech speaker 1320",
+   "kind": "read",
+   "line": "ls-1320-122617-0035",
+   "end_s": 18.22,
+   "duration_s": 18.22
+  },
+  {
+   "id": "ls-2830-3980-0050",
+   "file": "ls-2830-3980-0050.wav",
+   "text": "DID NOT CHRIST HIMSELF SAY I AM THE WAY AND THE TRUTH AND THE LIFE NO MAN COMETH UNTO THE FATHER BUT BY ME",
+   "voice": "librispeech speaker 2830",
+   "kind": "read",
+   "line": "ls-2830-3980-0050",
+   "end_s": 7.475,
+   "duration_s": 7.475
+  },
+  {
+   "id": "ls-4446-2275-0002",
+   "file": "ls-4446-2275-0002.wav",
+   "text": "ALEXANDER PACED UP AND DOWN THE HALLWAY BUTTONING AND UNBUTTONING HIS OVERCOAT UNTIL SHE RETURNED AND TOOK HIM UP TO HILDA'S LIVING ROOM",
+   "voice": "librispeech speaker 4446",
+   "kind": "read",
+   "line": "ls-4446-2275-0002",
+   "end_s": 7.675,
+   "duration_s": 7.675
+  },
+  {
+   "id": "ls-6829-68769-0015",
+   "file": "ls-6829-68769-0015.wav",
+   "text": "SOMETIMES I'M THAT YEARNING FOR A SMOKE I'M NEARLY CRAZY AN I DUNNO WHICH IS WORST DYIN ONE WAY OR ANOTHER",
+   "voice": "librispeech speaker 6829",
+   "kind": "read",
+   "line": "ls-6829-68769-0015",
+   "end_s": 6.525,
+   "duration_s": 6.525
+  },
+  {
+   "id": "ls-1580-141083-0020",
+   "file": "ls-1580-141083-0020.wav",
+   "text": "THEN HE APPROACHED IT AND STANDING ON TIPTOE WITH HIS NECK CRANED HE LOOKED INTO THE ROOM",
+   "voice": "librispeech speaker 1580",
+   "kind": "read",
+   "line": "ls-1580-141083-0020",
+   "end_s": 5.135,
+   "duration_s": 5.135
+  },
+  {
+   "id": "ls-5142-36377-0001",
+   "file": "ls-5142-36377-0001.wav",
+   "text": "IN FIVE MINUTES I WAS IN A NEW WORLD AND MY MELANCHOLY ROOM WAS FULL OF THE LIVELIEST FRENCH COMPANY",
+   "voice": "librispeech speaker 5142",
+   "kind": "read",
+   "line": "ls-5142-36377-0001",
+   "end_s": 5.39,
+   "duration_s": 5.39
+  },
+  {
+   "id": "ls-7127-75946-0024",
+   "file": "ls-7127-75946-0024.wav",
+   "text": "MONSIEUR WAS THE ONLY ONE WHO DID NOT UNDERSTAND ANYTHING ABOUT THE MATTER",
+   "voice": "librispeech speaker 7127",
+   "kind": "read",
+   "line": "ls-7127-75946-0024",
+   "end_s": 5.09,
+   "duration_s": 5.09
+  },
+  {
+   "id": "ls-1995-1837-0019",
+   "file": "ls-1995-1837-0019.wav",
+   "text": "HE SAT DOWN WEAK BEWILDERED AND ONE THOUGHT WAS UPPERMOST ZORA",
+   "voice": "librispeech speaker 1995",
+   "kind": "read",
+   "line": "ls-1995-1837-0019",
+   "end_s": 5.38,
+   "duration_s": 5.38
+  },
+  {
+   "id": "ls-1221-135767-0024",
+   "file": "ls-1221-135767-0024.wav",
+   "text": "PEARL SEEING THE ROSE BUSHES BEGAN TO CRY FOR A RED ROSE AND WOULD NOT BE PACIFIED",
+   "voice": "librispeech speaker 1221",
+   "kind": "read",
+   "line": "ls-1221-135767-0024",
+   "end_s": 5.85,
+   "duration_s": 5.85
+  },
+  {
+   "id": "ls-2961-960-0015",
+   "file": "ls-2961-960-0015.wav",
+   "text": "THE STYLE AND PLAN OF THE TIMAEUS DIFFER GREATLY FROM THAT OF ANY OTHER OF THE PLATONIC DIALOGUES",
+   "voice": "librispeech speaker 2961",
+   "kind": "read",
+   "line": "ls-2961-960-0015",
+   "end_s": 7.83,
+   "duration_s": 7.83
+  },
+  {
+   "id": "ls-7021-85628-0010",
+   "file": "ls-7021-85628-0010.wav",
+   "text": "ON HUGE SILVER PLATTERS WERE PYRAMIDS OF TARTS AND CAKES AND RED WINE SPARKLED IN GLITTERING DECANTERS",
+   "voice": "librispeech speaker 7021",
+   "kind": "read",
+   "line": "ls-7021-85628-0010",
+   "end_s": 8.015,
+   "duration_s": 8.015
+  },
+  {
+   "id": "ls-260-123288-0007",
+   "file": "ls-260-123288-0007.wav",
+   "text": "THE WIND NEVER LULLS BUT TO ACQUIRE INCREASED STRENGTH THE VAST BANK OF HEAVY CLOUDS IS A HUGE RESERVOIR OF FEARFUL WINDY GUSTS AND RUSHING STORMS",
+   "voice": "librispeech speaker 260",
+   "kind": "read",
+   "line": "ls-260-123288-0007",
+   "end_s": 11.2,
+   "duration_s": 11.2
+  },
+  {
+   "id": "ls-2300-131720-0004",
+   "file": "ls-2300-131720-0004.wav",
+   "text": "OWING TO HIS INSISTENCE ON LOW PRESSURE DIRECT CURRENT FOR USE IN DENSELY POPULATED DISTRICTS AS THE ONLY SAFE AND TRULY UNIVERSAL PROFITABLE WAY OF DELIVERING ELECTRICAL ENERGY TO THE CONSUMERS EDISON HAS BEEN FREQUENTLY SPOKEN OF AS AN OPPONENT OF THE ALTERNATING CURRENT",
+   "voice": "librispeech speaker 2300",
+   "kind": "read",
+   "line": "ls-2300-131720-0004",
+   "end_s": 19.91,
+   "duration_s": 19.91
+  },
+  {
+   "id": "ls-61-70970-0011",
+   "file": "ls-61-70970-0011.wav",
+   "text": "AS ANY IN ENGLAND I WOULD SAY SAID GAMEWELL PROUDLY THAT IS IN HIS DAY",
+   "voice": "librispeech speaker 61",
+   "kind": "read",
+   "line": "ls-61-70970-0011",
+   "end_s": 6.075,
+   "duration_s": 6.075
+  },
+  {
+   "id": "d01-msg-samantha",
+   "file": "d01-msg-samantha.wav",
+   "text": "Running about ten minutes late, sorry! Start without me.",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d01-msg",
+   "end_s": 3.51,
+   "duration_s": 3.51
+  },
+  {
+   "id": "d01-msg-daniel",
+   "file": "d01-msg-daniel.wav",
+   "text": "Running about ten minutes late, sorry! Start without me.",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d01-msg",
+   "end_s": 3.769,
+   "duration_s": 3.769
+  },
+  {
+   "id": "d01-msg-karen",
+   "file": "d01-msg-karen.wav",
+   "text": "Running about ten minutes late, sorry! Start without me.",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d01-msg",
+   "end_s": 3.612,
+   "duration_s": 3.612
+  },
+  {
+   "id": "d01-msg-moira",
+   "file": "d01-msg-moira.wav",
+   "text": "Running about ten minutes late, sorry! Start without me.",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d01-msg",
+   "end_s": 3.576,
+   "duration_s": 3.576
+  },
+  {
+   "id": "d02-msg-samantha",
+   "file": "d02-msg-samantha.wav",
+   "text": "Can we push the call to Thursday at 3:30?",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d02-msg",
+   "end_s": 2.359,
+   "duration_s": 2.359
+  },
+  {
+   "id": "d02-msg-daniel",
+   "file": "d02-msg-daniel.wav",
+   "text": "Can we push the call to Thursday at 3:30?",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d02-msg",
+   "end_s": 2.558,
+   "duration_s": 2.558
+  },
+  {
+   "id": "d02-msg-karen",
+   "file": "d02-msg-karen.wav",
+   "text": "Can we push the call to Thursday at 3:30?",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d02-msg",
+   "end_s": 2.503,
+   "duration_s": 2.503
+  },
+  {
+   "id": "d02-msg-moira",
+   "file": "d02-msg-moira.wav",
+   "text": "Can we push the call to Thursday at 3:30?",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d02-msg",
+   "end_s": 2.723,
+   "duration_s": 2.723
+  },
+  {
+   "id": "d03-msg-samantha",
+   "file": "d03-msg-samantha.wav",
+   "text": "Thanks for the review. I fixed both comments and pushed again.",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d03-msg",
+   "end_s": 3.285,
+   "duration_s": 3.285
+  },
+  {
+   "id": "d03-msg-daniel",
+   "file": "d03-msg-daniel.wav",
+   "text": "Thanks for the review. I fixed both comments and pushed again.",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d03-msg",
+   "end_s": 3.545,
+   "duration_s": 3.545
+  },
+  {
+   "id": "d03-msg-karen",
+   "file": "d03-msg-karen.wav",
+   "text": "Thanks for the review. I fixed both comments and pushed again.",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d03-msg",
+   "end_s": 3.486,
+   "duration_s": 3.486
+  },
+  {
+   "id": "d03-msg-moira",
+   "file": "d03-msg-moira.wav",
+   "text": "Thanks for the review. I fixed both comments and pushed again.",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d03-msg",
+   "end_s": 3.827,
+   "duration_s": 3.827
+  },
+  {
+   "id": "d04-msg-samantha",
+   "file": "d04-msg-samantha.wav",
+   "text": "Do you want Thai or pizza tonight?",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d04-msg",
+   "end_s": 1.885,
+   "duration_s": 1.885
+  },
+  {
+   "id": "d04-msg-daniel",
+   "file": "d04-msg-daniel.wav",
+   "text": "Do you want Thai or pizza tonight?",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d04-msg",
+   "end_s": 1.953,
+   "duration_s": 1.953
+  },
+  {
+   "id": "d04-msg-karen",
+   "file": "d04-msg-karen.wav",
+   "text": "Do you want Thai or pizza tonight?",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d04-msg",
+   "end_s": 2.014,
+   "duration_s": 2.014
+  },
+  {
+   "id": "d04-msg-moira",
+   "file": "d04-msg-moira.wav",
+   "text": "Do you want Thai or pizza tonight?",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d04-msg",
+   "end_s": 2.015,
+   "duration_s": 2.015
+  },
+  {
+   "id": "d05-msg-samantha",
+   "file": "d05-msg-samantha.wav",
+   "text": "Just landed. I'll call you from the taxi.",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d05-msg",
+   "end_s": 2.429,
+   "duration_s": 2.429
+  },
+  {
+   "id": "d05-msg-daniel",
+   "file": "d05-msg-daniel.wav",
+   "text": "Just landed. I'll call you from the taxi.",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d05-msg",
+   "end_s": 2.597,
+   "duration_s": 2.597
+  },
+  {
+   "id": "d05-msg-karen",
+   "file": "d05-msg-karen.wav",
+   "text": "Just landed. I'll call you from the taxi.",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d05-msg",
+   "end_s": 2.502,
+   "duration_s": 2.502
+  },
+  {
+   "id": "d05-msg-moira",
+   "file": "d05-msg-moira.wav",
+   "text": "Just landed. I'll call you from the taxi.",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d05-msg",
+   "end_s": 2.576,
+   "duration_s": 2.576
+  },
+  {
+   "id": "d06-msg-samantha",
+   "file": "d06-msg-samantha.wav",
+   "text": "Happy birthday, Mom! Hope you have a wonderful day.",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d06-msg",
+   "end_s": 3.272,
+   "duration_s": 3.272
+  },
+  {
+   "id": "d06-msg-daniel",
+   "file": "d06-msg-daniel.wav",
+   "text": "Happy birthday, Mom! Hope you have a wonderful day.",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d06-msg",
+   "end_s": 3.328,
+   "duration_s": 3.328
+  },
+  {
+   "id": "d06-msg-karen",
+   "file": "d06-msg-karen.wav",
+   "text": "Happy birthday, Mom! Hope you have a wonderful day.",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d06-msg",
+   "end_s": 3.4,
+   "duration_s": 3.4
+  },
+  {
+   "id": "d06-msg-moira",
+   "file": "d06-msg-moira.wav",
+   "text": "Happy birthday, Mom! Hope you have a wonderful day.",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d06-msg",
+   "end_s": 3.294,
+   "duration_s": 3.294
+  },
+  {
+   "id": "d07-msg-samantha",
+   "file": "d07-msg-samantha.wav",
+   "text": "The build is green now, so feel free to merge it.",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d07-msg",
+   "end_s": 2.781,
+   "duration_s": 2.781
+  },
+  {
+   "id": "d07-msg-daniel",
+   "file": "d07-msg-daniel.wav",
+   "text": "The build is green now, so feel free to merge it.",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d07-msg",
+   "end_s": 3.03,
+   "duration_s": 3.03
+  },
+  {
+   "id": "d07-msg-karen",
+   "file": "d07-msg-karen.wav",
+   "text": "The build is green now, so feel free to merge it.",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d07-msg",
+   "end_s": 3.04,
+   "duration_s": 3.04
+  },
+  {
+   "id": "d07-msg-moira",
+   "file": "d07-msg-moira.wav",
+   "text": "The build is green now, so feel free to merge it.",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d07-msg",
+   "end_s": 2.94,
+   "duration_s": 2.94
+  },
+  {
+   "id": "d08-msg-samantha",
+   "file": "d08-msg-samantha.wav",
+   "text": "Quick question: is the demo still on for Friday morning?",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d08-msg",
+   "end_s": 3.142,
+   "duration_s": 3.142
+  },
+  {
+   "id": "d08-msg-daniel",
+   "file": "d08-msg-daniel.wav",
+   "text": "Quick question: is the demo still on for Friday morning?",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d08-msg",
+   "end_s": 3.228,
+   "duration_s": 3.228
+  },
+  {
+   "id": "d08-msg-karen",
+   "file": "d08-msg-karen.wav",
+   "text": "Quick question: is the demo still on for Friday morning?",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d08-msg",
+   "end_s": 3.204,
+   "duration_s": 3.204
+  },
+  {
+   "id": "d08-msg-moira",
+   "file": "d08-msg-moira.wav",
+   "text": "Quick question: is the demo still on for Friday morning?",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d08-msg",
+   "end_s": 3.172,
+   "duration_s": 3.172
+  },
+  {
+   "id": "d09-email-samantha",
+   "file": "d09-email-samantha.wav",
+   "text": "Hi Sarah, thanks for sending the contract over. I've read it, and the only change I'd ask for is in section four, where the payment date should be the first of the month.",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d09-email",
+   "end_s": 9.118,
+   "duration_s": 9.118
+  },
+  {
+   "id": "d09-email-daniel",
+   "file": "d09-email-daniel.wav",
+   "text": "Hi Sarah, thanks for sending the contract over. I've read it, and the only change I'd ask for is in section four, where the payment date should be the first of the month.",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d09-email",
+   "end_s": 9.672,
+   "duration_s": 9.672
+  },
+  {
+   "id": "d09-email-karen",
+   "file": "d09-email-karen.wav",
+   "text": "Hi Sarah, thanks for sending the contract over. I've read it, and the only change I'd ask for is in section four, where the payment date should be the first of the month.",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d09-email",
+   "end_s": 9.543,
+   "duration_s": 9.543
+  },
+  {
+   "id": "d09-email-moira",
+   "file": "d09-email-moira.wav",
+   "text": "Hi Sarah, thanks for sending the contract over. I've read it, and the only change I'd ask for is in section four, where the payment date should be the first of the month.",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d09-email",
+   "end_s": 9.889,
+   "duration_s": 9.889
+  },
+  {
+   "id": "d10-email-samantha",
+   "file": "d10-email-samantha.wav",
+   "text": "I'm writing to follow up on our conversation last week. Could you send me the updated numbers before Monday, so I can share them with the team?",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d10-email",
+   "end_s": 7.959,
+   "duration_s": 7.959
+  },
+  {
+   "id": "d10-email-daniel",
+   "file": "d10-email-daniel.wav",
+   "text": "I'm writing to follow up on our conversation last week. Could you send me the updated numbers before Monday, so I can share them with the team?",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d10-email",
+   "end_s": 8.206,
+   "duration_s": 8.206
+  },
+  {
+   "id": "d10-email-karen",
+   "file": "d10-email-karen.wav",
+   "text": "I'm writing to follow up on our conversation last week. Could you send me the updated numbers before Monday, so I can share them with the team?",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d10-email",
+   "end_s": 7.871,
+   "duration_s": 7.871
+  },
+  {
+   "id": "d10-email-moira",
+   "file": "d10-email-moira.wav",
+   "text": "I'm writing to follow up on our conversation last week. Could you send me the updated numbers before Monday, so I can share them with the team?",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d10-email",
+   "end_s": 8.378,
+   "duration_s": 8.378
+  },
+  {
+   "id": "d11-email-samantha",
+   "file": "d11-email-samantha.wav",
+   "text": "Unfortunately, I won't be able to make the offsite. Please send me the notes afterwards, and I'll catch up.",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d11-email",
+   "end_s": 6.222,
+   "duration_s": 6.222
+  },
+  {
+   "id": "d11-email-daniel",
+   "file": "d11-email-daniel.wav",
+   "text": "Unfortunately, I won't be able to make the offsite. Please send me the notes afterwards, and I'll catch up.",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d11-email",
+   "end_s": 6.569,
+   "duration_s": 6.569
+  },
+  {
+   "id": "d11-email-karen",
+   "file": "d11-email-karen.wav",
+   "text": "Unfortunately, I won't be able to make the offsite. Please send me the notes afterwards, and I'll catch up.",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d11-email",
+   "end_s": 6.367,
+   "duration_s": 6.367
+  },
+  {
+   "id": "d11-email-moira",
+   "file": "d11-email-moira.wav",
+   "text": "Unfortunately, I won't be able to make the offsite. Please send me the notes afterwards, and I'll catch up.",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d11-email",
+   "end_s": 7.007,
+   "duration_s": 7.007
+  },
+  {
+   "id": "d12-todo-samantha",
+   "file": "d12-todo-samantha.wav",
+   "text": "To do: buy milk, renew the passport, and book the dentist.",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d12-todo",
+   "end_s": 3.82,
+   "duration_s": 3.82
+  },
+  {
+   "id": "d12-todo-daniel",
+   "file": "d12-todo-daniel.wav",
+   "text": "To do: buy milk, renew the passport, and book the dentist.",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d12-todo",
+   "end_s": 4.245,
+   "duration_s": 4.245
+  },
+  {
+   "id": "d12-todo-karen",
+   "file": "d12-todo-karen.wav",
+   "text": "To do: buy milk, renew the passport, and book the dentist.",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d12-todo",
+   "end_s": 4.018,
+   "duration_s": 4.018
+  },
+  {
+   "id": "d12-todo-moira",
+   "file": "d12-todo-moira.wav",
+   "text": "To do: buy milk, renew the passport, and book the dentist.",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d12-todo",
+   "end_s": 4.228,
+   "duration_s": 4.228
+  },
+  {
+   "id": "d13-todo-samantha",
+   "file": "d13-todo-samantha.wav",
+   "text": "Tomorrow I need to finish the report, call the bank, and pick up the dry cleaning.",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d13-todo",
+   "end_s": 4.68,
+   "duration_s": 4.68
+  },
+  {
+   "id": "d13-todo-daniel",
+   "file": "d13-todo-daniel.wav",
+   "text": "Tomorrow I need to finish the report, call the bank, and pick up the dry cleaning.",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d13-todo",
+   "end_s": 4.92,
+   "duration_s": 4.92
+  },
+  {
+   "id": "d13-todo-karen",
+   "file": "d13-todo-karen.wav",
+   "text": "Tomorrow I need to finish the report, call the bank, and pick up the dry cleaning.",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d13-todo",
+   "end_s": 4.751,
+   "duration_s": 4.751
+  },
+  {
+   "id": "d13-todo-moira",
+   "file": "d13-todo-moira.wav",
+   "text": "Tomorrow I need to finish the report, call the bank, and pick up the dry cleaning.",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d13-todo",
+   "end_s": 4.987,
+   "duration_s": 4.987
+  },
+  {
+   "id": "d14-todo-samantha",
+   "file": "d14-todo-samantha.wav",
+   "text": "Remind me to water the plants on Sunday.",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d14-todo",
+   "end_s": 2.19,
+   "duration_s": 2.19
+  },
+  {
+   "id": "d14-todo-daniel",
+   "file": "d14-todo-daniel.wav",
+   "text": "Remind me to water the plants on Sunday.",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d14-todo",
+   "end_s": 2.395,
+   "duration_s": 2.395
+  },
+  {
+   "id": "d14-todo-karen",
+   "file": "d14-todo-karen.wav",
+   "text": "Remind me to water the plants on Sunday.",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d14-todo",
+   "end_s": 2.215,
+   "duration_s": 2.215
+  },
+  {
+   "id": "d14-todo-moira",
+   "file": "d14-todo-moira.wav",
+   "text": "Remind me to water the plants on Sunday.",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d14-todo",
+   "end_s": 2.309,
+   "duration_s": 2.309
+  },
+  {
+   "id": "d15-note-samantha",
+   "file": "d15-note-samantha.wav",
+   "text": "Idea for the app: let each window remember its own voice.",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d15-note",
+   "end_s": 3.183,
+   "duration_s": 3.183
+  },
+  {
+   "id": "d15-note-daniel",
+   "file": "d15-note-daniel.wav",
+   "text": "Idea for the app: let each window remember its own voice.",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d15-note",
+   "end_s": 3.46,
+   "duration_s": 3.46
+  },
+  {
+   "id": "d15-note-karen",
+   "file": "d15-note-karen.wav",
+   "text": "Idea for the app: let each window remember its own voice.",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d15-note",
+   "end_s": 3.303,
+   "duration_s": 3.303
+  },
+  {
+   "id": "d15-note-moira",
+   "file": "d15-note-moira.wav",
+   "text": "Idea for the app: let each window remember its own voice.",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d15-note",
+   "end_s": 3.417,
+   "duration_s": 3.417
+  },
+  {
+   "id": "d16-note-samantha",
+   "file": "d16-note-samantha.wav",
+   "text": "Meeting notes: we agreed to ship the beta next week, and Tom will write the release notes.",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d16-note",
+   "end_s": 5.076,
+   "duration_s": 5.076
+  },
+  {
+   "id": "d16-note-daniel",
+   "file": "d16-note-daniel.wav",
+   "text": "Meeting notes: we agreed to ship the beta next week, and Tom will write the release notes.",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d16-note",
+   "end_s": 5.369,
+   "duration_s": 5.369
+  },
+  {
+   "id": "d16-note-karen",
+   "file": "d16-note-karen.wav",
+   "text": "Meeting notes: we agreed to ship the beta next week, and Tom will write the release notes.",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d16-note",
+   "end_s": 5.17,
+   "duration_s": 5.17
+  },
+  {
+   "id": "d16-note-moira",
+   "file": "d16-note-moira.wav",
+   "text": "Meeting notes: we agreed to ship the beta next week, and Tom will write the release notes.",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d16-note",
+   "end_s": 5.386,
+   "duration_s": 5.386
+  },
+  {
+   "id": "d17-note-samantha",
+   "file": "d17-note-samantha.wav",
+   "text": "The bug only happens when the network drops during the upload.",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d17-note",
+   "end_s": 3.055,
+   "duration_s": 3.055
+  },
+  {
+   "id": "d17-note-daniel",
+   "file": "d17-note-daniel.wav",
+   "text": "The bug only happens when the network drops during the upload.",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d17-note",
+   "end_s": 3.383,
+   "duration_s": 3.383
+  },
+  {
+   "id": "d17-note-karen",
+   "file": "d17-note-karen.wav",
+   "text": "The bug only happens when the network drops during the upload.",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d17-note",
+   "end_s": 3.241,
+   "duration_s": 3.241
+  },
+  {
+   "id": "d17-note-moira",
+   "file": "d17-note-moira.wav",
+   "text": "The bug only happens when the network drops during the upload.",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d17-note",
+   "end_s": 3.479,
+   "duration_s": 3.479
+  },
+  {
+   "id": "d18-names-samantha",
+   "file": "d18-names-samantha.wav",
+   "text": "Ask Priya Ramanathan whether Joaquin can join the call.",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d18-names",
+   "end_s": 2.882,
+   "duration_s": 2.882
+  },
+  {
+   "id": "d18-names-daniel",
+   "file": "d18-names-daniel.wav",
+   "text": "Ask Priya Ramanathan whether Joaquin can join the call.",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d18-names",
+   "end_s": 3.042,
+   "duration_s": 3.042
+  },
+  {
+   "id": "d18-names-karen",
+   "file": "d18-names-karen.wav",
+   "text": "Ask Priya Ramanathan whether Joaquin can join the call.",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d18-names",
+   "end_s": 2.903,
+   "duration_s": 2.903
+  },
+  {
+   "id": "d18-names-moira",
+   "file": "d18-names-moira.wav",
+   "text": "Ask Priya Ramanathan whether Joaquin can join the call.",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d18-names",
+   "end_s": 3.138,
+   "duration_s": 3.138
+  },
+  {
+   "id": "d19-names-samantha",
+   "file": "d19-names-samantha.wav",
+   "text": "Send the invite to Mei Lin, Oluwaseun Adeyemi, and Siobhan O'Connor.",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d19-names",
+   "end_s": 4.158,
+   "duration_s": 4.158
+  },
+  {
+   "id": "d19-names-daniel",
+   "file": "d19-names-daniel.wav",
+   "text": "Send the invite to Mei Lin, Oluwaseun Adeyemi, and Siobhan O'Connor.",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d19-names",
+   "end_s": 4.389,
+   "duration_s": 4.389
+  },
+  {
+   "id": "d19-names-karen",
+   "file": "d19-names-karen.wav",
+   "text": "Send the invite to Mei Lin, Oluwaseun Adeyemi, and Siobhan O'Connor.",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d19-names",
+   "end_s": 4.298,
+   "duration_s": 4.298
+  },
+  {
+   "id": "d19-names-moira",
+   "file": "d19-names-moira.wav",
+   "text": "Send the invite to Mei Lin, Oluwaseun Adeyemi, and Siobhan O'Connor.",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d19-names",
+   "end_s": 4.433,
+   "duration_s": 4.433
+  },
+  {
+   "id": "d20-names-samantha",
+   "file": "d20-names-samantha.wav",
+   "text": "Dr. Patel moved my appointment to next Tuesday.",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d20-names",
+   "end_s": 2.889,
+   "duration_s": 2.889
+  },
+  {
+   "id": "d20-names-daniel",
+   "file": "d20-names-daniel.wav",
+   "text": "Dr. Patel moved my appointment to next Tuesday.",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d20-names",
+   "end_s": 3.011,
+   "duration_s": 3.011
+  },
+  {
+   "id": "d20-names-karen",
+   "file": "d20-names-karen.wav",
+   "text": "Dr. Patel moved my appointment to next Tuesday.",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d20-names",
+   "end_s": 2.992,
+   "duration_s": 2.992
+  },
+  {
+   "id": "d20-names-moira",
+   "file": "d20-names-moira.wav",
+   "text": "Dr. Patel moved my appointment to next Tuesday.",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d20-names",
+   "end_s": 3.102,
+   "duration_s": 3.102
+  },
+  {
+   "id": "d21-names-samantha",
+   "file": "d21-names-samantha.wav",
+   "text": "Lunch with Kenji and Anneliese at the Italian place on Elm Street.",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d21-names",
+   "end_s": 3.514,
+   "duration_s": 3.514
+  },
+  {
+   "id": "d21-names-daniel",
+   "file": "d21-names-daniel.wav",
+   "text": "Lunch with Kenji and Anneliese at the Italian place on Elm Street.",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d21-names",
+   "end_s": 3.606,
+   "duration_s": 3.606
+  },
+  {
+   "id": "d21-names-karen",
+   "file": "d21-names-karen.wav",
+   "text": "Lunch with Kenji and Anneliese at the Italian place on Elm Street.",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d21-names",
+   "end_s": 3.575,
+   "duration_s": 3.575
+  },
+  {
+   "id": "d21-names-moira",
+   "file": "d21-names-moira.wav",
+   "text": "Lunch with Kenji and Anneliese at the Italian place on Elm Street.",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d21-names",
+   "end_s": 3.745,
+   "duration_s": 3.745
+  },
+  {
+   "id": "d22-time-samantha",
+   "file": "d22-time-samantha.wav",
+   "text": "The flight leaves at 6:45 a.m. on March 23rd.",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d22-time",
+   "end_s": 3.261,
+   "duration_s": 3.261
+  },
+  {
+   "id": "d22-time-daniel",
+   "file": "d22-time-daniel.wav",
+   "text": "The flight leaves at 6:45 a.m. on March 23rd.",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d22-time",
+   "end_s": 3.897,
+   "duration_s": 3.897
+  },
+  {
+   "id": "d22-time-karen",
+   "file": "d22-time-karen.wav",
+   "text": "The flight leaves at 6:45 a.m. on March 23rd.",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d22-time",
+   "end_s": 3.424,
+   "duration_s": 3.424
+  },
+  {
+   "id": "d22-time-moira",
+   "file": "d22-time-moira.wav",
+   "text": "The flight leaves at 6:45 a.m. on March 23rd.",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d22-time",
+   "end_s": 3.91,
+   "duration_s": 3.91
+  },
+  {
+   "id": "d23-time-samantha",
+   "file": "d23-time-samantha.wav",
+   "text": "Let's meet at noon on Friday, the 14th.",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d23-time",
+   "end_s": 2.589,
+   "duration_s": 2.589
+  },
+  {
+   "id": "d23-time-daniel",
+   "file": "d23-time-daniel.wav",
+   "text": "Let's meet at noon on Friday, the 14th.",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d23-time",
+   "end_s": 2.726,
+   "duration_s": 2.726
+  },
+  {
+   "id": "d23-time-karen",
+   "file": "d23-time-karen.wav",
+   "text": "Let's meet at noon on Friday, the 14th.",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d23-time",
+   "end_s": 2.549,
+   "duration_s": 2.549
+  },
+  {
+   "id": "d23-time-moira",
+   "file": "d23-time-moira.wav",
+   "text": "Let's meet at noon on Friday, the 14th.",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d23-time",
+   "end_s": 2.773,
+   "duration_s": 2.773
+  },
+  {
+   "id": "d24-time-samantha",
+   "file": "d24-time-samantha.wav",
+   "text": "The standup moved from 9:15 to 9:30, starting next Monday.",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d24-time",
+   "end_s": 4.16,
+   "duration_s": 4.16
+  },
+  {
+   "id": "d24-time-daniel",
+   "file": "d24-time-daniel.wav",
+   "text": "The standup moved from 9:15 to 9:30, starting next Monday.",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d24-time",
+   "end_s": 4.534,
+   "duration_s": 4.534
+  },
+  {
+   "id": "d24-time-karen",
+   "file": "d24-time-karen.wav",
+   "text": "The standup moved from 9:15 to 9:30, starting next Monday.",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d24-time",
+   "end_s": 4.39,
+   "duration_s": 4.39
+  },
+  {
+   "id": "d24-time-moira",
+   "file": "d24-time-moira.wav",
+   "text": "The standup moved from 9:15 to 9:30, starting next Monday.",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d24-time",
+   "end_s": 4.61,
+   "duration_s": 4.61
+  },
+  {
+   "id": "d25-money-samantha",
+   "file": "d25-money-samantha.wav",
+   "text": "Dinner came to $84.50, so you owe me $42.25.",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d25-money",
+   "end_s": 5.941,
+   "duration_s": 5.941
+  },
+  {
+   "id": "d25-money-daniel",
+   "file": "d25-money-daniel.wav",
+   "text": "Dinner came to $84.50, so you owe me $42.25.",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d25-money",
+   "end_s": 5.964,
+   "duration_s": 5.964
+  },
+  {
+   "id": "d25-money-karen",
+   "file": "d25-money-karen.wav",
+   "text": "Dinner came to $84.50, so you owe me $42.25.",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d25-money",
+   "end_s": 5.944,
+   "duration_s": 5.944
+  },
+  {
+   "id": "d25-money-moira",
+   "file": "d25-money-moira.wav",
+   "text": "Dinner came to $84.50, so you owe me $42.25.",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d25-money",
+   "end_s": 6.13,
+   "duration_s": 6.13
+  },
+  {
+   "id": "d26-money-samantha",
+   "file": "d26-money-samantha.wav",
+   "text": "The quote was $1,200 for the first month and $950 after that.",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d26-money",
+   "end_s": 5.27,
+   "duration_s": 5.27
+  },
+  {
+   "id": "d26-money-daniel",
+   "file": "d26-money-daniel.wav",
+   "text": "The quote was $1,200 for the first month and $950 after that.",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d26-money",
+   "end_s": 5.553,
+   "duration_s": 5.553
+  },
+  {
+   "id": "d26-money-karen",
+   "file": "d26-money-karen.wav",
+   "text": "The quote was $1,200 for the first month and $950 after that.",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d26-money",
+   "end_s": 5.181,
+   "duration_s": 5.181
+  },
+  {
+   "id": "d26-money-moira",
+   "file": "d26-money-moira.wav",
+   "text": "The quote was $1,200 for the first month and $950 after that.",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d26-money",
+   "end_s": 5.544,
+   "duration_s": 5.544
+  },
+  {
+   "id": "d27-money-samantha",
+   "file": "d27-money-samantha.wav",
+   "text": "Rent goes up by 3% in January.",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d27-money",
+   "end_s": 2.348,
+   "duration_s": 2.348
+  },
+  {
+   "id": "d27-money-daniel",
+   "file": "d27-money-daniel.wav",
+   "text": "Rent goes up by 3% in January.",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d27-money",
+   "end_s": 2.481,
+   "duration_s": 2.481
+  },
+  {
+   "id": "d27-money-karen",
+   "file": "d27-money-karen.wav",
+   "text": "Rent goes up by 3% in January.",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d27-money",
+   "end_s": 2.39,
+   "duration_s": 2.39
+  },
+  {
+   "id": "d27-money-moira",
+   "file": "d27-money-moira.wav",
+   "text": "Rent goes up by 3% in January.",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d27-money",
+   "end_s": 2.438,
+   "duration_s": 2.438
+  },
+  {
+   "id": "d28-number-samantha",
+   "file": "d28-number-samantha.wav",
+   "text": "My new number is 415-555-0192.",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d28-number",
+   "end_s": 4.532,
+   "duration_s": 4.532
+  },
+  {
+   "id": "d28-number-daniel",
+   "file": "d28-number-daniel.wav",
+   "text": "My new number is 415-555-0192.",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d28-number",
+   "end_s": 4.855,
+   "duration_s": 4.855
+  },
+  {
+   "id": "d28-number-karen",
+   "file": "d28-number-karen.wav",
+   "text": "My new number is 415-555-0192.",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d28-number",
+   "end_s": 4.49,
+   "duration_s": 4.49
+  },
+  {
+   "id": "d28-number-moira",
+   "file": "d28-number-moira.wav",
+   "text": "My new number is 415-555-0192.",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d28-number",
+   "end_s": 4.925,
+   "duration_s": 4.925
+  },
+  {
+   "id": "d29-number-samantha",
+   "file": "d29-number-samantha.wav",
+   "text": "The order number is 7 4 2 9 1, placed on the 2nd of June.",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d29-number",
+   "end_s": 4.122,
+   "duration_s": 4.122
+  },
+  {
+   "id": "d29-number-daniel",
+   "file": "d29-number-daniel.wav",
+   "text": "The order number is 7 4 2 9 1, placed on the 2nd of June.",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d29-number",
+   "end_s": 4.345,
+   "duration_s": 4.345
+  },
+  {
+   "id": "d29-number-karen",
+   "file": "d29-number-karen.wav",
+   "text": "The order number is 7 4 2 9 1, placed on the 2nd of June.",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d29-number",
+   "end_s": 4.146,
+   "duration_s": 4.146
+  },
+  {
+   "id": "d29-number-moira",
+   "file": "d29-number-moira.wav",
+   "text": "The order number is 7 4 2 9 1, placed on the 2nd of June.",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d29-number",
+   "end_s": 4.197,
+   "duration_s": 4.197
+  },
+  {
+   "id": "d30-number-samantha",
+   "file": "d30-number-samantha.wav",
+   "text": "We had 12 sign-ups yesterday and 31 today.",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d30-number",
+   "end_s": 2.773,
+   "duration_s": 2.773
+  },
+  {
+   "id": "d30-number-daniel",
+   "file": "d30-number-daniel.wav",
+   "text": "We had 12 sign-ups yesterday and 31 today.",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d30-number",
+   "end_s": 3.139,
+   "duration_s": 3.139
+  },
+  {
+   "id": "d30-number-karen",
+   "file": "d30-number-karen.wav",
+   "text": "We had 12 sign-ups yesterday and 31 today.",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d30-number",
+   "end_s": 3.011,
+   "duration_s": 3.011
+  },
+  {
+   "id": "d30-number-moira",
+   "file": "d30-number-moira.wav",
+   "text": "We had 12 sign-ups yesterday and 31 today.",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d30-number",
+   "end_s": 2.994,
+   "duration_s": 2.994
+  },
+  {
+   "id": "d31-product-samantha",
+   "file": "d31-product-samantha.wav",
+   "text": "Open a pull request on GitHub and tag me as a reviewer.",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d31-product",
+   "end_s": 2.889,
+   "duration_s": 2.889
+  },
+  {
+   "id": "d31-product-daniel",
+   "file": "d31-product-daniel.wav",
+   "text": "Open a pull request on GitHub and tag me as a reviewer.",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d31-product",
+   "end_s": 2.925,
+   "duration_s": 2.925
+  },
+  {
+   "id": "d31-product-karen",
+   "file": "d31-product-karen.wav",
+   "text": "Open a pull request on GitHub and tag me as a reviewer.",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d31-product",
+   "end_s": 2.932,
+   "duration_s": 2.932
+  },
+  {
+   "id": "d31-product-moira",
+   "file": "d31-product-moira.wav",
+   "text": "Open a pull request on GitHub and tag me as a reviewer.",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d31-product",
+   "end_s": 3.077,
+   "duration_s": 3.077
+  },
+  {
+   "id": "d32-product-samantha",
+   "file": "d32-product-samantha.wav",
+   "text": "The sign-in page uses Clerk, and the dashboard is built with Next.js.",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d32-product",
+   "end_s": 4.135,
+   "duration_s": 4.135
+  },
+  {
+   "id": "d32-product-daniel",
+   "file": "d32-product-daniel.wav",
+   "text": "The sign-in page uses Clerk, and the dashboard is built with Next.js.",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d32-product",
+   "end_s": 4.506,
+   "duration_s": 4.506
+  },
+  {
+   "id": "d32-product-karen",
+   "file": "d32-product-karen.wav",
+   "text": "The sign-in page uses Clerk, and the dashboard is built with Next.js.",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d32-product",
+   "end_s": 4.154,
+   "duration_s": 4.154
+  },
+  {
+   "id": "d32-product-moira",
+   "file": "d32-product-moira.wav",
+   "text": "The sign-in page uses Clerk, and the dashboard is built with Next.js.",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d32-product",
+   "end_s": 4.42,
+   "duration_s": 4.42
+  },
+  {
+   "id": "d35-product-samantha",
+   "file": "d35-product-samantha.wav",
+   "text": "Check whether the Clerk webhook fires when an organization is deleted.",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d35-product",
+   "end_s": 3.418,
+   "duration_s": 3.418
+  },
+  {
+   "id": "d35-product-daniel",
+   "file": "d35-product-daniel.wav",
+   "text": "Check whether the Clerk webhook fires when an organization is deleted.",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d35-product",
+   "end_s": 3.633,
+   "duration_s": 3.633
+  },
+  {
+   "id": "d35-product-karen",
+   "file": "d35-product-karen.wav",
+   "text": "Check whether the Clerk webhook fires when an organization is deleted.",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d35-product",
+   "end_s": 3.594,
+   "duration_s": 3.594
+  },
+  {
+   "id": "d35-product-moira",
+   "file": "d35-product-moira.wav",
+   "text": "Check whether the Clerk webhook fires when an organization is deleted.",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d35-product",
+   "end_s": 3.751,
+   "duration_s": 3.751
+  },
+  {
+   "id": "d36-product-samantha",
+   "file": "d36-product-samantha.wav",
+   "text": "I pushed the Next.js upgrade to GitHub, but the preview build failed.",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d36-product",
+   "end_s": 3.871,
+   "duration_s": 3.871
+  },
+  {
+   "id": "d36-product-daniel",
+   "file": "d36-product-daniel.wav",
+   "text": "I pushed the Next.js upgrade to GitHub, but the preview build failed.",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d36-product",
+   "end_s": 4.185,
+   "duration_s": 4.185
+  },
+  {
+   "id": "d36-product-karen",
+   "file": "d36-product-karen.wav",
+   "text": "I pushed the Next.js upgrade to GitHub, but the preview build failed.",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d36-product",
+   "end_s": 4.103,
+   "duration_s": 4.103
+  },
+  {
+   "id": "d36-product-moira",
+   "file": "d36-product-moira.wav",
+   "text": "I pushed the Next.js upgrade to GitHub, but the preview build failed.",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d36-product",
+   "end_s": 4.386,
+   "duration_s": 4.386
+  },
+  {
+   "id": "d39-long-samantha",
+   "file": "d39-long-samantha.wav",
+   "text": "So the plan for this week is simple: Monday and Tuesday on the migration, Wednesday on reviews, and the rest of the week on the dictation experiment.",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d39-long",
+   "end_s": 8.145,
+   "duration_s": 8.145
+  },
+  {
+   "id": "d39-long-daniel",
+   "file": "d39-long-daniel.wav",
+   "text": "So the plan for this week is simple: Monday and Tuesday on the migration, Wednesday on reviews, and the rest of the week on the dictation experiment.",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d39-long",
+   "end_s": 8.412,
+   "duration_s": 8.412
+  },
+  {
+   "id": "d39-long-karen",
+   "file": "d39-long-karen.wav",
+   "text": "So the plan for this week is simple: Monday and Tuesday on the migration, Wednesday on reviews, and the rest of the week on the dictation experiment.",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d39-long",
+   "end_s": 8.49,
+   "duration_s": 8.49
+  },
+  {
+   "id": "d39-long-moira",
+   "file": "d39-long-moira.wav",
+   "text": "So the plan for this week is simple: Monday and Tuesday on the migration, Wednesday on reviews, and the rest of the week on the dictation experiment.",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d39-long",
+   "end_s": 8.448,
+   "duration_s": 8.448
+  },
+  {
+   "id": "d40-long-samantha",
+   "file": "d40-long-samantha.wav",
+   "text": "If the test passes on the server but fails on my laptop, the difference is probably the model version, not the code.",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d40-long",
+   "end_s": 6.4,
+   "duration_s": 6.4
+  },
+  {
+   "id": "d40-long-daniel",
+   "file": "d40-long-daniel.wav",
+   "text": "If the test passes on the server but fails on my laptop, the difference is probably the model version, not the code.",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d40-long",
+   "end_s": 6.625,
+   "duration_s": 6.625
+  },
+  {
+   "id": "d40-long-karen",
+   "file": "d40-long-karen.wav",
+   "text": "If the test passes on the server but fails on my laptop, the difference is probably the model version, not the code.",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d40-long",
+   "end_s": 6.371,
+   "duration_s": 6.371
+  },
+  {
+   "id": "d40-long-moira",
+   "file": "d40-long-moira.wav",
+   "text": "If the test passes on the server but fails on my laptop, the difference is probably the model version, not the code.",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d40-long",
+   "end_s": 6.509,
+   "duration_s": 6.509
+  },
+  {
+   "id": "d41-question-samantha",
+   "file": "d41-question-samantha.wav",
+   "text": "What time does the pharmacy close on Saturdays?",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d41-question",
+   "end_s": 2.612,
+   "duration_s": 2.612
+  },
+  {
+   "id": "d41-question-daniel",
+   "file": "d41-question-daniel.wav",
+   "text": "What time does the pharmacy close on Saturdays?",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d41-question",
+   "end_s": 2.804,
+   "duration_s": 2.804
+  },
+  {
+   "id": "d41-question-karen",
+   "file": "d41-question-karen.wav",
+   "text": "What time does the pharmacy close on Saturdays?",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d41-question",
+   "end_s": 2.698,
+   "duration_s": 2.698
+  },
+  {
+   "id": "d41-question-moira",
+   "file": "d41-question-moira.wav",
+   "text": "What time does the pharmacy close on Saturdays?",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d41-question",
+   "end_s": 2.796,
+   "duration_s": 2.796
+  },
+  {
+   "id": "d42-question-samantha",
+   "file": "d42-question-samantha.wav",
+   "text": "Did you already pay the electricity bill, or should I?",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d42-question",
+   "end_s": 3.109,
+   "duration_s": 3.109
+  },
+  {
+   "id": "d42-question-daniel",
+   "file": "d42-question-daniel.wav",
+   "text": "Did you already pay the electricity bill, or should I?",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d42-question",
+   "end_s": 3.151,
+   "duration_s": 3.151
+  },
+  {
+   "id": "d42-question-karen",
+   "file": "d42-question-karen.wav",
+   "text": "Did you already pay the electricity bill, or should I?",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d42-question",
+   "end_s": 3.163,
+   "duration_s": 3.163
+  },
+  {
+   "id": "d42-question-moira",
+   "file": "d42-question-moira.wav",
+   "text": "Did you already pay the electricity bill, or should I?",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d42-question",
+   "end_s": 3.171,
+   "duration_s": 3.171
+  },
+  {
+   "id": "d43-short-samantha",
+   "file": "d43-short-samantha.wav",
+   "text": "Sounds good.",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d43-short",
+   "end_s": 0.681,
+   "duration_s": 0.681
+  },
+  {
+   "id": "d43-short-daniel",
+   "file": "d43-short-daniel.wav",
+   "text": "Sounds good.",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d43-short",
+   "end_s": 0.708,
+   "duration_s": 0.708
+  },
+  {
+   "id": "d43-short-karen",
+   "file": "d43-short-karen.wav",
+   "text": "Sounds good.",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d43-short",
+   "end_s": 0.762,
+   "duration_s": 0.762
+  },
+  {
+   "id": "d43-short-moira",
+   "file": "d43-short-moira.wav",
+   "text": "Sounds good.",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d43-short",
+   "end_s": 0.732,
+   "duration_s": 0.732
+  },
+  {
+   "id": "d44-short-samantha",
+   "file": "d44-short-samantha.wav",
+   "text": "Yes, let's do it.",
+   "voice": "Samantha",
+   "kind": "dictation",
+   "line": "d44-short",
+   "end_s": 1.337,
+   "duration_s": 1.337
+  },
+  {
+   "id": "d44-short-daniel",
+   "file": "d44-short-daniel.wav",
+   "text": "Yes, let's do it.",
+   "voice": "Daniel",
+   "kind": "dictation",
+   "line": "d44-short",
+   "end_s": 1.549,
+   "duration_s": 1.549
+  },
+  {
+   "id": "d44-short-karen",
+   "file": "d44-short-karen.wav",
+   "text": "Yes, let's do it.",
+   "voice": "Karen",
+   "kind": "dictation",
+   "line": "d44-short",
+   "end_s": 1.519,
+   "duration_s": 1.519
+  },
+  {
+   "id": "d44-short-moira",
+   "file": "d44-short-moira.wav",
+   "text": "Yes, let's do it.",
+   "voice": "Moira",
+   "kind": "dictation",
+   "line": "d44-short",
+   "end_s": 1.42,
+   "duration_s": 1.42
+  }
+ ]
+}

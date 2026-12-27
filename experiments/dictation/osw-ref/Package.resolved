@@ -1,0 +1,24 @@
+{
+  "originHash" : "0132f0e8a17853537e60fff9aea24cca5315421e6e6da3b83cb559fcb5ec38f5",
+  "pins" : [
+    {
+      "identity" : "fluidaudio-0.18.3",
+      "kind" : "localSourceControl",
+      "location" : "https://github.com/FluidInference/FluidAudio.git",
+      "state" : {
+        "revision" : "428d13cc31e3fa1af05d26af3b0912445306aec1",
+        "version" : "0.18.3"
+      }
+    },
+    {
+      "identity" : "grdb.swift",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/groue/GRDB.swift.git",
+      "state" : {
+        "revision" : "ba709ef3c4976c5bde0eea7e997d6a7e31ac1c8d",
+        "version" : "7.12.1"
+      }
+    }
+  ],
+  "version" : 3
+}

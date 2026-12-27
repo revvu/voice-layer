@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "name": "date",
+  "command": "/bin/date",
+  "about": "date prints the current date and time; date +%A prints only the weekday. Give each argument as its own string, as a shell would split the command: [\"list\", \"--date\", \"2026-12-02\"], never [\"list --date 2026-12-02\"].",
+  "model": "mlx-community/gemma-4-e4b-it-4bit",
+  "confirm": "never"
+}

@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "name": "cal",
+  "tools": [
+    {
+      "name": "cal",
+      "command": "/usr/bin/cal",
+      "about": "cal prints this month's calendar; cal -y prints the whole year."
+    }
+  ]
+}

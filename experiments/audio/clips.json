@@ -1,0 +1,476 @@
+{
+ "sample_rate": 16000,
+ "trailing_silence_s": 1.0,
+ "clips": [
+  {
+   "id": "s01-greeting-heart",
+   "file": "s01-greeting-heart.wav",
+   "text": "Hey, good morning! How's it going?",
+   "voice": "heart",
+   "kind": "turn",
+   "end_s": 2.167,
+   "duration_s": 3.167
+  },
+  {
+   "id": "s02-fact-heart",
+   "file": "s02-fact-heart.wav",
+   "text": "How far away is the moon, roughly?",
+   "voice": "heart",
+   "kind": "turn",
+   "end_s": 1.813,
+   "duration_s": 2.813
+  },
+  {
+   "id": "s03-advice-heart",
+   "file": "s03-advice-heart.wav",
+   "text": "I keep waking up tired even after eight hours of sleep. Any idea what I should try?",
+   "voice": "heart",
+   "kind": "turn",
+   "end_s": 4.817,
+   "duration_s": 5.817
+  },
+  {
+   "id": "s04-opinion-heart",
+   "file": "s04-opinion-heart.wav",
+   "text": "Do you think it's better to read a book before watching the movie?",
+   "voice": "heart",
+   "kind": "turn",
+   "end_s": 2.894,
+   "duration_s": 3.894
+  },
+  {
+   "id": "s05-story-heart",
+   "file": "s05-story-heart.wav",
+   "text": "Tell me a very short story about a cat who learns to fly.",
+   "voice": "heart",
+   "kind": "turn",
+   "end_s": 2.998,
+   "duration_s": 3.998
+  },
+  {
+   "id": "s06-why-heart",
+   "file": "s06-why-heart.wav",
+   "text": "Why is the sky blue?",
+   "voice": "heart",
+   "kind": "turn",
+   "end_s": 1.074,
+   "duration_s": 2.074
+  },
+  {
+   "id": "s07-howto-heart",
+   "file": "s07-howto-heart.wav",
+   "text": "What's the quickest way to boil an egg so the yolk is still soft?",
+   "voice": "heart",
+   "kind": "turn",
+   "end_s": 3.088,
+   "duration_s": 4.088
+  },
+  {
+   "id": "s08-recommend-heart",
+   "file": "s08-recommend-heart.wav",
+   "text": "I want to pick up a new hobby this winter. What would you suggest?",
+   "voice": "heart",
+   "kind": "turn",
+   "end_s": 3.449,
+   "duration_s": 4.449
+  },
+  {
+   "id": "s09-explain-heart",
+   "file": "s09-explain-heart.wav",
+   "text": "Can you explain what inflation is in simple words?",
+   "voice": "heart",
+   "kind": "turn",
+   "end_s": 2.646,
+   "duration_s": 3.646
+  },
+  {
+   "id": "s10-math-heart",
+   "file": "s10-math-heart.wav",
+   "text": "If I save forty dollars a week, how much will I have after a year?",
+   "voice": "heart",
+   "kind": "turn",
+   "end_s": 3.79,
+   "duration_s": 4.79
+  },
+  {
+   "id": "s11-feeling-heart",
+   "file": "s11-feeling-heart.wav",
+   "text": "I'm a bit nervous about a job interview tomorrow.",
+   "voice": "heart",
+   "kind": "turn",
+   "end_s": 2.711,
+   "duration_s": 3.711
+  },
+  {
+   "id": "s12-joke-heart",
+   "file": "s12-joke-heart.wav",
+   "text": "Tell me a joke.",
+   "voice": "heart",
+   "kind": "turn",
+   "end_s": 0.825,
+   "duration_s": 1.825
+  },
+  {
+   "id": "s13-define-heart",
+   "file": "s13-define-heart.wav",
+   "text": "What does the word serendipity mean?",
+   "voice": "heart",
+   "kind": "turn",
+   "end_s": 1.679,
+   "duration_s": 2.679
+  },
+  {
+   "id": "s14-compare-heart",
+   "file": "s14-compare-heart.wav",
+   "text": "Which is healthier, coffee or tea?",
+   "voice": "heart",
+   "kind": "turn",
+   "end_s": 1.752,
+   "duration_s": 2.752
+  },
+  {
+   "id": "s15-plan-heart",
+   "file": "s15-plan-heart.wav",
+   "text": "I have a free Saturday in the city. What should I do?",
+   "voice": "heart",
+   "kind": "turn",
+   "end_s": 2.962,
+   "duration_s": 3.962
+  },
+  {
+   "id": "s16-curious-heart",
+   "file": "s16-curious-heart.wav",
+   "text": "What's something surprising about octopuses?",
+   "voice": "heart",
+   "kind": "turn",
+   "end_s": 2.071,
+   "duration_s": 3.071
+  },
+  {
+   "id": "h01-names-heart",
+   "file": "h01-names-heart.wav",
+   "text": "Can you remind Priya Ramanathan and Joaquin Oyelaran about Thursday's meeting?",
+   "voice": "heart",
+   "kind": "hard",
+   "end_s": 4.435,
+   "duration_s": 5.435
+  },
+  {
+   "id": "h02-numbers-heart",
+   "file": "h02-numbers-heart.wav",
+   "text": "My flight is UA 2417, leaving at 6:45 on March 23rd from gate B12.",
+   "voice": "heart",
+   "kind": "hard",
+   "end_s": 6.447,
+   "duration_s": 7.447
+  },
+  {
+   "id": "h03-money-heart",
+   "file": "h03-money-heart.wav",
+   "text": "I spent three hundred and twelve dollars and forty cents on groceries this month.",
+   "voice": "heart",
+   "kind": "hard",
+   "end_s": 4.524,
+   "duration_s": 5.524
+  },
+  {
+   "id": "h04-places-heart",
+   "file": "h04-places-heart.wav",
+   "text": "Is Reykjavik further north than Troms\u00f8 or Arkhangelsk?",
+   "voice": "heart",
+   "kind": "hard",
+   "end_s": 2.973,
+   "duration_s": 3.973
+  },
+  {
+   "id": "s01-greeting-puck",
+   "file": "s01-greeting-puck.wav",
+   "text": "Hey, good morning! How's it going?",
+   "voice": "puck",
+   "kind": "turn",
+   "end_s": 1.974,
+   "duration_s": 2.974
+  },
+  {
+   "id": "s02-fact-puck",
+   "file": "s02-fact-puck.wav",
+   "text": "How far away is the moon, roughly?",
+   "voice": "puck",
+   "kind": "turn",
+   "end_s": 1.519,
+   "duration_s": 2.519
+  },
+  {
+   "id": "s03-advice-puck",
+   "file": "s03-advice-puck.wav",
+   "text": "I keep waking up tired even after eight hours of sleep. Any idea what I should try?",
+   "voice": "puck",
+   "kind": "turn",
+   "end_s": 4.497,
+   "duration_s": 5.497
+  },
+  {
+   "id": "s04-opinion-puck",
+   "file": "s04-opinion-puck.wav",
+   "text": "Do you think it's better to read a book before watching the movie?",
+   "voice": "puck",
+   "kind": "turn",
+   "end_s": 2.865,
+   "duration_s": 3.865
+  },
+  {
+   "id": "s05-story-puck",
+   "file": "s05-story-puck.wav",
+   "text": "Tell me a very short story about a cat who learns to fly.",
+   "voice": "puck",
+   "kind": "turn",
+   "end_s": 2.918,
+   "duration_s": 3.918
+  },
+  {
+   "id": "s06-why-puck",
+   "file": "s06-why-puck.wav",
+   "text": "Why is the sky blue?",
+   "voice": "puck",
+   "kind": "turn",
+   "end_s": 0.961,
+   "duration_s": 1.961
+  },
+  {
+   "id": "s07-howto-puck",
+   "file": "s07-howto-puck.wav",
+   "text": "What's the quickest way to boil an egg so the yolk is still soft?",
+   "voice": "puck",
+   "kind": "turn",
+   "end_s": 2.857,
+   "duration_s": 3.857
+  },
+  {
+   "id": "s08-recommend-puck",
+   "file": "s08-recommend-puck.wav",
+   "text": "I want to pick up a new hobby this winter. What would you suggest?",
+   "voice": "puck",
+   "kind": "turn",
+   "end_s": 3.194,
+   "duration_s": 4.194
+  },
+  {
+   "id": "s09-explain-puck",
+   "file": "s09-explain-puck.wav",
+   "text": "Can you explain what inflation is in simple words?",
+   "voice": "puck",
+   "kind": "turn",
+   "end_s": 2.542,
+   "duration_s": 3.542
+  },
+  {
+   "id": "s10-math-puck",
+   "file": "s10-math-puck.wav",
+   "text": "If I save forty dollars a week, how much will I have after a year?",
+   "voice": "puck",
+   "kind": "turn",
+   "end_s": 3.383,
+   "duration_s": 4.383
+  },
+  {
+   "id": "s11-feeling-puck",
+   "file": "s11-feeling-puck.wav",
+   "text": "I'm a bit nervous about a job interview tomorrow.",
+   "voice": "puck",
+   "kind": "turn",
+   "end_s": 2.412,
+   "duration_s": 3.412
+  },
+  {
+   "id": "s12-joke-puck",
+   "file": "s12-joke-puck.wav",
+   "text": "Tell me a joke.",
+   "voice": "puck",
+   "kind": "turn",
+   "end_s": 0.841,
+   "duration_s": 1.841
+  },
+  {
+   "id": "s13-define-puck",
+   "file": "s13-define-puck.wav",
+   "text": "What does the word serendipity mean?",
+   "voice": "puck",
+   "kind": "turn",
+   "end_s": 1.568,
+   "duration_s": 2.568
+  },
+  {
+   "id": "s14-compare-puck",
+   "file": "s14-compare-puck.wav",
+   "text": "Which is healthier, coffee or tea?",
+   "voice": "puck",
+   "kind": "turn",
+   "end_s": 1.609,
+   "duration_s": 2.609
+  },
+  {
+   "id": "s15-plan-puck",
+   "file": "s15-plan-puck.wav",
+   "text": "I have a free Saturday in the city. What should I do?",
+   "voice": "puck",
+   "kind": "turn",
+   "end_s": 2.808,
+   "duration_s": 3.808
+  },
+  {
+   "id": "s16-curious-puck",
+   "file": "s16-curious-puck.wav",
+   "text": "What's something surprising about octopuses?",
+   "voice": "puck",
+   "kind": "turn",
+   "end_s": 1.922,
+   "duration_s": 2.922
+  },
+  {
+   "id": "h01-names-puck",
+   "file": "h01-names-puck.wav",
+   "text": "Can you remind Priya Ramanathan and Joaquin Oyelaran about Thursday's meeting?",
+   "voice": "puck",
+   "kind": "hard",
+   "end_s": 4.23,
+   "duration_s": 5.23
+  },
+  {
+   "id": "h02-numbers-puck",
+   "file": "h02-numbers-puck.wav",
+   "text": "My flight is UA 2417, leaving at 6:45 on March 23rd from gate B12.",
+   "voice": "puck",
+   "kind": "hard",
+   "end_s": 6.259,
+   "duration_s": 7.259
+  },
+  {
+   "id": "h03-money-puck",
+   "file": "h03-money-puck.wav",
+   "text": "I spent three hundred and twelve dollars and forty cents on groceries this month.",
+   "voice": "puck",
+   "kind": "hard",
+   "end_s": 4.244,
+   "duration_s": 5.244
+  },
+  {
+   "id": "h04-places-puck",
+   "file": "h04-places-puck.wav",
+   "text": "Is Reykjavik further north than Troms\u00f8 or Arkhangelsk?",
+   "voice": "puck",
+   "kind": "hard",
+   "end_s": 2.803,
+   "duration_s": 3.803
+  },
+  {
+   "id": "p01-paused-heart",
+   "file": "p01-paused-heart.wav",
+   "text": "I was thinking about going to the park, but it might rain later.",
+   "voice": "heart",
+   "kind": "paused",
+   "pause_at_s": 1.698,
+   "pause_s": 0.4,
+   "end_s": 3.236,
+   "duration_s": 4.236
+  },
+  {
+   "id": "p02-paused-heart",
+   "file": "p02-paused-heart.wav",
+   "text": "Can you tell me how far away the moon is?",
+   "voice": "heart",
+   "kind": "paused",
+   "pause_at_s": 0.833,
+   "pause_s": 0.5,
+   "end_s": 2.563,
+   "duration_s": 3.563
+  },
+  {
+   "id": "p03-paused-heart",
+   "file": "p03-paused-heart.wav",
+   "text": "So the thing is, I keep waking up tired.",
+   "voice": "heart",
+   "kind": "paused",
+   "pause_at_s": 0.954,
+   "pause_s": 0.6,
+   "end_s": 3.038,
+   "duration_s": 4.038
+  },
+  {
+   "id": "p04-paused-heart",
+   "file": "p04-paused-heart.wav",
+   "text": "What's the quickest way to boil an egg so the yolk stays soft?",
+   "voice": "heart",
+   "kind": "paused",
+   "pause_at_s": 1.771,
+   "pause_s": 0.45,
+   "end_s": 3.403,
+   "duration_s": 4.403
+  },
+  {
+   "id": "p05-paused-heart",
+   "file": "p05-paused-heart.wav",
+   "text": "I want to pick up a new hobby, maybe something creative.",
+   "voice": "heart",
+   "kind": "paused",
+   "pause_at_s": 1.471,
+   "pause_s": 0.55,
+   "end_s": 3.247,
+   "duration_s": 4.247
+  },
+  {
+   "id": "p06-paused-heart",
+   "file": "p06-paused-heart.wav",
+   "text": "Hmm, which is healthier, coffee or tea?",
+   "voice": "heart",
+   "kind": "paused",
+   "pause_at_s": 0.493,
+   "pause_s": 0.6,
+   "end_s": 2.845,
+   "duration_s": 3.845
+  },
+  {
+   "id": "p07-paused-heart",
+   "file": "p07-paused-heart.wav",
+   "text": "Tell me a story about a cat who learns to fly.",
+   "voice": "heart",
+   "kind": "paused",
+   "pause_at_s": 1.165,
+   "pause_s": 0.4,
+   "end_s": 2.919,
+   "duration_s": 3.919
+  },
+  {
+   "id": "p08-paused-heart",
+   "file": "p08-paused-heart.wav",
+   "text": "If I save forty dollars a week, how much will I have after a year?",
+   "voice": "heart",
+   "kind": "paused",
+   "pause_at_s": 1.69,
+   "pause_s": 0.5,
+   "end_s": 3.791,
+   "duration_s": 4.791
+  },
+  {
+   "id": "p09-paused-heart",
+   "file": "p09-paused-heart.wav",
+   "text": "I'm a bit nervous about a job interview tomorrow.",
+   "voice": "heart",
+   "kind": "paused",
+   "pause_at_s": 1.221,
+   "pause_s": 0.6,
+   "end_s": 3.136,
+   "duration_s": 4.136
+  },
+  {
+   "id": "p10-paused-heart",
+   "file": "p10-paused-heart.wav",
+   "text": "What does the word serendipity mean?",
+   "voice": "heart",
+   "kind": "paused",
+   "pause_at_s": 0.86,
+   "pause_s": 0.5,
+   "end_s": 2.421,
+   "duration_s": 3.421
+  }
+ ]
+}

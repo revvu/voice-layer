@@ -1,0 +1,336 @@
+{
+  "font": "Inter",
+  "boards": [
+    {
+      "id": "V0",
+      "stem": "v0-notes",
+      "name": "Notes",
+      "state": "notes",
+      "levels": [
+        1,
+        2,
+        3
+      ],
+      "level_value": null,
+      "width": 1240,
+      "height": 1874,
+      "png": "boards/v0-notes.png"
+    },
+    {
+      "id": "V1",
+      "stem": "v1-idle",
+      "name": "Idle, level 1",
+      "state": "idle",
+      "levels": [
+        1
+      ],
+      "level_value": null,
+      "width": 420,
+      "height": 560,
+      "png": "boards/v1-idle.png"
+    },
+    {
+      "id": "V2",
+      "stem": "v2-listening",
+      "name": "Listening, level 1",
+      "state": "listening",
+      "levels": [
+        1
+      ],
+      "level_value": 0.6,
+      "width": 420,
+      "height": 560,
+      "png": "boards/v2-listening.png"
+    },
+    {
+      "id": "V3",
+      "stem": "v3-thinking",
+      "name": "Thinking",
+      "state": "thinking",
+      "levels": [
+        1,
+        2,
+        3
+      ],
+      "level_value": 0,
+      "width": 420,
+      "height": 560,
+      "png": "boards/v3-thinking.png"
+    },
+    {
+      "id": "V4",
+      "stem": "v4-speaking",
+      "name": "Speaking",
+      "state": "speaking",
+      "levels": [
+        1,
+        2,
+        3
+      ],
+      "level_value": 0.5,
+      "width": 420,
+      "height": 560,
+      "png": "boards/v4-speaking.png"
+    },
+    {
+      "id": "V5",
+      "stem": "v5-hands-free",
+      "name": "Hands-free, levels 2 and 3",
+      "state": "hands-free",
+      "levels": [
+        2,
+        3
+      ],
+      "level_value": 0.6,
+      "width": 420,
+      "height": 560,
+      "png": "boards/v5-hands-free.png"
+    },
+    {
+      "id": "V6",
+      "stem": "v6-picker",
+      "name": "Picker",
+      "state": "picker",
+      "levels": [
+        1,
+        2,
+        3
+      ],
+      "level_value": null,
+      "width": 420,
+      "height": 720,
+      "png": "boards/v6-picker.png"
+    },
+    {
+      "id": "V7",
+      "stem": "v7-idle-attached",
+      "name": "Idle, attached",
+      "state": "attached",
+      "levels": [
+        1
+      ],
+      "level_value": null,
+      "width": 420,
+      "height": 560,
+      "png": "boards/v7-idle-attached.png"
+    },
+    {
+      "id": "V13",
+      "stem": "v13-picker-claude",
+      "name": "Picker, Claude rows",
+      "state": "picker-claude",
+      "levels": [
+        1,
+        2,
+        3
+      ],
+      "level_value": null,
+      "width": 420,
+      "height": 870,
+      "png": "boards/v13-picker-claude.png"
+    },
+    {
+      "id": "V17",
+      "stem": "v17-picker-recommendations",
+      "name": "Picker, recommendations",
+      "state": "picker-recommendations",
+      "levels": [
+        1,
+        2,
+        3
+      ],
+      "level_value": null,
+      "width": 420,
+      "height": 906,
+      "png": "boards/v17-picker-recommendations.png"
+    },
+    {
+      "id": "V9",
+      "stem": "v9-menubar-icon",
+      "name": "Menu bar icon",
+      "state": "menubar-icon",
+      "levels": [
+        1
+      ],
+      "level_value": null,
+      "width": 520,
+      "height": 200,
+      "png": "boards/v9-menubar-icon.png"
+    },
+    {
+      "id": "V10",
+      "stem": "v10-menu",
+      "name": "Menu",
+      "state": "menu",
+      "levels": [
+        1
+      ],
+      "level_value": null,
+      "width": 440,
+      "height": 296,
+      "png": "boards/v10-menu.png"
+    },
+    {
+      "id": "V11",
+      "stem": "v11-pill",
+      "name": "Listening pill",
+      "state": "pill",
+      "levels": [
+        1
+      ],
+      "level_value": 0.6,
+      "width": 800,
+      "height": 200,
+      "png": "boards/v11-pill.png"
+    },
+    {
+      "id": "V15",
+      "stem": "v15-pill-active-app",
+      "name": "Pill, active app",
+      "state": "pill-active-app",
+      "levels": [
+        1
+      ],
+      "level_value": 0.6,
+      "width": 800,
+      "height": 624,
+      "png": "boards/v15-pill-active-app.png"
+    },
+    {
+      "id": "V16",
+      "stem": "v16-picker-voices",
+      "name": "Picker, voice per app",
+      "state": "picker-voices",
+      "levels": [
+        1,
+        2,
+        3
+      ],
+      "level_value": null,
+      "width": 420,
+      "height": 778,
+      "png": "boards/v16-picker-voices.png"
+    },
+    {
+      "id": "V19",
+      "stem": "v19-pill-dictation",
+      "name": "Pill, dictation",
+      "state": "pill-dictation",
+      "levels": [
+        1,
+        2,
+        3
+      ],
+      "level_value": 0.6,
+      "width": 800,
+      "height": 624,
+      "png": "boards/v19-pill-dictation.png"
+    },
+    {
+      "id": "V20",
+      "stem": "v20-app-icon",
+      "name": "App icon",
+      "state": "app-icon",
+      "levels": [
+        1,
+        2,
+        3
+      ],
+      "level_value": null,
+      "width": 1024,
+      "height": 1024,
+      "png": "boards/v20-app-icon.png"
+    },
+    {
+      "id": "V22",
+      "stem": "v22-hands-free-wake",
+      "name": "Hands-free, wake on",
+      "state": "hands-free-wake",
+      "levels": [
+        2
+      ],
+      "level_value": 0.6,
+      "width": 420,
+      "height": 560,
+      "png": "boards/v22-hands-free-wake.png"
+    },
+    {
+      "id": "V23",
+      "stem": "v23-hands-free-dropped",
+      "name": "Hands-free, turn dropped",
+      "state": "hands-free-dropped",
+      "levels": [
+        2
+      ],
+      "level_value": 0.6,
+      "width": 420,
+      "height": 560,
+      "png": "boards/v23-hands-free-dropped.png"
+    },
+    {
+      "id": "V25",
+      "stem": "v25-pill-attached",
+      "name": "Pill, attached app listening",
+      "state": "pill-attached",
+      "levels": [
+        1
+      ],
+      "level_value": 0.6,
+      "width": 800,
+      "height": 836,
+      "png": "boards/v25-pill-attached.png"
+    },
+    {
+      "id": "V26",
+      "stem": "v26-waveform-embedded",
+      "name": "Waveform, embedded in an app",
+      "state": "waveform-embedded",
+      "levels": [
+        1
+      ],
+      "level_value": 0.6,
+      "width": 800,
+      "height": 408,
+      "png": "boards/v26-waveform-embedded.png"
+    },
+    {
+      "id": "V27",
+      "stem": "v27-reply-text",
+      "name": "Reply as text, voice off",
+      "state": "reply-text",
+      "levels": [
+        1
+      ],
+      "level_value": null,
+      "width": 800,
+      "height": 824,
+      "png": "boards/v27-reply-text.png"
+    },
+    {
+      "id": "V29",
+      "stem": "v29-text-input-modes",
+      "name": "Text input modes",
+      "state": "text-input",
+      "levels": [
+        1
+      ],
+      "level_value": null,
+      "width": 1280,
+      "height": 975,
+      "png": "boards/v29-text-input-modes.png"
+    },
+    {
+      "id": "V30",
+      "stem": "v30-text-input-in-app",
+      "name": "Text input in an app's own panel",
+      "state": "text-input-in-app",
+      "levels": [
+        1
+      ],
+      "level_value": null,
+      "width": 800,
+      "height": 468,
+      "png": "boards/v30-text-input-in-app.png"
+    }
+  ]
+}

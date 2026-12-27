@@ -1,0 +1,36 @@
+#!/bin/sh
+# A small list kept in list.txt in the working folder, for trying Voice Layer's held batch
+# (docs/voice-layer-apps.md, "Commands that destroy something").
+#   voice-list show           prints the list, one item per line
+#   voice-list add ITEM...    adds each item
+#   voice-list remove ITEM... removes each item; under VOICE_LAYER_CONFIRM=ask it removes nothing,
+#                             prints what it would remove and exits 10 (held)
+list=list.txt
+[ -f "$list" ] || : > "$list"
+cmd=$1
+[ $# -gt 0 ] && shift
+case $cmd in
+show)
+  if [ -s "$list" ]; then cat "$list"; else echo "the list is empty"; fi ;;
+add)
+  [ $# -gt 0 ] || { echo "add: name at least one item" >&2; exit 2; }
+  for item in "$@"; do printf '%s\n' "$item" >> "$list"; done
+  echo "added $*" ;;
+remove)
+  [ $# -gt 0 ] || { echo "remove: name at least one item" >&2; exit 2; }
+  for item in "$@"; do
+    grep -qxF -- "$item" "$list" || { echo "remove: $item is not on the list" >&2; exit 1; }
+  done
+  if [ "$VOICE_LAYER_CONFIRM" = ask ]; then
+    printf 'remove'; sep=' '
+    for item in "$@"; do printf '%s%s' "$sep" "$item"; sep=', '; done
+    echo
+    exit 10
+  fi
+  for item in "$@"; do
+    grep -vxF -- "$item" "$list" > "$list.new"; mv "$list.new" "$list"
+  done
+  echo "removed $*" ;;
+*)
+  echo "usage: voice-list show | add ITEM... | remove ITEM..." >&2; exit 2 ;;
+esac

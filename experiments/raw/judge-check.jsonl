@@ -1,0 +1,20 @@
+{"prompt_id": "s02-fact", "reply_id": "r6512a6", "score": 2, "reason": "The distance is right, but it wrongly says this is roughly the distance from the Earth to the sun."}
+{"prompt_id": "s02-fact", "reply_id": "r1e049f", "score": 5, "reason": "It is correct, short and natural to hear."}
+{"prompt_id": "s02-fact", "reply_id": "r2f8b75", "score": 5, "reason": "It is correct and short, and it gives both miles and kilometers in one natural sentence."}
+{"prompt_id": "s02-fact", "reply_id": "r405e5a", "score": 3, "reason": "The distance is close enough, but the reply has filler, is a bit long and wrongly says the moon gives off its own light."}
+{"prompt_id": "s13-define", "reply_id": "r0db034", "score": 3, "reason": "Gets the meaning roughly right, but the repeated 'occurrence and occurrence' is garbled and the sentence is stiff."}
+{"prompt_id": "s13-define", "reply_id": "r239140", "score": 5, "reason": "Correct, warm, natural to hear and short enough to listen to."}
+{"prompt_id": "s15-plan", "reply_id": "r653d70", "score": 4, "reason": "It gives a relevant, natural-sounding suggestion, but the filler opener and the long second sentence make it a bit wordy for speech."}
+{"prompt_id": "s07-howto", "reply_id": "rfe5399", "score": 4, "reason": "The method is correct and it is two clear sentences, but it sounds a little like a recipe, and \"4-6\" is a symbol that is less natural to say aloud than \"four to six\"."}
+{"prompt_id": "s08-recommend", "reply_id": "ra09340", "score": 3, "reason": "It suggests painting, but it runs long, the metaphor is florid, and enjoying the crisp winter air doesn't fit an indoor hobby."}
+{"prompt_id": "s08-recommend", "reply_id": "r7eb22d", "score": 3, "reason": "It sounds natural and is short, but it asks a question instead of suggesting a hobby."}
+{"prompt_id": "s08-recommend", "reply_id": "r1fb762", "score": 5, "reason": "It gives two fitting suggestions in short, natural sentences."}
+{"prompt_id": "s08-recommend", "reply_id": "r09fd97", "score": 3, "reason": "The suggestions are good, but the opening 'but' doesn't follow and the closing question is awkward and wordy."}
+{"prompt_id": "s14-compare", "reply_id": "r0554a2", "score": 3, "reason": "Short and natural to hear, but it dodges the question with a generic 'both are healthy' and gives no real comparison, such as caffeine content."}
+{"prompt_id": "c01-t3", "reply_id": "r872024", "score": 3, "reason": "It remembers Sam and chess, but greeting him with \"Hello\" partway through the conversation is odd, and the rain-sounds idea is an awkward response to a simple remark about the weather."}
+{"prompt_id": "s12-joke", "reply_id": "rda7028", "score": 2, "reason": "It tries to tell a joke, but the joke makes no sense and isn't funny, and the popcorn question at the end comes out of nowhere."}
+{"prompt_id": "s05-story", "reply_id": "r1c91ca", "score": 3, "reason": "Short and natural to hear, but it stops right after the cat floats up, with no learning to fly and no ending."}
+{"prompt_id": "c02-t2", "reply_id": "re9922f", "score": 2, "reason": "It treats Pepper, the dog's name, as if it were the user's name or a food, skips pastel de nata in favour of vague chocolate pastries, and invents a bakery called Pa\u00e7aria and famous quinces."}
+{"prompt_id": "s10-math", "reply_id": "r4143bf", "score": 2, "reason": "It sounds natural and is short, but the answer is wrong: 40 times 52 weeks is $2,080, not $1,760."}
+{"prompt_id": "c02-t3", "reply_id": "r6b6136", "score": 2, "reason": "It never gives a temperature, and calling Lisbon warm and sunny is wrong for next month (December), which is mild and often rainy; the wine suggestion has nothing to do with the question."}
+{"prompt_id": "s03-advice", "reply_id": "rff6abf", "score": 3, "reason": "Relevant, sensible advice, but at five sentences it is too long and generic for speech, and the caffeine and screens sentence is garbled: it literally tells you to make sure you are not avoiding screens."}

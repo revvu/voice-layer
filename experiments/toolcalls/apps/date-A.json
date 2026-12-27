@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "name": "date",
+  "command": "/bin/date",
+  "about": "date prints the current date and time; date +%A prints only the weekday.",
+  "model": "apple-foundation",
+  "confirm": "never"
+}

@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "name": "Brindle",
+  "command": "/Users/user/src/voice-layer/experiments/toolcalls/split_args.py",
+  "about": "brindle-cal reads and changes one calendar and prints JSON. today prints today's date, weekday and time. list [--date YYYY-MM-DD] shows the events. add --title T (--date YYYY-MM-DD | --days mon,wed) --start HH:MM [--end HH:MM]; with no end it lasts an hour. move EVENT [--date YYYY-MM-DD | --days ...] [--start HH:MM] [--end HH:MM]; a new start alone keeps the length. remove EVENT. EVENT is an id like e3 or a word from its title. Times are 24-hour; when an hour is said without am or pm, pick the likelier one. If several events match, ask which one.",
+  "model": "mlx-community/gemma-4-e4b-it-4bit",
+  "confirm": "never"
+}

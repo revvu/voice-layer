@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- The headless Voice Layer's LaunchAgent: make server-install fills in @HOME@ and @PORT@. -->
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>com.revvu.voice-serve</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>@HOME@/Applications/Voice.app/Contents/MacOS/voice-serve</string>
+		<string>--port</string>
+		<string>@PORT@</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>KeepAlive</key>
+	<true/>
+	<key>StandardOutPath</key>
+	<string>@HOME@/Library/Logs/voice-serve.log</string>
+	<key>StandardErrorPath</key>
+	<string>@HOME@/Library/Logs/voice-serve.log</string>
+</dict>
+</plist>

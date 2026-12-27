@@ -1,0 +1,20 @@
+{
+ "rule_commit": "7f70415e0865745b3f21728e85cc7e5f93a9ad84",
+ "rule_commit_time": "2026-12-02T22:10:57-05:00",
+ "reference": "OpenSuperWhisper v0.15.5's own TranscriptionService, unpatched (git diff of the checkout against the tag: 0 lines)",
+ "osw_version": "OpenSuperWhisper v0.15.5 (tag v0.15.5, commit 9d35500), its TranscriptionService.shared.transcribeAudio(url:settings:) on each clip's file",
+ "osw_settings": "OpenSuperWhisper settings found: engine fluidaudio, model v3 (read from this server with defaults read ru.starmel.OpenSuperWhisper at the run: leftovers from an old install, not his laptop); custom dictionary, boosting, AI clean-up and remote fallback off",
+ "osw_fluidaudio": "OpenSuperWhisper side: FluidAudio 0.18.3, its core's pin, through a local SwiftPM mirror whose only changes are a local NemoTextProcessing binary and one sample-count log line that is off unless OSWREF_LOG_SAMPLES is set",
+ "voice_fluidaudio": "Voice side: FluidAudio 0.18.4, the version swift/sttbench and the app vendor; the gap is not measured on its own, but Voice's v3 with the copied edge steps against the reference (same model, same steps, the other FluidAudio) shows it, in RESULTS.md's same-text count",
+ "edge_steps_check": "Edge steps confirmed on the file path: for clip d01-msg-samantha (56155 samples in the file) OpenSuperWhisper handed FluidAudio 73755 samples, the file plus 0.3 s and 0.8 s of silence (73755 expected)",
+ "native_build": "OpenSuperWhisper's two native binaries (whisper and llama, sherpa-onnx) were built by osw-ref/setup.sh without Xcode (Makefile generator, arm64 only); the transcription path measured never calls them",
+ "clips_note": "Clips: 59 LibriSpeech test-clean utterances (read speech, 5 to 20 s; one from each of its 40 speakers and a second from 19 of them, since test-clean has only 40) and 40 dictation lines each spoken by four Mac voices, trimmed tight with no silence around them",
+ "voices_note": "The dictation clips are synthetic Mac voices (Samantha, Daniel, Karen, Moira) and the read clips are other people: his own voice is untested, and his own try once built is the real judgement",
+ "model_mb": {
+  "osw": 471,
+  "v2-steps": 443,
+  "v3-steps": 471,
+  "ultra-steps": 615,
+  "v3-nosteps": 471
+ }
+}

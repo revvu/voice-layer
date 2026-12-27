@@ -1,0 +1,2049 @@
+{
+  "summary": {
+    "boost": true,
+    "ready_s": 0.49,
+    "word_error_sentences": 0.017,
+    "word_errors_sentences": "3/176",
+    "letters_in_sentences": "97/98",
+    "letters_alone": "38/52",
+    "letters_alone_by_voice": {
+      "Samantha": "25/26",
+      "Daniel": "13/26"
+    },
+    "letter_misses": [
+      "Samantha point-G: g->d",
+      "Daniel letters-s-z: s->None",
+      "Daniel point-E: e->d",
+      "Daniel point-F: f->None",
+      "Daniel point-H: h->age",
+      "Daniel point-I: i->coindie",
+      "Daniel point-L: l->coinbell",
+      "Daniel point-M: m->them",
+      "Daniel point-N: n->then",
+      "Daniel point-O: o->coindo",
+      "Daniel point-R: r->coinda",
+      "Daniel point-S: s->coinbase",
+      "Daniel point-U: u->you",
+      "Daniel point-V: v->the",
+      "Daniel point-X: x->coinbacks"
+    ],
+    "word_to_confirmed_s": {
+      "median": 0.407,
+      "p90": 0.71,
+      "max": 0.822,
+      "words": 175
+    },
+    "last_word_after_speech_end_s": {
+      "median": 0.523,
+      "max": 0.881
+    },
+    "end_of_speech_after_speech_end_s": {
+      "median": 0.704,
+      "max": 0.704
+    },
+    "missed_ends": 0,
+    "false_ends": 0,
+    "confirmed_only_grows": true,
+    "sentences_with_live_lines": "24/24"
+  },
+  "clips": [
+    {
+      "voice": "Samantha",
+      "clip": "make-points",
+      "kind": "sentence",
+      "pause": false,
+      "text": "let's make points A B C D",
+      "heard": "Let's make points A, B, C, D.",
+      "ref_words": 7,
+      "errors": 0,
+      "letters": 4,
+      "letters_right": 4,
+      "letter_misses": [],
+      "word_delays": [
+        0.393,
+        0.313,
+        0.661,
+        0.341,
+        0.714,
+        0.764,
+        0.444
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 3.008,
+      "last_word_after_speech_end": 0.556,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 6
+    },
+    {
+      "voice": "Samantha",
+      "clip": "hexagon",
+      "kind": "sentence",
+      "pause": false,
+      "text": "make a hexagon with radius 2 and label it A B C D E F",
+      "heard": "Make a hexagon with radius 2 and label it A B C D E F",
+      "ref_words": 15,
+      "errors": 0,
+      "letters": 7,
+      "letters_right": 7,
+      "letter_misses": [],
+      "word_delays": [
+        0.475,
+        0.395,
+        0.235,
+        0.264,
+        0.611,
+        0.291,
+        0.572,
+        0.412,
+        0.765,
+        0.605,
+        0.445,
+        0.79,
+        0.55,
+        0.39,
+        0.31
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 3.68,
+      "last_word_after_speech_end": 0.39,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 6
+    },
+    {
+      "voice": "Samantha",
+      "clip": "circle",
+      "kind": "sentence",
+      "pause": false,
+      "text": "draw a circle around A with radius 3",
+      "heard": "Draw a circle around A with radius 3",
+      "ref_words": 8,
+      "errors": 0,
+      "letters": 2,
+      "letters_right": 2,
+      "letter_misses": [],
+      "word_delays": [
+        0.386,
+        0.306,
+        0.226,
+        0.425,
+        0.785,
+        0.625,
+        0.385,
+        0.486
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 2.496,
+      "last_word_after_speech_end": 0.47,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 4
+    },
+    {
+      "voice": "Samantha",
+      "clip": "line",
+      "kind": "sentence",
+      "pause": false,
+      "text": "draw a line from A to E",
+      "heard": "Draw a line from A to E.",
+      "ref_words": 7,
+      "errors": 0,
+      "letters": 3,
+      "letters_right": 3,
+      "letter_misses": [],
+      "word_delays": [
+        0.382,
+        0.302,
+        0.222,
+        0.576,
+        0.416,
+        0.256,
+        0.471
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 1.632,
+      "last_word_after_speech_end": 0.839,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 3
+    },
+    {
+      "voice": "Samantha",
+      "clip": "color",
+      "kind": "sentence",
+      "pause": false,
+      "text": "color the circle red",
+      "heard": "Color the circle red",
+      "ref_words": 4,
+      "errors": 0,
+      "letters": 0,
+      "letters_right": 0,
+      "letter_misses": [],
+      "word_delays": [
+        0.397,
+        0.317,
+        0.74,
+        0.34
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 1.376,
+      "last_word_after_speech_end": 0.484,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 2
+    },
+    {
+      "voice": "Samantha",
+      "clip": "move",
+      "kind": "sentence",
+      "pause": false,
+      "text": "move B up 1",
+      "heard": "Move B up one",
+      "ref_words": 4,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.457,
+        0.377,
+        0.217,
+        0.58
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 1.216,
+      "last_word_after_speech_end": 0.644,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 2
+    },
+    {
+      "voice": "Samantha",
+      "clip": "undo",
+      "kind": "sentence",
+      "pause": false,
+      "text": "undo that",
+      "heard": "Undo that",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 0,
+      "letters_right": 0,
+      "letter_misses": [],
+      "word_delays": [
+        0.374,
+        0.294
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.864,
+      "last_word_after_speech_end": 0.39,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 1
+    },
+    {
+      "voice": "Samantha",
+      "clip": "correction",
+      "kind": "sentence",
+      "pause": false,
+      "text": "label it C no E",
+      "heard": "Label at C, no, E",
+      "ref_words": 5,
+      "errors": 1,
+      "letters": 2,
+      "letters_right": 2,
+      "letter_misses": [],
+      "word_delays": [
+        0.388,
+        0.228,
+        0.423,
+        0.464,
+        0.721
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 2.08,
+      "last_word_after_speech_end": 0.881,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 4
+    },
+    {
+      "voice": "Samantha",
+      "clip": "paused",
+      "kind": "sentence",
+      "pause": true,
+      "text": "let's make points A B C D",
+      "heard": "Let's make points A, B, C, D",
+      "ref_words": 7,
+      "errors": 0,
+      "letters": 4,
+      "letters_right": 4,
+      "letter_misses": [],
+      "word_delays": [
+        0.385,
+        0.305,
+        0.664,
+        0.344,
+        0.464,
+        0.43,
+        0.627
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 3.296,
+      "last_word_after_speech_end": 0.771,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 6
+    },
+    {
+      "voice": "Samantha",
+      "clip": "letters-a-i",
+      "kind": "sentence",
+      "pause": false,
+      "text": "points A B C D E F G H I",
+      "heard": "Points A, B, C, D, E, F, G, H, I",
+      "ref_words": 10,
+      "errors": 0,
+      "letters": 9,
+      "letters_right": 9,
+      "letter_misses": [],
+      "word_delays": [
+        0.394,
+        0.585,
+        0.345,
+        0.456,
+        0.767,
+        0.768,
+        0.288,
+        0.35,
+        0.385,
+        0.569
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 5.12,
+      "last_word_after_speech_end": 0.649,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 9
+    },
+    {
+      "voice": "Samantha",
+      "clip": "letters-j-r",
+      "kind": "sentence",
+      "pause": false,
+      "text": "points J K L M N O P Q R",
+      "heard": "Points J, K, L, M, N, O, P, Q, R",
+      "ref_words": 10,
+      "errors": 0,
+      "letters": 9,
+      "letters_right": 9,
+      "letter_misses": [],
+      "word_delays": [
+        0.386,
+        0.418,
+        0.544,
+        0.478,
+        0.238,
+        0.55,
+        0.31,
+        0.788,
+        0.468,
+        0.41
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 5.28,
+      "last_word_after_speech_end": 0.49,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 9
+    },
+    {
+      "voice": "Samantha",
+      "clip": "letters-s-z",
+      "kind": "sentence",
+      "pause": false,
+      "text": "points S T U V W X Y Z",
+      "heard": "Points S, T, U, V, W, X, Y, Z",
+      "ref_words": 9,
+      "errors": 0,
+      "letters": 8,
+      "letters_right": 8,
+      "letter_misses": [],
+      "word_delays": [
+        0.396,
+        0.507,
+        0.267,
+        0.383,
+        0.52,
+        0.502,
+        0.313,
+        0.266,
+        0.723
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 5.024,
+      "last_word_after_speech_end": 0.739,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 9
+    },
+    {
+      "voice": "Samantha",
+      "clip": "point-A",
+      "kind": "letter",
+      "text": "point A",
+      "heard": "Point A",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        2.316,
+        2.156
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.8,
+      "last_word_after_speech_end": 2.396,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 1
+    },
+    {
+      "voice": "Samantha",
+      "clip": "point-B",
+      "kind": "letter",
+      "text": "point B",
+      "heard": "Point B",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.606,
+        0.446
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.8,
+      "last_word_after_speech_end": 0.686,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 1
+    },
+    {
+      "voice": "Samantha",
+      "clip": "point-C",
+      "kind": "letter",
+      "text": "point C",
+      "heard": "Point C",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.386,
+        0.226
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.832,
+      "last_word_after_speech_end": 0.434,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 1
+    },
+    {
+      "voice": "Samantha",
+      "clip": "point-D",
+      "kind": "letter",
+      "text": "point D",
+      "heard": "Point D",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.394,
+        0.234
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.8,
+      "last_word_after_speech_end": 0.474,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 1
+    },
+    {
+      "voice": "Samantha",
+      "clip": "point-E",
+      "kind": "letter",
+      "text": "point E",
+      "heard": "Point E",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.396,
+        0.236
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.736,
+      "last_word_after_speech_end": 0.54,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 1
+    },
+    {
+      "voice": "Samantha",
+      "clip": "point-F",
+      "kind": "letter",
+      "text": "point F",
+      "heard": "Point F",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.463,
+        0.303
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.704,
+      "last_word_after_speech_end": 0.559,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 1
+    },
+    {
+      "voice": "Samantha",
+      "clip": "point-G",
+      "kind": "letter",
+      "text": "point G",
+      "heard": "Point D",
+      "ref_words": 2,
+      "errors": 1,
+      "letters": 1,
+      "letters_right": 0,
+      "letter_misses": [
+        "g->d"
+      ],
+      "word_delays": [
+        0.384,
+        0.224
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.832,
+      "last_word_after_speech_end": 0.432,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 1
+    },
+    {
+      "voice": "Samantha",
+      "clip": "point-H",
+      "kind": "letter",
+      "text": "point H",
+      "heard": "Point H",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.464,
+        0.304
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.864,
+      "last_word_after_speech_end": 0.4,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 1
+    },
+    {
+      "voice": "Samantha",
+      "clip": "point-I",
+      "kind": "letter",
+      "text": "point I",
+      "heard": "Point I",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.477,
+        0.237
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.8,
+      "last_word_after_speech_end": 0.477,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 1
+    },
+    {
+      "voice": "Samantha",
+      "clip": "point-J",
+      "kind": "letter",
+      "text": "point J",
+      "heard": "Point J",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.386,
+        0.226
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.864,
+      "last_word_after_speech_end": 0.402,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 1
+    },
+    {
+      "voice": "Samantha",
+      "clip": "point-K",
+      "kind": "letter",
+      "text": "point K",
+      "heard": "Point K",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.387,
+        0.227
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.896,
+      "last_word_after_speech_end": 0.371,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 1
+    },
+    {
+      "voice": "Samantha",
+      "clip": "point-L",
+      "kind": "letter",
+      "text": "point L",
+      "heard": "Point L",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.471,
+        0.231
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.8,
+      "last_word_after_speech_end": 0.471,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 1
+    },
+    {
+      "voice": "Samantha",
+      "clip": "point-M",
+      "kind": "letter",
+      "text": "point M",
+      "heard": "Point M",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.47,
+        0.23
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.768,
+      "last_word_after_speech_end": 0.502,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 1
+    },
+    {
+      "voice": "Samantha",
+      "clip": "point-N",
+      "kind": "letter",
+      "text": "point N",
+      "heard": "Point N",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.386,
+        0.226
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.768,
+      "last_word_after_speech_end": 0.498,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 1
+    },
+    {
+      "voice": "Samantha",
+      "clip": "point-O",
+      "kind": "letter",
+      "text": "point O",
+      "heard": "Point O",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.382,
+        0.222
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.8,
+      "last_word_after_speech_end": 0.462,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 1
+    },
+    {
+      "voice": "Samantha",
+      "clip": "point-P",
+      "kind": "letter",
+      "text": "point P",
+      "heard": "Point P",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.37,
+        0.21
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.864,
+      "last_word_after_speech_end": 0.386,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 1
+    },
+    {
+      "voice": "Samantha",
+      "clip": "point-Q",
+      "kind": "letter",
+      "text": "point Q",
+      "heard": "Point Q",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.476,
+        0.316
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.8,
+      "last_word_after_speech_end": 0.476,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 1
+    },
+    {
+      "voice": "Samantha",
+      "clip": "point-R",
+      "kind": "letter",
+      "text": "point R",
+      "heard": "Point R",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.473,
+        0.233
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.8,
+      "last_word_after_speech_end": 0.473,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 1
+    },
+    {
+      "voice": "Samantha",
+      "clip": "point-S",
+      "kind": "letter",
+      "text": "point S",
+      "heard": "Point S",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.456,
+        0.216
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.8,
+      "last_word_after_speech_end": 0.456,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 1
+    },
+    {
+      "voice": "Samantha",
+      "clip": "point-T",
+      "kind": "letter",
+      "text": "point T",
+      "heard": "Point T",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.384,
+        0.224
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.832,
+      "last_word_after_speech_end": 0.432,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 1
+    },
+    {
+      "voice": "Samantha",
+      "clip": "point-U",
+      "kind": "letter",
+      "text": "point U",
+      "heard": "Point U",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.389,
+        0.229
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.832,
+      "last_word_after_speech_end": 0.437,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 1
+    },
+    {
+      "voice": "Samantha",
+      "clip": "point-V",
+      "kind": "letter",
+      "text": "point V",
+      "heard": "Point V",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.384,
+        0.224
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.8,
+      "last_word_after_speech_end": 0.464,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 1
+    },
+    {
+      "voice": "Samantha",
+      "clip": "point-W",
+      "kind": "letter",
+      "text": "point W",
+      "heard": "Point W",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.462,
+        0.302
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.992,
+      "last_word_after_speech_end": 0.27,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 1
+    },
+    {
+      "voice": "Samantha",
+      "clip": "point-X",
+      "kind": "letter",
+      "text": "point X",
+      "heard": "Point X",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.469,
+        0.229
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.864,
+      "last_word_after_speech_end": 0.405,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 1
+    },
+    {
+      "voice": "Samantha",
+      "clip": "point-Y",
+      "kind": "letter",
+      "text": "point Y",
+      "heard": "Point Y",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.377,
+        0.217
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.928,
+      "last_word_after_speech_end": 0.329,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 1
+    },
+    {
+      "voice": "Samantha",
+      "clip": "point-Z",
+      "kind": "letter",
+      "text": "point Z",
+      "heard": "Point Z",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.39,
+        0.23
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.832,
+      "last_word_after_speech_end": 0.438,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 1
+    },
+    {
+      "voice": "Daniel",
+      "clip": "make-points",
+      "kind": "sentence",
+      "pause": false,
+      "text": "let's make points A B C D",
+      "heard": "Let's make points A, B, C, D",
+      "ref_words": 7,
+      "errors": 0,
+      "letters": 4,
+      "letters_right": 4,
+      "letter_misses": [],
+      "word_delays": [
+        0.383,
+        0.303,
+        0.663,
+        0.263,
+        0.307,
+        0.448,
+        0.611
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 3.392,
+      "last_word_after_speech_end": 0.659,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 6
+    },
+    {
+      "voice": "Daniel",
+      "clip": "hexagon",
+      "kind": "sentence",
+      "pause": false,
+      "text": "make a hexagon with radius 2 and label it A B C D E F",
+      "heard": "Make a hexagon with radius 2 and label it A B C D E F",
+      "ref_words": 15,
+      "errors": 0,
+      "letters": 7,
+      "letters_right": 7,
+      "letter_misses": [],
+      "word_delays": [
+        0.471,
+        0.391,
+        0.669,
+        0.429,
+        0.269,
+        0.47,
+        0.719,
+        0.559,
+        0.319,
+        0.69,
+        0.53,
+        0.37,
+        0.631,
+        0.471,
+        0.311
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 3.744,
+      "last_word_after_speech_end": 0.327,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 6
+    },
+    {
+      "voice": "Daniel",
+      "clip": "circle",
+      "kind": "sentence",
+      "pause": false,
+      "text": "draw a circle around A with radius 3",
+      "heard": "Draw a circle around A with radius 3",
+      "ref_words": 8,
+      "errors": 0,
+      "letters": 2,
+      "letters_right": 2,
+      "letter_misses": [],
+      "word_delays": [
+        0.465,
+        0.305,
+        0.225,
+        0.432,
+        0.71,
+        0.55,
+        0.31,
+        0.409
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 2.624,
+      "last_word_after_speech_end": 0.345,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 4
+    },
+    {
+      "voice": "Daniel",
+      "clip": "line",
+      "kind": "sentence",
+      "pause": false,
+      "text": "draw a line from A to E",
+      "heard": "Draw a line from A to E",
+      "ref_words": 7,
+      "errors": 0,
+      "letters": 3,
+      "letters_right": 3,
+      "letter_misses": [],
+      "word_delays": [
+        0.463,
+        0.303,
+        0.223,
+        0.595,
+        0.435,
+        0.275,
+        0.627
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 1.664,
+      "last_word_after_speech_end": 0.803,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 3
+    },
+    {
+      "voice": "Daniel",
+      "clip": "color",
+      "kind": "sentence",
+      "pause": false,
+      "text": "color the circle red",
+      "heard": "Color the circle red",
+      "ref_words": 4,
+      "errors": 0,
+      "letters": 0,
+      "letters_right": 0,
+      "letter_misses": [],
+      "word_delays": [
+        0.379,
+        0.219,
+        0.661,
+        0.261
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 1.472,
+      "last_word_after_speech_end": 0.389,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 2
+    },
+    {
+      "voice": "Daniel",
+      "clip": "move",
+      "kind": "sentence",
+      "pause": false,
+      "text": "move B up 1",
+      "heard": "Move B up 1",
+      "ref_words": 4,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.469,
+        0.309,
+        0.229,
+        0.572
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 1.248,
+      "last_word_after_speech_end": 0.604,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 2
+    },
+    {
+      "voice": "Daniel",
+      "clip": "undo",
+      "kind": "sentence",
+      "pause": false,
+      "text": "undo that",
+      "heard": "Undo that",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 0,
+      "letters_right": 0,
+      "letter_misses": [],
+      "word_delays": [
+        0.392,
+        0.312
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.896,
+      "last_word_after_speech_end": 0.376,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 1
+    },
+    {
+      "voice": "Daniel",
+      "clip": "correction",
+      "kind": "sentence",
+      "pause": false,
+      "text": "label it C no E",
+      "heard": "Label at C, no, E",
+      "ref_words": 5,
+      "errors": 1,
+      "letters": 2,
+      "letters_right": 2,
+      "letter_misses": [],
+      "word_delays": [
+        0.39,
+        0.23,
+        0.265,
+        0.307,
+        0.488
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 2.304,
+      "last_word_after_speech_end": 0.664,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 4
+    },
+    {
+      "voice": "Daniel",
+      "clip": "paused",
+      "kind": "sentence",
+      "pause": true,
+      "text": "let's make points A B C D",
+      "heard": "Let's make points A, B, C, D",
+      "ref_words": 7,
+      "errors": 0,
+      "letters": 4,
+      "letters_right": 4,
+      "letter_misses": [],
+      "word_delays": [
+        0.377,
+        0.297,
+        0.663,
+        0.263,
+        0.307,
+        0.448,
+        0.293
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 3.68,
+      "last_word_after_speech_end": 0.373,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 6
+    },
+    {
+      "voice": "Daniel",
+      "clip": "letters-a-i",
+      "kind": "sentence",
+      "pause": false,
+      "text": "points A B C D E F G H I",
+      "heard": "Points A, B, C, D, E, F, G, H, I",
+      "ref_words": 10,
+      "errors": 0,
+      "letters": 9,
+      "letters_right": 9,
+      "letter_misses": [],
+      "word_delays": [
+        0.315,
+        0.349,
+        0.456,
+        0.33,
+        0.784,
+        0.822,
+        0.262,
+        0.304,
+        0.407,
+        0.36
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 5.888,
+      "last_word_after_speech_end": 0.472,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 10
+    },
+    {
+      "voice": "Daniel",
+      "clip": "letters-j-r",
+      "kind": "sentence",
+      "pause": false,
+      "text": "points J K L M N O P Q R",
+      "heard": "Points J, K, L, M, N, O, P, Q, R",
+      "ref_words": 10,
+      "errors": 0,
+      "letters": 9,
+      "letters_right": 9,
+      "letter_misses": [],
+      "word_delays": [
+        0.313,
+        0.349,
+        0.386,
+        0.243,
+        0.79,
+        0.819,
+        0.259,
+        0.723,
+        0.483,
+        0.369
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 5.92,
+      "last_word_after_speech_end": 0.449,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 10
+    },
+    {
+      "voice": "Daniel",
+      "clip": "letters-s-z",
+      "kind": "sentence",
+      "pause": false,
+      "text": "points S T U V W X Y Z",
+      "heard": "Points T U V W X Y Z",
+      "ref_words": 9,
+      "errors": 1,
+      "letters": 8,
+      "letters_right": 7,
+      "letter_misses": [
+        "s->None"
+      ],
+      "word_delays": [
+        0.222,
+        0.631,
+        0.628,
+        0.609,
+        0.45,
+        0.263,
+        0.643,
+        0.682
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 5.696,
+      "last_word_after_speech_end": 0.666,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 8
+    },
+    {
+      "voice": "Daniel",
+      "clip": "point-A",
+      "kind": "letter",
+      "text": "point A",
+      "heard": "Connect A",
+      "ref_words": 2,
+      "errors": 1,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.308,
+        0.663
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.928,
+      "last_word_after_speech_end": 0.935,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 2
+    },
+    {
+      "voice": "Daniel",
+      "clip": "point-B",
+      "kind": "letter",
+      "text": "point B",
+      "heard": "Point B",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.378,
+        0.741
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.96,
+      "last_word_after_speech_end": 0.901,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 2
+    },
+    {
+      "voice": "Daniel",
+      "clip": "point-C",
+      "kind": "letter",
+      "text": "point C",
+      "heard": "Point C",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.311,
+        0.741
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.992,
+      "last_word_after_speech_end": 0.869,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 2
+    },
+    {
+      "voice": "Daniel",
+      "clip": "point-D",
+      "kind": "letter",
+      "text": "point D",
+      "heard": "Point D",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.378,
+        0.742
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.96,
+      "last_word_after_speech_end": 0.902,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 2
+    },
+    {
+      "voice": "Daniel",
+      "clip": "point-E",
+      "kind": "letter",
+      "text": "point E",
+      "heard": "Point D",
+      "ref_words": 2,
+      "errors": 1,
+      "letters": 1,
+      "letters_right": 0,
+      "letter_misses": [
+        "e->d"
+      ],
+      "word_delays": [
+        0.313,
+        0.746
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.928,
+      "last_word_after_speech_end": 0.938,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 2
+    },
+    {
+      "voice": "Daniel",
+      "clip": "point-F",
+      "kind": "letter",
+      "text": "point F",
+      "heard": "Point",
+      "ref_words": 2,
+      "errors": 1,
+      "letters": 1,
+      "letters_right": 0,
+      "letter_misses": [
+        "f->None"
+      ],
+      "word_delays": [
+        0.214
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.896,
+      "last_word_after_speech_end": 0.358,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 1
+    },
+    {
+      "voice": "Daniel",
+      "clip": "point-G",
+      "kind": "letter",
+      "text": "point G",
+      "heard": "Point G",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.389,
+        0.742
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.992,
+      "last_word_after_speech_end": 0.87,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 2
+    },
+    {
+      "voice": "Daniel",
+      "clip": "point-H",
+      "kind": "letter",
+      "text": "point H",
+      "heard": "Connect age",
+      "ref_words": 2,
+      "errors": 2,
+      "letters": 1,
+      "letters_right": 0,
+      "letter_misses": [
+        "h->age"
+      ],
+      "word_delays": [
+        0.4,
+        0.742
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 1.056,
+      "last_word_after_speech_end": 0.806,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 2
+    },
+    {
+      "voice": "Daniel",
+      "clip": "point-I",
+      "kind": "letter",
+      "text": "point I",
+      "heard": "Coindie",
+      "ref_words": 2,
+      "errors": 2,
+      "letters": 1,
+      "letters_right": 0,
+      "letter_misses": [
+        "i->coindie"
+      ],
+      "word_delays": [
+        0.74
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.864,
+      "last_word_after_speech_end": 0.996,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 2
+    },
+    {
+      "voice": "Daniel",
+      "clip": "point-J",
+      "kind": "letter",
+      "text": "point J",
+      "heard": "Point J",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.383,
+        0.74
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 1.024,
+      "last_word_after_speech_end": 0.836,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 2
+    },
+    {
+      "voice": "Daniel",
+      "clip": "point-K",
+      "kind": "letter",
+      "text": "point K",
+      "heard": "Connect K",
+      "ref_words": 2,
+      "errors": 1,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.387,
+        0.742
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 1.056,
+      "last_word_after_speech_end": 0.806,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 2
+    },
+    {
+      "voice": "Daniel",
+      "clip": "point-L",
+      "kind": "letter",
+      "text": "point L",
+      "heard": "Coinbell",
+      "ref_words": 2,
+      "errors": 2,
+      "letters": 1,
+      "letters_right": 0,
+      "letter_misses": [
+        "l->coinbell"
+      ],
+      "word_delays": [
+        0.746
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.96,
+      "last_word_after_speech_end": 0.906,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 2
+    },
+    {
+      "voice": "Daniel",
+      "clip": "point-M",
+      "kind": "letter",
+      "text": "point M",
+      "heard": "Point them",
+      "ref_words": 2,
+      "errors": 1,
+      "letters": 1,
+      "letters_right": 0,
+      "letter_misses": [
+        "m->them"
+      ],
+      "word_delays": [
+        0.389,
+        0.229
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 2.624,
+      "last_word_after_speech_end": -1.355,
+      "end_of_speech_after_speech_end": [
+        -0.992
+      ],
+      "false_ends": 1,
+      "live_updates": 1
+    },
+    {
+      "voice": "Daniel",
+      "clip": "point-N",
+      "kind": "letter",
+      "text": "point N",
+      "heard": "Point then",
+      "ref_words": 2,
+      "errors": 1,
+      "letters": 1,
+      "letters_right": 0,
+      "letter_misses": [
+        "n->then"
+      ],
+      "word_delays": [
+        0.377,
+        0.745
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.96,
+      "last_word_after_speech_end": 0.905,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 2
+    },
+    {
+      "voice": "Daniel",
+      "clip": "point-O",
+      "kind": "letter",
+      "text": "point O",
+      "heard": "Coindo",
+      "ref_words": 2,
+      "errors": 2,
+      "letters": 1,
+      "letters_right": 0,
+      "letter_misses": [
+        "o->coindo"
+      ],
+      "word_delays": [
+        0.741
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.928,
+      "last_word_after_speech_end": 0.933,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 2
+    },
+    {
+      "voice": "Daniel",
+      "clip": "point-P",
+      "kind": "letter",
+      "text": "point P",
+      "heard": "Point P",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.395,
+        0.729
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.992,
+      "last_word_after_speech_end": 0.857,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 2
+    },
+    {
+      "voice": "Daniel",
+      "clip": "point-Q",
+      "kind": "letter",
+      "text": "point Q",
+      "heard": "Point Q",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.391,
+        0.736
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 1.056,
+      "last_word_after_speech_end": 0.8,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 2
+    },
+    {
+      "voice": "Daniel",
+      "clip": "point-R",
+      "kind": "letter",
+      "text": "point R",
+      "heard": "Coinda",
+      "ref_words": 2,
+      "errors": 2,
+      "letters": 1,
+      "letters_right": 0,
+      "letter_misses": [
+        "r->coinda"
+      ],
+      "word_delays": [
+        0.306
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.96,
+      "last_word_after_speech_end": 0.306,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 2
+    },
+    {
+      "voice": "Daniel",
+      "clip": "point-S",
+      "kind": "letter",
+      "text": "point S",
+      "heard": "Coinbase",
+      "ref_words": 2,
+      "errors": 2,
+      "letters": 1,
+      "letters_right": 0,
+      "letter_misses": [
+        "s->coinbase"
+      ],
+      "word_delays": [
+        0.742
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.992,
+      "last_word_after_speech_end": 0.87,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 2
+    },
+    {
+      "voice": "Daniel",
+      "clip": "point-T",
+      "kind": "letter",
+      "text": "point T",
+      "heard": "Point T",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.308,
+        0.667
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.992,
+      "last_word_after_speech_end": 0.875,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 2
+    },
+    {
+      "voice": "Daniel",
+      "clip": "point-U",
+      "kind": "letter",
+      "text": "point U",
+      "heard": "Point you",
+      "ref_words": 2,
+      "errors": 1,
+      "letters": 1,
+      "letters_right": 0,
+      "letter_misses": [
+        "u->you"
+      ],
+      "word_delays": [
+        0.3,
+        0.731
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.96,
+      "last_word_after_speech_end": 0.891,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 2
+    },
+    {
+      "voice": "Daniel",
+      "clip": "point-V",
+      "kind": "letter",
+      "text": "point V",
+      "heard": "connect the",
+      "ref_words": 2,
+      "errors": 2,
+      "letters": 1,
+      "letters_right": 0,
+      "letter_misses": [
+        "v->the"
+      ],
+      "word_delays": [
+        0.392,
+        0.732
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.992,
+      "last_word_after_speech_end": 0.86,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 2
+    },
+    {
+      "voice": "Daniel",
+      "clip": "point-W",
+      "kind": "letter",
+      "text": "point W",
+      "heard": "Point W",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.391,
+        0.732
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 1.216,
+      "last_word_after_speech_end": 0.636,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 2
+    },
+    {
+      "voice": "Daniel",
+      "clip": "point-X",
+      "kind": "letter",
+      "text": "point X",
+      "heard": "Coinbacks",
+      "ref_words": 2,
+      "errors": 2,
+      "letters": 1,
+      "letters_right": 0,
+      "letter_misses": [
+        "x->coinbacks"
+      ],
+      "word_delays": [
+        0.666
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 1.024,
+      "last_word_after_speech_end": 0.842,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 2
+    },
+    {
+      "voice": "Daniel",
+      "clip": "point-Y",
+      "kind": "letter",
+      "text": "point Y",
+      "heard": "Point Y",
+      "ref_words": 2,
+      "errors": 0,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.386,
+        0.738
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 1.024,
+      "last_word_after_speech_end": 0.834,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 2
+    },
+    {
+      "voice": "Daniel",
+      "clip": "point-Z",
+      "kind": "letter",
+      "text": "point Z",
+      "heard": "Connect Z",
+      "ref_words": 2,
+      "errors": 1,
+      "letters": 1,
+      "letters_right": 1,
+      "letter_misses": [],
+      "word_delays": [
+        0.371,
+        0.211
+      ],
+      "confirmed_only_grows": true,
+      "speech_end": 0.928,
+      "last_word_after_speech_end": 0.323,
+      "end_of_speech_after_speech_end": [
+        0.704
+      ],
+      "false_ends": 0,
+      "live_updates": 1
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+#!/usr/bin/env python3
+"""A stand-in for `claude -p` in stream-json mode, for ClaudeCodeModelTests: it spends no Claude call.
+It logs its launch and every input line to log.jsonl in the folder above its working folder (the sessions
+root a test passes), and answers each input line with a small stream: an init line, the reply's text in two
+deltas, a result line. Words in the input's last line (his newest words) steer it: TOOLS:FILE appends FILE's lines to the session's
+tools.jsonl first, as Voice's tool server would; SLOW stops after the first delta and waits, LIMIT ends
+with a usage-limit error result, BROKEN ends with another error result, DIE exits with no result, DEAF answers, then
+closes its input and stays alive, printing nothing more."""
+import json, os, signal, sys, time
+
+cwd = os.getcwd()
+log_path = os.path.join(os.path.dirname(cwd), "log.jsonl")
+
+def log(event, **more):
+    with open(log_path, "a") as f:
+        f.write(json.dumps({"event": event, "session": os.path.basename(cwd), "pid": os.getpid(), "at": time.time(), **more}) + "\n")
+
+def out(obj):
+    sys.stdout.write(json.dumps(obj) + "\n")
+    sys.stdout.flush()
+
+def delta(text):
+    out({"type": "stream_event", "event": {"type": "content_block_delta", "index": 0,
+                                           "delta": {"type": "text_delta", "text": text}}})
+
+def stopped(signum, frame):
+    log("stopped", signal=signum)
+    sys.exit(0)
+
+signal.signal(signal.SIGTERM, stopped)
+if sys.argv[1:2] == ["--version"]:
+    print("2.1.322 (Claude Code)")
+    sys.exit(0)
+if sys.argv[1:3] == ["auth", "status"]:
+    print(json.dumps({"loggedIn": True}))
+    sys.exit(0)
+log("launch", argv=sys.argv[1:], has_api_key="ANTHROPIC_API_KEY" in os.environ,
+    max_thinking=os.environ.get("MAX_THINKING_TOKENS"),
+    turn_file=os.path.exists(os.path.join(cwd, "turn")))
+for line in sys.stdin:
+    text = json.loads(line)["message"]["content"]
+    turn = open(os.path.join(cwd, "turn")).read() if os.path.exists(os.path.join(cwd, "turn")) else None
+    log("input", content=text, turn=turn)
+    out({"type": "system", "subtype": "init", "tools": [], "mcp_servers": []})
+    newest = text.splitlines()[-1]
+    if newest.startswith("TOOLS:"):
+        # As Voice's tool server would have: the given file's lines appended to the session's tools.jsonl.
+        with open(newest[6:]) as f, open(os.path.join(cwd, "tools.jsonl"), "a") as g:
+            g.write(f.read())
+    delta("Reply to: ")
+    if "SLOW" in newest:
+        time.sleep(60)
+    if "DIE" in newest:
+        sys.exit(1)
+    delta(newest + ".")
+    if "LIMIT" in newest:
+        out({"type": "rate_limit_event", "rate_limit_info": {"status": "rejected"}})
+        out({"type": "result", "subtype": "success", "is_error": True, "result": "You've hit your limit"})
+    elif "BROKEN" in newest:
+        out({"type": "result", "subtype": "error_during_execution", "is_error": True})
+    else:
+        out({"type": "result", "subtype": "success", "is_error": False, "result": "Reply to: " + text})
+    if "DEAF" in newest:
+        os.close(0)
+        log("deaf")
+        time.sleep(60)
+log("ended")

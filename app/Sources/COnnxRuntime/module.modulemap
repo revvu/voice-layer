@@ -1,0 +1,6 @@
+// ONNX Runtime's C API, from the copy `make vendor` fetches (vendor/ is not committed).
+module COnnxRuntime [system] {
+    header "../../vendor/onnxruntime/include/onnxruntime_c_api.h"
+    link "onnxruntime"
+    export *
+}

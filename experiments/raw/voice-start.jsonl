@@ -1,0 +1,37 @@
+{"check":"input_devices","count":1,"date":"2026-11-27T21:10:33Z","devices":["MacBook Pro Microphone"]}
+{"check":"mic_authorization","date":"2026-11-27T21:10:33Z","note":"0 notDetermined, 1 restricted, 2 denied, 3 authorized","status":"0"}
+{"check":"voice","date":"2026-11-27T21:10:33Z","identifier":"com.apple.voice.compact.en-US.Samantha","name":"Samantha","quality":1}
+{"check":"voice_processing","date":"2026-11-27T21:10:33Z","enabled":false,"error":"skipped (--skip-voice-processing)","input_format":"not touched"}
+{"buffer_format":"<AVAudioFormat 0xa4ed88aa0:  1 ch,  22050 Hz, Float32>","check":"engine_start","date":"2026-11-27T21:10:33Z","error":null,"output_presentation_latency_s":0.0014583333333333334,"running":true}
+{"check":"start_time","date":"2026-11-27T21:10:33Z","path":"write_player","prompt_id":"s01-greeting","start_s":0.022987008094787598,"text":"Hey, good morning!"}
+{"check":"start_time","date":"2026-11-27T21:10:33Z","path":"speak","prompt_id":"s01-greeting","start_s":0.0010889768600463867,"text":"Hey, good morning!"}
+{"check":"start_time","date":"2026-11-27T21:10:33Z","path":"write_player","prompt_id":"s02-fact","start_s":0.017904043197631836,"text":"How far away is the moon, roughly?"}
+{"check":"start_time","date":"2026-11-27T21:10:33Z","path":"speak","prompt_id":"s02-fact","start_s":0.0010100603103637695,"text":"How far away is the moon, roughly?"}
+{"check":"start_time","date":"2026-11-27T21:10:33Z","path":"write_player","prompt_id":"s03-advice","start_s":0.023095011711120605,"text":"I keep waking up tired even after eight hours of sleep."}
+{"check":"start_time","date":"2026-11-27T21:10:33Z","path":"speak","prompt_id":"s03-advice","start_s":0.00094306468963623047,"text":"I keep waking up tired even after eight hours of sleep."}
+{"check":"start_time","date":"2026-11-27T21:10:33Z","path":"write_player","prompt_id":"s04-opinion","start_s":0.02366793155670166,"text":"Do you think it's better to read a book before watching the movie?"}
+{"check":"start_time","date":"2026-11-27T21:10:33Z","path":"speak","prompt_id":"s04-opinion","start_s":0.0011919736862182617,"text":"Do you think it's better to read a book before watching the movie?"}
+{"check":"start_time","date":"2026-11-27T21:10:33Z","path":"write_player","prompt_id":"s05-story","start_s":0.022657036781311035,"text":"Tell me a very short story about a cat who learns to fly."}
+{"check":"start_time","date":"2026-11-27T21:10:33Z","path":"speak","prompt_id":"s05-story","start_s":0.0018420219421386719,"text":"Tell me a very short story about a cat who learns to fly."}
+{"check":"start_time","date":"2026-11-27T21:10:33Z","path":"write_player","prompt_id":"s06-why","start_s":0.019348025321960449,"text":"Why is the sky blue?"}
+{"check":"start_time","date":"2026-11-27T21:10:33Z","path":"speak","prompt_id":"s06-why","start_s":0.00094103813171386719,"text":"Why is the sky blue?"}
+{"check":"start_time","date":"2026-11-27T21:10:33Z","path":"write_player","prompt_id":"s07-howto","start_s":0.020640969276428223,"text":"What's the quickest way to boil an egg so the yolk is still soft?"}
+{"check":"start_time","date":"2026-11-27T21:10:33Z","path":"speak","prompt_id":"s07-howto","start_s":0.0014709234237670898,"text":"What's the quickest way to boil an egg so the yolk is still soft?"}
+{"check":"start_time","date":"2026-11-27T21:10:33Z","path":"write_player","prompt_id":"s08-recommend","start_s":0.020969986915588379,"text":"I want to pick up a new hobby this winter."}
+{"check":"start_time","date":"2026-11-27T21:10:33Z","path":"speak","prompt_id":"s08-recommend","start_s":0.0017969608306884766,"text":"I want to pick up a new hobby this winter."}
+{"check":"start_time","date":"2026-11-27T21:10:33Z","path":"write_player","prompt_id":"s09-explain","start_s":0.020551085472106934,"text":"Can you explain what inflation is in simple words?"}
+{"check":"start_time","date":"2026-11-27T21:10:33Z","path":"speak","prompt_id":"s09-explain","start_s":0.0011229515075683594,"text":"Can you explain what inflation is in simple words?"}
+{"check":"start_time","date":"2026-11-27T21:10:33Z","path":"write_player","prompt_id":"s10-math","start_s":0.022248983383178711,"text":"If I save forty dollars a week, how much will I have after a year?"}
+{"check":"start_time","date":"2026-11-27T21:10:33Z","path":"speak","prompt_id":"s10-math","start_s":0.0010279417037963867,"text":"If I save forty dollars a week, how much will I have after a year?"}
+{"check":"start_time","date":"2026-11-27T21:10:33Z","path":"write_player","prompt_id":"s11-feeling","start_s":0.0212860107421875,"text":"I'm a bit nervous about a job interview tomorrow."}
+{"check":"start_time","date":"2026-11-27T21:10:33Z","path":"speak","prompt_id":"s11-feeling","start_s":0.00099003314971923828,"text":"I'm a bit nervous about a job interview tomorrow."}
+{"check":"start_time","date":"2026-11-27T21:10:33Z","path":"write_player","prompt_id":"s12-joke","start_s":0.018440008163452148,"text":"Tell me a joke."}
+{"check":"start_time","date":"2026-11-27T21:10:33Z","path":"speak","prompt_id":"s12-joke","start_s":0.00088906288146972656,"text":"Tell me a joke."}
+{"check":"start_time","date":"2026-11-27T21:10:33Z","path":"write_player","prompt_id":"s13-define","start_s":0.017778992652893066,"text":"What does the word serendipity mean?"}
+{"check":"start_time","date":"2026-11-27T21:10:33Z","path":"speak","prompt_id":"s13-define","start_s":0.0011849403381347656,"text":"What does the word serendipity mean?"}
+{"check":"start_time","date":"2026-11-27T21:10:33Z","path":"write_player","prompt_id":"s14-compare","start_s":0.019665956497192383,"text":"Which is healthier, coffee or tea?"}
+{"check":"start_time","date":"2026-11-27T21:10:33Z","path":"speak","prompt_id":"s14-compare","start_s":0.0010429620742797852,"text":"Which is healthier, coffee or tea?"}
+{"check":"start_time","date":"2026-11-27T21:10:33Z","path":"write_player","prompt_id":"s15-plan","start_s":0.020830988883972168,"text":"I have a free Saturday in the city."}
+{"check":"start_time","date":"2026-11-27T21:10:33Z","path":"speak","prompt_id":"s15-plan","start_s":0.0012580156326293945,"text":"I have a free Saturday in the city."}
+{"check":"start_time","date":"2026-11-27T21:10:33Z","path":"write_player","prompt_id":"s16-curious","start_s":0.018646001815795898,"text":"What's something surprising about octopuses?"}
+{"check":"start_time","date":"2026-11-27T21:10:33Z","path":"speak","prompt_id":"s16-curious","start_s":0.00097596645355224609,"text":"What's something surprising about octopuses?"}

@@ -1,0 +1,98 @@
+{
+  "v1-idle": {
+    "display": "flex",
+    "overflow": "clip",
+    "width": "420px",
+    "height": "560px",
+    "alignItems": "center",
+    "flexDirection": "column",
+    "justifyContent": "space-between",
+    "left": "700px",
+    "top": "-801px",
+    "paddingTop": "16px",
+    "paddingBottom": "40px",
+    "position": "absolute",
+    "paddingInline": "20px",
+    "backgroundColor": "#FFFFFF"
+  },
+  "v1-idle/model-control": {
+    "display": "flex",
+    "alignItems": "center",
+    "height": "30px",
+    "flexShrink": "0",
+    "paddingRight": "10px",
+    "paddingLeft": "12px",
+    "borderRadius": "15px",
+    "gap": "6px",
+    "backgroundColor": "#F4F4F4"
+  },
+  "v1-idle/model-control/model-name": {
+    "fontSize": "13px",
+    "lineHeight": "16px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 500,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  },
+  "v1-idle/model-control/model-chevron": {
+    "display": "inline-block",
+    "flexShrink": 0
+  },
+  "v1-idle/model-control/model-chevron/model-chevron-path": {},
+  "v1-idle/stage": {
+    "width": "280px",
+    "height": "280px",
+    "flexShrink": "0",
+    "position": "relative"
+  },
+  "v1-idle/stage/halo": {
+    "left": "84px",
+    "top": "84px",
+    "width": "112px",
+    "height": "112px",
+    "borderRadius": "50%",
+    "position": "absolute"
+  },
+  "v1-idle/stage/core": {
+    "left": "84px",
+    "top": "84px",
+    "width": "112px",
+    "height": "112px",
+    "borderRadius": "50%",
+    "position": "absolute",
+    "backgroundColor": "#111111"
+  },
+  "v1-idle/controls": {
+    "display": "flex",
+    "flexDirection": "column",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "width": "380px",
+    "height": "96px",
+    "flexShrink": "0",
+    "gap": "10px"
+  },
+  "v1-idle/controls/talk-button": {
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "width": "76px",
+    "height": "76px",
+    "borderRadius": "38px",
+    "flexShrink": 0,
+    "backgroundColor": "#1F4FFF",
+    "borderWidth": "1.5px",
+    "borderStyle": "solid",
+    "borderColor": "#1F4FFF"
+  },
+  "v1-idle/controls/talk-button/talk-label": {
+    "fontSize": "15px",
+    "lineHeight": "20px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 600,
+    "whiteSpace": "pre-wrap",
+    "color": "#FFFFFF"
+  }
+}

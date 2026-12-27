@@ -1,0 +1,5 @@
+audio/
+cache/
+osw-ref/vendor/
+osw-ref/.build/
+osw-ref/.swiftpm/

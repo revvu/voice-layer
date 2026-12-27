@@ -1,0 +1,19 @@
+{
+  "note": "Speech for measuring voice listen --live, spoken by macOS's say. 'say' is what say reads ([[slnc N]] is N ms of silence); 'text' is what was said. Every clip ends in 1.5 s of silence so the end-of-speech line can fire.",
+  "voices": ["Samantha", "Daniel"],
+  "sentences": [
+    {"id": "make-points", "say": "let's make points A, B, C, D", "text": "let's make points A B C D"},
+    {"id": "hexagon", "say": "make a hexagon with radius 2 and label it A B C D E F", "text": "make a hexagon with radius 2 and label it A B C D E F"},
+    {"id": "circle", "say": "draw a circle around A with radius 3", "text": "draw a circle around A with radius 3"},
+    {"id": "line", "say": "draw a line from A to E", "text": "draw a line from A to E"},
+    {"id": "color", "say": "color the circle red", "text": "color the circle red"},
+    {"id": "move", "say": "move B up 1", "text": "move B up 1"},
+    {"id": "undo", "say": "undo that", "text": "undo that"},
+    {"id": "correction", "say": "label it C, no, E", "text": "label it C no E"},
+    {"id": "paused", "say": "let's make points A, B, [[slnc 500]] C, D", "text": "let's make points A B C D", "pause": true},
+    {"id": "letters-a-i", "say": "points A, B, C, D, E, F, G, H, I", "text": "points A B C D E F G H I"},
+    {"id": "letters-j-r", "say": "points J, K, L, M, N, O, P, Q, R", "text": "points J K L M N O P Q R"},
+    {"id": "letters-s-z", "say": "points S, T, U, V, W, X, Y, Z", "text": "points S T U V W X Y Z"}
+  ],
+  "single_letter": {"say": "point {L}", "text": "point {L}"}
+}

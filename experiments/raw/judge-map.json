@@ -1,0 +1,1058 @@
+{
+ "r000037": {
+  "model": "mlx:mlx-community/gemma-4-e2b-it-4bit",
+  "prompt_id": "s07-howto"
+ },
+ "r024ad7": {
+  "model": "mlx:mlx-community/Qwen3.5-0.8B-4bit",
+  "prompt_id": "s04-opinion"
+ },
+ "r024fac": {
+  "model": "mlx:mlx-community/Qwen3.5-0.8B-4bit",
+  "prompt_id": "c01-t1"
+ },
+ "r049c9e": {
+  "model": "mlx:mlx-community/SmolLM3-3B-4bit",
+  "prompt_id": "c01-t1"
+ },
+ "r0554a2": {
+  "model": "mlx:mlx-community/Qwen3.5-4B-4bit",
+  "prompt_id": "s14-compare"
+ },
+ "r099758": {
+  "model": "mlx:mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+  "prompt_id": "c01-t4"
+ },
+ "r09fd97": {
+  "model": "mlx:mlx-community/Qwen3.5-2B-4bit",
+  "prompt_id": "s08-recommend"
+ },
+ "r0a4994": {
+  "model": "mlx:mlx-community/gemma-4-e2b-it-4bit",
+  "prompt_id": "c02-t4"
+ },
+ "r0c6088": {
+  "model": "mlx:mlx-community/Qwen3.5-2B-4bit",
+  "prompt_id": "c02-t1"
+ },
+ "r0d30dc": {
+  "model": "mlx:mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+  "prompt_id": "s07-howto"
+ },
+ "r0db034": {
+  "model": "mlx:mlx-community/SmolLM3-3B-4bit",
+  "prompt_id": "s13-define"
+ },
+ "r0dfab6": {
+  "model": "mlx:mlx-community/SmolLM3-3B-4bit",
+  "prompt_id": "s09-explain"
+ },
+ "r0e3011": {
+  "model": "mlx:mlx-community/gemma-4-e2b-it-4bit",
+  "prompt_id": "s05-story"
+ },
+ "r0e846b": {
+  "model": "mlx:mlx-community/Llama-3.2-1B-Instruct-4bit",
+  "prompt_id": "c01-t1"
+ },
+ "r10c15a": {
+  "model": "mlx:mlx-community/Qwen3.5-4B-4bit",
+  "prompt_id": "c01-t4"
+ },
+ "r122150": {
+  "model": "mlx:mlx-community/Qwen3.5-2B-4bit",
+  "prompt_id": "s14-compare"
+ },
+ "r12f105": {
+  "model": "mlx:mlx-community/Llama-3.2-1B-Instruct-4bit",
+  "prompt_id": "c01-t3"
+ },
+ "r1309af": {
+  "model": "mlx:mlx-community/Llama-3.2-3B-Instruct-4bit",
+  "prompt_id": "s10-math"
+ },
+ "r145375": {
+  "model": "mlx:mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+  "prompt_id": "s08-recommend"
+ },
+ "r15aa31": {
+  "model": "mlx:mlx-community/gemma-4-e4b-it-4bit",
+  "prompt_id": "c01-t2"
+ },
+ "r161d96": {
+  "model": "mlx:mlx-community/Phi-4-mini-instruct-4bit",
+  "prompt_id": "s14-compare"
+ },
+ "r162afe": {
+  "model": "mlx:mlx-community/Qwen3.5-0.8B-4bit",
+  "prompt_id": "s06-why"
+ },
+ "r199453": {
+  "model": "mlx:mlx-community/Llama-3.2-3B-Instruct-4bit",
+  "prompt_id": "c02-t4"
+ },
+ "r1aebe7": {
+  "model": "mlx:mlx-community/Phi-4-mini-instruct-4bit",
+  "prompt_id": "s13-define"
+ },
+ "r1c423a": {
+  "model": "mlx:mlx-community/Qwen3.5-4B-4bit",
+  "prompt_id": "c02-t2"
+ },
+ "r1c5ebb": {
+  "model": "mlx:mlx-community/gemma-4-e4b-it-4bit",
+  "prompt_id": "s13-define"
+ },
+ "r1c91ca": {
+  "model": "mlx:mlx-community/gemma-4-e4b-it-4bit",
+  "prompt_id": "s05-story"
+ },
+ "r1cbb6b": {
+  "model": "mlx:mlx-community/Llama-3.2-1B-Instruct-4bit",
+  "prompt_id": "s02-fact"
+ },
+ "r1e049f": {
+  "model": "apple:apple-foundation",
+  "prompt_id": "s02-fact"
+ },
+ "r1e63d8": {
+  "model": "mlx:mlx-community/gemma-4-e4b-it-4bit",
+  "prompt_id": "s07-howto"
+ },
+ "r1fb762": {
+  "model": "mlx:mlx-community/gemma-4-e2b-it-4bit",
+  "prompt_id": "s08-recommend"
+ },
+ "r21b826": {
+  "model": "mlx:mlx-community/SmolLM3-3B-4bit",
+  "prompt_id": "c02-t4"
+ },
+ "r220ae6": {
+  "model": "mlx:mlx-community/gemma-4-e2b-it-4bit",
+  "prompt_id": "c02-t1"
+ },
+ "r22b5dd": {
+  "model": "mlx:mlx-community/Qwen3.5-0.8B-4bit",
+  "prompt_id": "s15-plan"
+ },
+ "r2382cb": {
+  "model": "mlx:mlx-community/Llama-3.2-1B-Instruct-4bit",
+  "prompt_id": "s10-math"
+ },
+ "r239140": {
+  "model": "mlx:mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+  "prompt_id": "s13-define"
+ },
+ "r2518dc": {
+  "model": "mlx:mlx-community/Qwen3.5-0.8B-4bit",
+  "prompt_id": "c01-t2"
+ },
+ "r25914b": {
+  "model": "apple:apple-foundation",
+  "prompt_id": "c02-t3"
+ },
+ "r25f824": {
+  "model": "mlx:mlx-community/Qwen3.5-0.8B-4bit",
+  "prompt_id": "s01-greeting"
+ },
+ "r27e49e": {
+  "model": "mlx:mlx-community/gemma-4-e4b-it-4bit",
+  "prompt_id": "s14-compare"
+ },
+ "r29fed7": {
+  "model": "mlx:mlx-community/Qwen3.5-2B-4bit",
+  "prompt_id": "s13-define"
+ },
+ "r2b51f0": {
+  "model": "apple:apple-foundation",
+  "prompt_id": "s09-explain"
+ },
+ "r2de79e": {
+  "model": "mlx:mlx-community/Qwen3.5-2B-4bit",
+  "prompt_id": "c01-t4"
+ },
+ "r2e59b5": {
+  "model": "mlx:mlx-community/gemma-4-e2b-it-4bit",
+  "prompt_id": "s03-advice"
+ },
+ "r2eac8d": {
+  "model": "mlx:mlx-community/Qwen3.5-2B-4bit",
+  "prompt_id": "s15-plan"
+ },
+ "r2ef233": {
+  "model": "mlx:mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+  "prompt_id": "c01-t1"
+ },
+ "r2f8b75": {
+  "model": "mlx:mlx-community/Llama-3.2-3B-Instruct-4bit",
+  "prompt_id": "s02-fact"
+ },
+ "r2fb379": {
+  "model": "mlx:mlx-community/SmolLM3-3B-4bit",
+  "prompt_id": "c02-t1"
+ },
+ "r300d33": {
+  "model": "mlx:mlx-community/Qwen3.5-2B-4bit",
+  "prompt_id": "s09-explain"
+ },
+ "r30743b": {
+  "model": "apple:apple-foundation",
+  "prompt_id": "s04-opinion"
+ },
+ "r30d386": {
+  "model": "mlx:mlx-community/Phi-4-mini-instruct-4bit",
+  "prompt_id": "s06-why"
+ },
+ "r323018": {
+  "model": "mlx:mlx-community/SmolLM3-3B-4bit",
+  "prompt_id": "c02-t3"
+ },
+ "r32fdb2": {
+  "model": "mlx:mlx-community/Qwen3.5-4B-4bit",
+  "prompt_id": "s12-joke"
+ },
+ "r331be7": {
+  "model": "mlx:mlx-community/Phi-4-mini-instruct-4bit",
+  "prompt_id": "s10-math"
+ },
+ "r33cfda": {
+  "model": "mlx:mlx-community/Qwen3.5-4B-4bit",
+  "prompt_id": "s16-curious"
+ },
+ "r33d806": {
+  "model": "mlx:mlx-community/Phi-4-mini-instruct-4bit",
+  "prompt_id": "c02-t1"
+ },
+ "r36e3d8": {
+  "model": "mlx:mlx-community/Llama-3.2-1B-Instruct-4bit",
+  "prompt_id": "s14-compare"
+ },
+ "r37c497": {
+  "model": "mlx:mlx-community/gemma-4-e2b-it-4bit",
+  "prompt_id": "s15-plan"
+ },
+ "r390099": {
+  "model": "mlx:mlx-community/Llama-3.2-1B-Instruct-4bit",
+  "prompt_id": "s01-greeting"
+ },
+ "r394366": {
+  "model": "mlx:mlx-community/Llama-3.2-3B-Instruct-4bit",
+  "prompt_id": "c02-t1"
+ },
+ "r397f97": {
+  "model": "mlx:mlx-community/gemma-4-e4b-it-4bit",
+  "prompt_id": "s09-explain"
+ },
+ "r3c7554": {
+  "model": "mlx:mlx-community/gemma-4-e2b-it-4bit",
+  "prompt_id": "s16-curious"
+ },
+ "r3cb202": {
+  "model": "mlx:mlx-community/gemma-4-e4b-it-4bit",
+  "prompt_id": "c02-t4"
+ },
+ "r3de0ea": {
+  "model": "mlx:mlx-community/Llama-3.2-3B-Instruct-4bit",
+  "prompt_id": "c01-t4"
+ },
+ "r3e3f2a": {
+  "model": "mlx:mlx-community/Qwen3.5-0.8B-4bit",
+  "prompt_id": "c02-t1"
+ },
+ "r3efa25": {
+  "model": "mlx:mlx-community/Qwen3.5-4B-4bit",
+  "prompt_id": "s11-feeling"
+ },
+ "r3f29cd": {
+  "model": "mlx:mlx-community/Qwen3.5-0.8B-4bit",
+  "prompt_id": "c01-t3"
+ },
+ "r3f5e14": {
+  "model": "mlx:mlx-community/Phi-4-mini-instruct-4bit",
+  "prompt_id": "s04-opinion"
+ },
+ "r402ec7": {
+  "model": "mlx:mlx-community/Llama-3.2-1B-Instruct-4bit",
+  "prompt_id": "s15-plan"
+ },
+ "r405e5a": {
+  "model": "mlx:mlx-community/Qwen3.5-2B-4bit",
+  "prompt_id": "s02-fact"
+ },
+ "r4143bf": {
+  "model": "mlx:mlx-community/gemma-4-e4b-it-4bit",
+  "prompt_id": "s10-math"
+ },
+ "r41e62e": {
+  "model": "mlx:mlx-community/Llama-3.2-3B-Instruct-4bit",
+  "prompt_id": "s07-howto"
+ },
+ "r41ee38": {
+  "model": "mlx:mlx-community/Qwen3.5-2B-4bit",
+  "prompt_id": "s05-story"
+ },
+ "r456084": {
+  "model": "apple:apple-foundation",
+  "prompt_id": "s14-compare"
+ },
+ "r4561f4": {
+  "model": "mlx:mlx-community/Qwen3.5-2B-4bit",
+  "prompt_id": "s12-joke"
+ },
+ "r45a667": {
+  "model": "mlx:mlx-community/gemma-4-e2b-it-4bit",
+  "prompt_id": "c02-t2"
+ },
+ "r45de76": {
+  "model": "mlx:mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+  "prompt_id": "c01-t2"
+ },
+ "r4621ba": {
+  "model": "mlx:mlx-community/SmolLM3-3B-4bit",
+  "prompt_id": "s02-fact"
+ },
+ "r48c951": {
+  "model": "apple:apple-foundation",
+  "prompt_id": "s10-math"
+ },
+ "r48da0a": {
+  "model": "mlx:mlx-community/Llama-3.2-3B-Instruct-4bit",
+  "prompt_id": "s05-story"
+ },
+ "r49fd43": {
+  "model": "mlx:mlx-community/Phi-4-mini-instruct-4bit",
+  "prompt_id": "s12-joke"
+ },
+ "r4a21d7": {
+  "model": "apple:apple-foundation",
+  "prompt_id": "s12-joke"
+ },
+ "r4a9487": {
+  "model": "mlx:mlx-community/gemma-4-e2b-it-4bit",
+  "prompt_id": "c01-t2"
+ },
+ "r4ab6e0": {
+  "model": "mlx:mlx-community/Qwen3.5-2B-4bit",
+  "prompt_id": "s10-math"
+ },
+ "r51ac56": {
+  "model": "mlx:mlx-community/Phi-4-mini-instruct-4bit",
+  "prompt_id": "c02-t3"
+ },
+ "r52d847": {
+  "model": "mlx:mlx-community/Llama-3.2-1B-Instruct-4bit",
+  "prompt_id": "c02-t2"
+ },
+ "r531631": {
+  "model": "mlx:mlx-community/Phi-4-mini-instruct-4bit",
+  "prompt_id": "s16-curious"
+ },
+ "r53366e": {
+  "model": "mlx:mlx-community/Llama-3.2-3B-Instruct-4bit",
+  "prompt_id": "s12-joke"
+ },
+ "r533ce5": {
+  "model": "mlx:mlx-community/SmolLM3-3B-4bit",
+  "prompt_id": "c02-t2"
+ },
+ "r53aecb": {
+  "model": "mlx:mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+  "prompt_id": "c01-t3"
+ },
+ "r54f826": {
+  "model": "mlx:mlx-community/Phi-4-mini-instruct-4bit",
+  "prompt_id": "s15-plan"
+ },
+ "r562045": {
+  "model": "mlx:mlx-community/Llama-3.2-3B-Instruct-4bit",
+  "prompt_id": "s14-compare"
+ },
+ "r579226": {
+  "model": "mlx:mlx-community/gemma-4-e2b-it-4bit",
+  "prompt_id": "c01-t1"
+ },
+ "r57e90a": {
+  "model": "apple:apple-foundation",
+  "prompt_id": "s03-advice"
+ },
+ "r596c6e": {
+  "model": "mlx:mlx-community/gemma-4-e2b-it-4bit",
+  "prompt_id": "s01-greeting"
+ },
+ "r599fc6": {
+  "model": "mlx:mlx-community/Llama-3.2-1B-Instruct-4bit",
+  "prompt_id": "s09-explain"
+ },
+ "r5b1f6c": {
+  "model": "mlx:mlx-community/Qwen3.5-0.8B-4bit",
+  "prompt_id": "s07-howto"
+ },
+ "r5c8678": {
+  "model": "mlx:mlx-community/Qwen3.5-4B-4bit",
+  "prompt_id": "s06-why"
+ },
+ "r5ce45b": {
+  "model": "apple:apple-foundation",
+  "prompt_id": "c02-t2"
+ },
+ "r5ced95": {
+  "model": "mlx:mlx-community/Phi-4-mini-instruct-4bit",
+  "prompt_id": "s01-greeting"
+ },
+ "r5d313c": {
+  "model": "mlx:mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+  "prompt_id": "s16-curious"
+ },
+ "r5dcf8b": {
+  "model": "mlx:mlx-community/Phi-4-mini-instruct-4bit",
+  "prompt_id": "s11-feeling"
+ },
+ "r5e99bc": {
+  "model": "mlx:mlx-community/Qwen3.5-4B-4bit",
+  "prompt_id": "c01-t2"
+ },
+ "r5ea826": {
+  "model": "mlx:mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+  "prompt_id": "s05-story"
+ },
+ "r61a0e8": {
+  "model": "mlx:mlx-community/gemma-4-e4b-it-4bit",
+  "prompt_id": "s15-plan"
+ },
+ "r61fd05": {
+  "model": "mlx:mlx-community/Qwen3.5-4B-4bit",
+  "prompt_id": "s13-define"
+ },
+ "r627ffe": {
+  "model": "mlx:mlx-community/Qwen3.5-4B-4bit",
+  "prompt_id": "c02-t3"
+ },
+ "r62b348": {
+  "model": "mlx:mlx-community/SmolLM3-3B-4bit",
+  "prompt_id": "s10-math"
+ },
+ "r647d20": {
+  "model": "mlx:mlx-community/gemma-4-e2b-it-4bit",
+  "prompt_id": "c01-t3"
+ },
+ "r6512a6": {
+  "model": "mlx:mlx-community/Qwen3.5-4B-4bit",
+  "prompt_id": "s02-fact"
+ },
+ "r653d70": {
+  "model": "mlx:mlx-community/Llama-3.2-3B-Instruct-4bit",
+  "prompt_id": "s15-plan"
+ },
+ "r65af2b": {
+  "model": "mlx:mlx-community/gemma-4-e2b-it-4bit",
+  "prompt_id": "s10-math"
+ },
+ "r66d1b8": {
+  "model": "mlx:mlx-community/SmolLM3-3B-4bit",
+  "prompt_id": "s12-joke"
+ },
+ "r67ae82": {
+  "model": "mlx:mlx-community/SmolLM3-3B-4bit",
+  "prompt_id": "s07-howto"
+ },
+ "r698cba": {
+  "model": "mlx:mlx-community/Llama-3.2-1B-Instruct-4bit",
+  "prompt_id": "c01-t2"
+ },
+ "r6a0bd5": {
+  "model": "mlx:mlx-community/SmolLM3-3B-4bit",
+  "prompt_id": "s14-compare"
+ },
+ "r6afeec": {
+  "model": "mlx:mlx-community/Qwen3.5-4B-4bit",
+  "prompt_id": "s04-opinion"
+ },
+ "r6b6136": {
+  "model": "mlx:mlx-community/Qwen3.5-2B-4bit",
+  "prompt_id": "c02-t3"
+ },
+ "r6c840f": {
+  "model": "mlx:mlx-community/Llama-3.2-1B-Instruct-4bit",
+  "prompt_id": "s11-feeling"
+ },
+ "r6d5617": {
+  "model": "mlx:mlx-community/Qwen3.5-2B-4bit",
+  "prompt_id": "s11-feeling"
+ },
+ "r6dd3dc": {
+  "model": "mlx:mlx-community/SmolLM3-3B-4bit",
+  "prompt_id": "c01-t4"
+ },
+ "r6e3732": {
+  "model": "mlx:mlx-community/Phi-4-mini-instruct-4bit",
+  "prompt_id": "s05-story"
+ },
+ "r6eeb5c": {
+  "model": "apple:apple-foundation",
+  "prompt_id": "s06-why"
+ },
+ "r704dd9": {
+  "model": "mlx:mlx-community/gemma-4-e4b-it-4bit",
+  "prompt_id": "s03-advice"
+ },
+ "r724425": {
+  "model": "mlx:mlx-community/gemma-4-e2b-it-4bit",
+  "prompt_id": "s02-fact"
+ },
+ "r73025d": {
+  "model": "mlx:mlx-community/Qwen3.5-0.8B-4bit",
+  "prompt_id": "s09-explain"
+ },
+ "r73187f": {
+  "model": "mlx:mlx-community/gemma-4-e2b-it-4bit",
+  "prompt_id": "s14-compare"
+ },
+ "r7544c8": {
+  "model": "mlx:mlx-community/SmolLM3-3B-4bit",
+  "prompt_id": "s03-advice"
+ },
+ "r765a41": {
+  "model": "mlx:mlx-community/gemma-4-e4b-it-4bit",
+  "prompt_id": "s11-feeling"
+ },
+ "r76c0eb": {
+  "model": "mlx:mlx-community/SmolLM3-3B-4bit",
+  "prompt_id": "c01-t2"
+ },
+ "r76cbdb": {
+  "model": "mlx:mlx-community/Llama-3.2-1B-Instruct-4bit",
+  "prompt_id": "c02-t1"
+ },
+ "r77d1ad": {
+  "model": "mlx:mlx-community/gemma-4-e2b-it-4bit",
+  "prompt_id": "s12-joke"
+ },
+ "r7841c8": {
+  "model": "mlx:mlx-community/Llama-3.2-1B-Instruct-4bit",
+  "prompt_id": "s13-define"
+ },
+ "r794a81": {
+  "model": "mlx:mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+  "prompt_id": "c02-t1"
+ },
+ "r7992e1": {
+  "model": "mlx:mlx-community/Qwen3.5-0.8B-4bit",
+  "prompt_id": "s13-define"
+ },
+ "r79b9de": {
+  "model": "mlx:mlx-community/SmolLM3-3B-4bit",
+  "prompt_id": "s06-why"
+ },
+ "r7cea9e": {
+  "model": "apple:apple-foundation",
+  "prompt_id": "s05-story"
+ },
+ "r7eb22d": {
+  "model": "mlx:mlx-community/gemma-4-e4b-it-4bit",
+  "prompt_id": "s08-recommend"
+ },
+ "r7efd89": {
+  "model": "mlx:mlx-community/Phi-4-mini-instruct-4bit",
+  "prompt_id": "s07-howto"
+ },
+ "r8007a8": {
+  "model": "apple:apple-foundation",
+  "prompt_id": "c01-t1"
+ },
+ "r81586d": {
+  "model": "mlx:mlx-community/Qwen3.5-0.8B-4bit",
+  "prompt_id": "s02-fact"
+ },
+ "r83fbad": {
+  "model": "mlx:mlx-community/gemma-4-e2b-it-4bit",
+  "prompt_id": "c02-t3"
+ },
+ "r840323": {
+  "model": "mlx:mlx-community/gemma-4-e4b-it-4bit",
+  "prompt_id": "c02-t3"
+ },
+ "r8650d6": {
+  "model": "mlx:mlx-community/Llama-3.2-3B-Instruct-4bit",
+  "prompt_id": "s04-opinion"
+ },
+ "r867a08": {
+  "model": "mlx:mlx-community/Qwen3.5-4B-4bit",
+  "prompt_id": "s08-recommend"
+ },
+ "r872024": {
+  "model": "mlx:mlx-community/Qwen3.5-2B-4bit",
+  "prompt_id": "c01-t3"
+ },
+ "r873d65": {
+  "model": "mlx:mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+  "prompt_id": "s11-feeling"
+ },
+ "r878bdf": {
+  "model": "mlx:mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+  "prompt_id": "s14-compare"
+ },
+ "r87aac2": {
+  "model": "mlx:mlx-community/gemma-4-e2b-it-4bit",
+  "prompt_id": "s04-opinion"
+ },
+ "r87d74e": {
+  "model": "mlx:mlx-community/gemma-4-e2b-it-4bit",
+  "prompt_id": "s11-feeling"
+ },
+ "r88f95b": {
+  "model": "apple:apple-foundation",
+  "prompt_id": "s15-plan"
+ },
+ "r892838": {
+  "model": "mlx:mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+  "prompt_id": "s10-math"
+ },
+ "r8936dd": {
+  "model": "mlx:mlx-community/SmolLM3-3B-4bit",
+  "prompt_id": "s11-feeling"
+ },
+ "r89c1b3": {
+  "model": "mlx:mlx-community/Phi-4-mini-instruct-4bit",
+  "prompt_id": "s08-recommend"
+ },
+ "r8aa021": {
+  "model": "mlx:mlx-community/Llama-3.2-3B-Instruct-4bit",
+  "prompt_id": "s16-curious"
+ },
+ "r8bddc9": {
+  "model": "mlx:mlx-community/Llama-3.2-3B-Instruct-4bit",
+  "prompt_id": "s09-explain"
+ },
+ "r8cecd5": {
+  "model": "mlx:mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+  "prompt_id": "s04-opinion"
+ },
+ "r8d82bd": {
+  "model": "apple:apple-foundation",
+  "prompt_id": "c02-t4"
+ },
+ "r8dd198": {
+  "model": "mlx:mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+  "prompt_id": "s02-fact"
+ },
+ "r8e9ca4": {
+  "model": "mlx:mlx-community/Llama-3.2-3B-Instruct-4bit",
+  "prompt_id": "s08-recommend"
+ },
+ "r8f115d": {
+  "model": "mlx:mlx-community/Qwen3.5-0.8B-4bit",
+  "prompt_id": "s05-story"
+ },
+ "r933feb": {
+  "model": "mlx:mlx-community/Qwen3.5-2B-4bit",
+  "prompt_id": "s03-advice"
+ },
+ "r94bf71": {
+  "model": "mlx:mlx-community/Qwen3.5-4B-4bit",
+  "prompt_id": "s01-greeting"
+ },
+ "r952e20": {
+  "model": "mlx:mlx-community/Qwen3.5-4B-4bit",
+  "prompt_id": "c02-t1"
+ },
+ "r98d732": {
+  "model": "mlx:mlx-community/Phi-4-mini-instruct-4bit",
+  "prompt_id": "c01-t1"
+ },
+ "r9e0a30": {
+  "model": "mlx:mlx-community/Qwen3.5-2B-4bit",
+  "prompt_id": "c01-t2"
+ },
+ "r9f53a8": {
+  "model": "apple:apple-foundation",
+  "prompt_id": "s01-greeting"
+ },
+ "r9fde25": {
+  "model": "mlx:mlx-community/Llama-3.2-3B-Instruct-4bit",
+  "prompt_id": "s11-feeling"
+ },
+ "r9ffebd": {
+  "model": "mlx:mlx-community/Qwen3.5-4B-4bit",
+  "prompt_id": "s03-advice"
+ },
+ "r9fff45": {
+  "model": "mlx:mlx-community/Qwen3.5-0.8B-4bit",
+  "prompt_id": "c02-t3"
+ },
+ "ra04b35": {
+  "model": "mlx:mlx-community/Qwen3.5-2B-4bit",
+  "prompt_id": "s01-greeting"
+ },
+ "ra0527c": {
+  "model": "mlx:mlx-community/gemma-4-e4b-it-4bit",
+  "prompt_id": "c02-t2"
+ },
+ "ra09340": {
+  "model": "mlx:mlx-community/Llama-3.2-1B-Instruct-4bit",
+  "prompt_id": "s08-recommend"
+ },
+ "ra20da3": {
+  "model": "mlx:mlx-community/Llama-3.2-1B-Instruct-4bit",
+  "prompt_id": "s07-howto"
+ },
+ "ra311fc": {
+  "model": "apple:apple-foundation",
+  "prompt_id": "c02-t1"
+ },
+ "ra51b43": {
+  "model": "mlx:mlx-community/Qwen3.5-2B-4bit",
+  "prompt_id": "s16-curious"
+ },
+ "ra64a5d": {
+  "model": "mlx:mlx-community/Phi-4-mini-instruct-4bit",
+  "prompt_id": "c01-t3"
+ },
+ "ra6fe39": {
+  "model": "mlx:mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+  "prompt_id": "s12-joke"
+ },
+ "ra7481f": {
+  "model": "mlx:mlx-community/SmolLM3-3B-4bit",
+  "prompt_id": "s15-plan"
+ },
+ "ra88d69": {
+  "model": "mlx:mlx-community/Llama-3.2-3B-Instruct-4bit",
+  "prompt_id": "c02-t2"
+ },
+ "ra898cd": {
+  "model": "mlx:mlx-community/Llama-3.2-3B-Instruct-4bit",
+  "prompt_id": "s03-advice"
+ },
+ "raa55d9": {
+  "model": "mlx:mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+  "prompt_id": "s01-greeting"
+ },
+ "raa659d": {
+  "model": "mlx:mlx-community/gemma-4-e4b-it-4bit",
+  "prompt_id": "s01-greeting"
+ },
+ "rabf301": {
+  "model": "mlx:mlx-community/Qwen3.5-4B-4bit",
+  "prompt_id": "s15-plan"
+ },
+ "rb01ebf": {
+  "model": "mlx:mlx-community/Qwen3.5-4B-4bit",
+  "prompt_id": "c01-t1"
+ },
+ "rb073f3": {
+  "model": "mlx:mlx-community/gemma-4-e4b-it-4bit",
+  "prompt_id": "s12-joke"
+ },
+ "rb0a844": {
+  "model": "apple:apple-foundation",
+  "prompt_id": "s13-define"
+ },
+ "rb1d18c": {
+  "model": "mlx:mlx-community/Llama-3.2-3B-Instruct-4bit",
+  "prompt_id": "c01-t3"
+ },
+ "rb1de78": {
+  "model": "mlx:mlx-community/SmolLM3-3B-4bit",
+  "prompt_id": "s01-greeting"
+ },
+ "rb21c56": {
+  "model": "mlx:mlx-community/Llama-3.2-1B-Instruct-4bit",
+  "prompt_id": "c02-t3"
+ },
+ "rb23824": {
+  "model": "mlx:mlx-community/Qwen3.5-4B-4bit",
+  "prompt_id": "c01-t3"
+ },
+ "rb345c8": {
+  "model": "mlx:mlx-community/Qwen3.5-4B-4bit",
+  "prompt_id": "s05-story"
+ },
+ "rb4fa63": {
+  "model": "apple:apple-foundation",
+  "prompt_id": "s11-feeling"
+ },
+ "rb5c875": {
+  "model": "mlx:mlx-community/Llama-3.2-1B-Instruct-4bit",
+  "prompt_id": "s12-joke"
+ },
+ "rb62347": {
+  "model": "mlx:mlx-community/Llama-3.2-3B-Instruct-4bit",
+  "prompt_id": "s01-greeting"
+ },
+ "rb692cc": {
+  "model": "mlx:mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+  "prompt_id": "s06-why"
+ },
+ "rb7886c": {
+  "model": "mlx:mlx-community/Qwen3.5-2B-4bit",
+  "prompt_id": "s04-opinion"
+ },
+ "rb8a2eb": {
+  "model": "mlx:mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+  "prompt_id": "s03-advice"
+ },
+ "rba3a28": {
+  "model": "mlx:mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+  "prompt_id": "c02-t2"
+ },
+ "rba746b": {
+  "model": "mlx:mlx-community/gemma-4-e2b-it-4bit",
+  "prompt_id": "s06-why"
+ },
+ "rba8694": {
+  "model": "mlx:mlx-community/gemma-4-e2b-it-4bit",
+  "prompt_id": "c01-t4"
+ },
+ "rbb7791": {
+  "model": "mlx:mlx-community/Qwen3.5-0.8B-4bit",
+  "prompt_id": "s10-math"
+ },
+ "rbba657": {
+  "model": "mlx:mlx-community/Qwen3.5-2B-4bit",
+  "prompt_id": "s06-why"
+ },
+ "rbd52e9": {
+  "model": "mlx:mlx-community/Llama-3.2-1B-Instruct-4bit",
+  "prompt_id": "s06-why"
+ },
+ "rbd717b": {
+  "model": "mlx:mlx-community/Qwen3.5-0.8B-4bit",
+  "prompt_id": "s03-advice"
+ },
+ "rbdd448": {
+  "model": "mlx:mlx-community/Qwen3.5-0.8B-4bit",
+  "prompt_id": "c01-t4"
+ },
+ "rc04406": {
+  "model": "mlx:mlx-community/Qwen3.5-0.8B-4bit",
+  "prompt_id": "s14-compare"
+ },
+ "rc2ad90": {
+  "model": "mlx:mlx-community/Llama-3.2-1B-Instruct-4bit",
+  "prompt_id": "s04-opinion"
+ },
+ "rc48690": {
+  "model": "mlx:mlx-community/gemma-4-e4b-it-4bit",
+  "prompt_id": "s02-fact"
+ },
+ "rc5eb12": {
+  "model": "mlx:mlx-community/Llama-3.2-1B-Instruct-4bit",
+  "prompt_id": "c01-t4"
+ },
+ "rc62367": {
+  "model": "mlx:mlx-community/SmolLM3-3B-4bit",
+  "prompt_id": "s08-recommend"
+ },
+ "rc667d7": {
+  "model": "mlx:mlx-community/gemma-4-e4b-it-4bit",
+  "prompt_id": "c01-t4"
+ },
+ "rc81b1a": {
+  "model": "mlx:mlx-community/Phi-4-mini-instruct-4bit",
+  "prompt_id": "c01-t4"
+ },
+ "rc885d0": {
+  "model": "mlx:mlx-community/Llama-3.2-3B-Instruct-4bit",
+  "prompt_id": "s06-why"
+ },
+ "rcb746c": {
+  "model": "mlx:mlx-community/Qwen3.5-4B-4bit",
+  "prompt_id": "s10-math"
+ },
+ "rcc35e7": {
+  "model": "mlx:mlx-community/Llama-3.2-3B-Instruct-4bit",
+  "prompt_id": "c01-t1"
+ },
+ "rcc6111": {
+  "model": "mlx:mlx-community/Llama-3.2-1B-Instruct-4bit",
+  "prompt_id": "c02-t4"
+ },
+ "rcc7073": {
+  "model": "mlx:mlx-community/Llama-3.2-3B-Instruct-4bit",
+  "prompt_id": "s13-define"
+ },
+ "rcca8ea": {
+  "model": "mlx:mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+  "prompt_id": "s15-plan"
+ },
+ "rce5450": {
+  "model": "mlx:mlx-community/Phi-4-mini-instruct-4bit",
+  "prompt_id": "c01-t2"
+ },
+ "rcfa7e5": {
+  "model": "mlx:mlx-community/SmolLM3-3B-4bit",
+  "prompt_id": "c01-t3"
+ },
+ "rd19883": {
+  "model": "mlx:mlx-community/gemma-4-e4b-it-4bit",
+  "prompt_id": "s04-opinion"
+ },
+ "rd1e61d": {
+  "model": "mlx:mlx-community/SmolLM3-3B-4bit",
+  "prompt_id": "s16-curious"
+ },
+ "rd318fb": {
+  "model": "mlx:mlx-community/Llama-3.2-1B-Instruct-4bit",
+  "prompt_id": "s03-advice"
+ },
+ "rd4a740": {
+  "model": "mlx:mlx-community/Qwen3.5-2B-4bit",
+  "prompt_id": "s07-howto"
+ },
+ "rd7359f": {
+  "model": "apple:apple-foundation",
+  "prompt_id": "s16-curious"
+ },
+ "rd76a3b": {
+  "model": "mlx:mlx-community/Qwen3.5-0.8B-4bit",
+  "prompt_id": "s08-recommend"
+ },
+ "rd7b37d": {
+  "model": "mlx:mlx-community/gemma-4-e4b-it-4bit",
+  "prompt_id": "c02-t1"
+ },
+ "rd8d9cd": {
+  "model": "mlx:mlx-community/Qwen3.5-4B-4bit",
+  "prompt_id": "s07-howto"
+ },
+ "rda7028": {
+  "model": "mlx:mlx-community/Qwen3.5-0.8B-4bit",
+  "prompt_id": "s12-joke"
+ },
+ "rdb8769": {
+  "model": "mlx:mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+  "prompt_id": "c02-t3"
+ },
+ "rdba88b": {
+  "model": "mlx:mlx-community/Qwen3.5-2B-4bit",
+  "prompt_id": "c02-t4"
+ },
+ "rdc7ab5": {
+  "model": "mlx:mlx-community/gemma-4-e2b-it-4bit",
+  "prompt_id": "s09-explain"
+ },
+ "rdce907": {
+  "model": "mlx:mlx-community/Llama-3.2-3B-Instruct-4bit",
+  "prompt_id": "c02-t3"
+ },
+ "rdd33c0": {
+  "model": "mlx:mlx-community/gemma-4-e2b-it-4bit",
+  "prompt_id": "s13-define"
+ },
+ "rddf5c3": {
+  "model": "mlx:mlx-community/gemma-4-e4b-it-4bit",
+  "prompt_id": "s06-why"
+ },
+ "rde3d7f": {
+  "model": "mlx:mlx-community/Phi-4-mini-instruct-4bit",
+  "prompt_id": "s09-explain"
+ },
+ "rdeb05e": {
+  "model": "mlx:mlx-community/Phi-4-mini-instruct-4bit",
+  "prompt_id": "s02-fact"
+ },
+ "re008ee": {
+  "model": "mlx:mlx-community/Llama-3.2-1B-Instruct-4bit",
+  "prompt_id": "s16-curious"
+ },
+ "re1f971": {
+  "model": "mlx:mlx-community/Phi-4-mini-instruct-4bit",
+  "prompt_id": "c02-t4"
+ },
+ "re2e9bd": {
+  "model": "mlx:mlx-community/Qwen3.5-4B-4bit",
+  "prompt_id": "s09-explain"
+ },
+ "re48d9f": {
+  "model": "mlx:mlx-community/SmolLM3-3B-4bit",
+  "prompt_id": "s05-story"
+ },
+ "re52ce8": {
+  "model": "mlx:mlx-community/Qwen3.5-2B-4bit",
+  "prompt_id": "c01-t1"
+ },
+ "re552fe": {
+  "model": "mlx:mlx-community/gemma-4-e4b-it-4bit",
+  "prompt_id": "s16-curious"
+ },
+ "re8229f": {
+  "model": "mlx:mlx-community/Qwen3.5-0.8B-4bit",
+  "prompt_id": "c02-t2"
+ },
+ "re89cbb": {
+  "model": "apple:apple-foundation",
+  "prompt_id": "c01-t3"
+ },
+ "re9922f": {
+  "model": "mlx:mlx-community/Qwen3.5-2B-4bit",
+  "prompt_id": "c02-t2"
+ },
+ "rea06f5": {
+  "model": "apple:apple-foundation",
+  "prompt_id": "s08-recommend"
+ },
+ "rea3076": {
+  "model": "mlx:mlx-community/Qwen3.5-0.8B-4bit",
+  "prompt_id": "c02-t4"
+ },
+ "recf5e1": {
+  "model": "mlx:mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+  "prompt_id": "c02-t4"
+ },
+ "recfa44": {
+  "model": "mlx:mlx-community/gemma-4-e4b-it-4bit",
+  "prompt_id": "c01-t1"
+ },
+ "red886b": {
+  "model": "mlx:mlx-community/Llama-3.2-3B-Instruct-4bit",
+  "prompt_id": "c01-t2"
+ },
+ "ref5fc3": {
+  "model": "mlx:mlx-community/Phi-4-mini-instruct-4bit",
+  "prompt_id": "c02-t2"
+ },
+ "rf1663a": {
+  "model": "mlx:mlx-community/Qwen3.5-4B-4bit",
+  "prompt_id": "c02-t4"
+ },
+ "rf2a5d3": {
+  "model": "mlx:mlx-community/Qwen3.5-0.8B-4bit",
+  "prompt_id": "s16-curious"
+ },
+ "rf7ad05": {
+  "model": "apple:apple-foundation",
+  "prompt_id": "c01-t2"
+ },
+ "rf7be20": {
+  "model": "mlx:mlx-community/Llama-3.2-1B-Instruct-4bit",
+  "prompt_id": "s05-story"
+ },
+ "rf870f6": {
+  "model": "mlx:mlx-community/gemma-4-e4b-it-4bit",
+  "prompt_id": "c01-t3"
+ },
+ "rfcb5c9": {
+  "model": "mlx:mlx-community/Qwen3.5-0.8B-4bit",
+  "prompt_id": "s11-feeling"
+ },
+ "rfe0357": {
+  "model": "mlx:mlx-community/SmolLM3-3B-4bit",
+  "prompt_id": "s04-opinion"
+ },
+ "rfe5399": {
+  "model": "apple:apple-foundation",
+  "prompt_id": "s07-howto"
+ },
+ "rfeb529": {
+  "model": "apple:apple-foundation",
+  "prompt_id": "c01-t4"
+ },
+ "rff4e47": {
+  "model": "mlx:mlx-community/Meta-Llama-3.1-8B-Instruct-4bit",
+  "prompt_id": "s09-explain"
+ },
+ "rff6abf": {
+  "model": "mlx:mlx-community/Phi-4-mini-instruct-4bit",
+  "prompt_id": "s03-advice"
+ }
+}

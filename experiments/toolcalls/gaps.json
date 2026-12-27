@@ -1,0 +1,5 @@
+[
+  {"what": "The five hosted models (gpt-oss 20B on Groq, Llama 3.1 8B and Mistral Nemo on OpenRouter, gpt-oss 120B on Cerebras, Gemini 2.5 Flash-Lite)", "why": "not run: the Keychain accounts Voice reads (service Voice; groq, openrouter, cerebras, gemini) hold no key on the server, checked 2026-12-02. A key from the author is what would add them."},
+  {"what": "gpt-oss 20B on the Mac, and any open model over about 10 GB while running", "why": "out of scope: too large for the server's 16 GB while other runs share it."},
+  {"what": "Candidates checked and left out", "why": "Ministral 3 3B, Granite 4.1 3B and LFM2.5 8B-A1B: one model per family, and the family's other size is in. Salesforce xLAM-2 and Hammer 2.1 (function-calling fine-tunes): no mlx-community 4-bit build, only third-party conversions. FunctionGemma 270M: a function-calling model, not a chat instruct model. Nemotron 3 Nano 30B-A3B: about 18 GB at 4-bit, over the 10 GB bar."}
+]

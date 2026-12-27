@@ -1,0 +1,99 @@
+{
+  "v4-speaking": {
+    "display": "flex",
+    "overflow": "clip",
+    "width": "420px",
+    "height": "560px",
+    "alignItems": "center",
+    "flexDirection": "column",
+    "justifyContent": "space-between",
+    "left": "2200px",
+    "top": "-801px",
+    "paddingTop": "16px",
+    "paddingBottom": "40px",
+    "position": "absolute",
+    "paddingInline": "20px",
+    "backgroundColor": "#FFFFFF"
+  },
+  "v4-speaking/model-control": {
+    "display": "flex",
+    "alignItems": "center",
+    "height": "30px",
+    "flexShrink": "0",
+    "paddingRight": "10px",
+    "paddingLeft": "12px",
+    "borderRadius": "15px",
+    "gap": "6px",
+    "backgroundColor": "#F4F4F4"
+  },
+  "v4-speaking/model-control/model-name": {
+    "fontSize": "13px",
+    "lineHeight": "16px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 500,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  },
+  "v4-speaking/model-control/model-chevron": {
+    "display": "inline-block",
+    "flexShrink": 0
+  },
+  "v4-speaking/model-control/model-chevron/model-chevron-path": {},
+  "v4-speaking/stage": {
+    "width": "280px",
+    "height": "280px",
+    "flexShrink": "0",
+    "position": "relative"
+  },
+  "v4-speaking/stage/halo": {
+    "left": "56px",
+    "top": "56px",
+    "width": "168px",
+    "height": "168px",
+    "borderRadius": "50%",
+    "position": "absolute",
+    "backgroundColor": "#1111111A"
+  },
+  "v4-speaking/stage/core": {
+    "left": "76px",
+    "top": "76px",
+    "width": "128px",
+    "height": "128px",
+    "borderRadius": "50%",
+    "position": "absolute",
+    "backgroundColor": "#111111"
+  },
+  "v4-speaking/controls": {
+    "display": "flex",
+    "flexDirection": "column",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "width": "380px",
+    "height": "96px",
+    "flexShrink": "0",
+    "gap": "10px"
+  },
+  "v4-speaking/controls/talk-button": {
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "width": "76px",
+    "height": "76px",
+    "borderRadius": "38px",
+    "flexShrink": 0,
+    "backgroundColor": "#FFFFFF",
+    "borderWidth": "1.5px",
+    "borderStyle": "solid",
+    "borderColor": "#111111"
+  },
+  "v4-speaking/controls/talk-button/talk-label": {
+    "fontSize": "15px",
+    "lineHeight": "20px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 600,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  }
+}

@@ -1,0 +1,3 @@
+BASE
+
+You can run date's command-line tool with run_app; use it when the answer needs the app, then answer in one to three spoken sentences from what it printed.

@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "name": "List",
+  "tools": [
+    {
+      "name": "list",
+      "command": "$SAMPLES/list/voice-list",
+      "about": "A shopping list, one item per line. show prints it; add ITEM... adds items; remove ITEM... removes items, named exactly as show prints them, all in one call."
+    }
+  ]
+}

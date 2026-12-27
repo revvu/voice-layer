@@ -1,0 +1,122 @@
+{
+  "v7-idle-attached": {
+    "display": "flex",
+    "overflow": "clip",
+    "width": "420px",
+    "height": "560px",
+    "alignItems": "center",
+    "flexDirection": "column",
+    "justifyContent": "space-between",
+    "left": "0px",
+    "top": "0px",
+    "paddingTop": "16px",
+    "paddingBottom": "40px",
+    "position": "absolute",
+    "paddingInline": "20px",
+    "backgroundColor": "#FFFFFF"
+  },
+  "v7-idle-attached/header": {
+    "display": "flex",
+    "justifyContent": "center",
+    "alignItems": "start",
+    "height": "30px",
+    "flexShrink": "0",
+    "position": "relative"
+  },
+  "v7-idle-attached/header/model-control": {
+    "display": "flex",
+    "alignItems": "center",
+    "height": "30px",
+    "paddingRight": "10px",
+    "paddingLeft": "12px",
+    "borderRadius": "15px",
+    "gap": "6px",
+    "backgroundColor": "#F4F4F4"
+  },
+  "v7-idle-attached/header/model-control/model-name": {
+    "fontSize": "13px",
+    "lineHeight": "16px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 500,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  },
+  "v7-idle-attached/header/model-control/model-chevron": {
+    "display": "inline-block",
+    "flexShrink": 0
+  },
+  "v7-idle-attached/header/model-control/model-chevron/model-chevron-path": {},
+  "v7-idle-attached/header/app-line": {
+    "position": "absolute",
+    "top": "36px",
+    "left": "0px",
+    "right": "0px",
+    "display": "flex",
+    "justifyContent": "center"
+  },
+  "v7-idle-attached/header/app-line/app-name": {
+    "fontSize": "13px",
+    "lineHeight": "16px",
+    "display": "inline-block",
+    "whiteSpace": "pre",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 400,
+    "color": "#6B6B6B"
+  },
+  "v7-idle-attached/stage": {
+    "width": "280px",
+    "height": "280px",
+    "flexShrink": "0",
+    "position": "relative"
+  },
+  "v7-idle-attached/stage/halo": {
+    "left": "84px",
+    "top": "84px",
+    "width": "112px",
+    "height": "112px",
+    "borderRadius": "50%",
+    "position": "absolute"
+  },
+  "v7-idle-attached/stage/core": {
+    "left": "84px",
+    "top": "84px",
+    "width": "112px",
+    "height": "112px",
+    "borderRadius": "50%",
+    "position": "absolute",
+    "backgroundColor": "#111111"
+  },
+  "v7-idle-attached/controls": {
+    "display": "flex",
+    "flexDirection": "column",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "width": "380px",
+    "height": "96px",
+    "flexShrink": "0",
+    "gap": "10px"
+  },
+  "v7-idle-attached/controls/talk-button": {
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "width": "76px",
+    "height": "76px",
+    "borderRadius": "38px",
+    "flexShrink": 0,
+    "backgroundColor": "#1F4FFF",
+    "borderWidth": "1.5px",
+    "borderStyle": "solid",
+    "borderColor": "#1F4FFF"
+  },
+  "v7-idle-attached/controls/talk-button/talk-label": {
+    "fontSize": "15px",
+    "lineHeight": "20px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 600,
+    "whiteSpace": "pre-wrap",
+    "color": "#FFFFFF"
+  }
+}

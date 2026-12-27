@@ -1,0 +1,144 @@
+{
+ "verdict": "build",
+ "pick": "v2-steps",
+ "clips_total": 219,
+ "clips_scored": 219,
+ "dictation_clips_scored": 160,
+ "lines_W": 99,
+ "lines_P": 40,
+ "sides": [
+  {
+   "side": "osw",
+   "label": "OpenSuperWhisper v0.15.5 (reference)",
+   "clips_scored": 219,
+   "errors": 0,
+   "W": 4.1,
+   "P": 9.02,
+   "W_read": 1.82,
+   "W_dictation": 5.79,
+   "median_latency": 0.08,
+   "p90_latency": 0.11,
+   "model_mb": 471
+  },
+  {
+   "side": "v2-steps",
+   "label": "Voice: Parakeet v2 + edge steps",
+   "clips_scored": 219,
+   "errors": 0,
+   "W": 3.77,
+   "P": 7.95,
+   "W_read": 1.82,
+   "W_dictation": 5.22,
+   "median_latency": 0.076,
+   "p90_latency": 0.098,
+   "model_mb": 443
+  },
+  {
+   "side": "v3-steps",
+   "label": "Voice: Parakeet v3 + edge steps",
+   "clips_scored": 219,
+   "errors": 0,
+   "W": 4.1,
+   "P": 9.02,
+   "W_read": 1.82,
+   "W_dictation": 5.79,
+   "median_latency": 0.079,
+   "p90_latency": 0.112,
+   "model_mb": 471
+  },
+  {
+   "side": "ultra-steps",
+   "label": "Voice: Parakeet Ultra + edge steps",
+   "clips_scored": 219,
+   "errors": 0,
+   "W": 4.1,
+   "P": 8.85,
+   "W_read": 2.03,
+   "W_dictation": 5.63,
+   "median_latency": 0.08,
+   "p90_latency": 0.112,
+   "model_mb": 615
+  },
+  {
+   "side": "v3-nosteps",
+   "label": "Voice: Parakeet v3, no edge steps",
+   "clips_scored": 219,
+   "errors": 0,
+   "W": 5.08,
+   "P": 10.6,
+   "W_read": 1.61,
+   "W_dictation": 7.64,
+   "median_latency": 0.081,
+   "p90_latency": 0.115,
+   "model_mb": 471
+  }
+ ],
+ "candidates": [
+  {
+   "name": "v2-steps",
+   "W": 3.77,
+   "median_latency": 0.076,
+   "dW": -0.33,
+   "lo_W": -1.03,
+   "hi_W": 0.29,
+   "dP": -1.07,
+   "lo_P": -2.48,
+   "hi_P": 0.19
+  },
+  {
+   "name": "v3-steps",
+   "W": 4.1,
+   "median_latency": 0.079,
+   "dW": 0.0,
+   "lo_W": 0.0,
+   "hi_W": 0.0,
+   "dP": 0.0,
+   "lo_P": 0.0,
+   "hi_P": 0.0
+  },
+  {
+   "name": "ultra-steps",
+   "W": 4.1,
+   "median_latency": 0.08,
+   "dW": 0.0,
+   "lo_W": -0.47,
+   "hi_W": 0.52,
+   "dP": -0.17,
+   "lo_P": -1.05,
+   "hi_P": 0.76
+  },
+  {
+   "name": "v3-nosteps",
+   "W": 5.08,
+   "median_latency": 0.081,
+   "dW": 0.98,
+   "lo_W": -0.33,
+   "hi_W": 2.93,
+   "dP": 1.58,
+   "lo_P": -0.66,
+   "hi_P": 5.0
+  }
+ ],
+ "sides_over_5pct_errors": [],
+ "earliest_raw_ts": "2026-12-03T03:40:37Z",
+ "run": {
+  "rule_commit": "7f70415e0865745b3f21728e85cc7e5f93a9ad84",
+  "rule_commit_time": "2026-12-02T22:10:57-05:00",
+  "reference": "OpenSuperWhisper v0.15.5's own TranscriptionService, unpatched (git diff of the checkout against the tag: 0 lines)",
+  "osw_version": "OpenSuperWhisper v0.15.5 (tag v0.15.5, commit 9d35500), its TranscriptionService.shared.transcribeAudio(url:settings:) on each clip's file",
+  "osw_settings": "OpenSuperWhisper settings found: engine fluidaudio, model v3 (read from this server with defaults read ru.starmel.OpenSuperWhisper at the run: leftovers from an old install, not his laptop); custom dictionary, boosting, AI clean-up and remote fallback off",
+  "osw_fluidaudio": "OpenSuperWhisper side: FluidAudio 0.18.3, its core's pin, through a local SwiftPM mirror whose only changes are a local NemoTextProcessing binary and one sample-count log line that is off unless OSWREF_LOG_SAMPLES is set",
+  "voice_fluidaudio": "Voice side: FluidAudio 0.18.4, the version swift/sttbench and the app vendor; the gap is not measured on its own, but Voice's v3 with the copied edge steps against the reference (same model, same steps, the other FluidAudio) shows it, in RESULTS.md's same-text count",
+  "edge_steps_check": "Edge steps confirmed on the file path: for clip d01-msg-samantha (56155 samples in the file) OpenSuperWhisper handed FluidAudio 73755 samples, the file plus 0.3 s and 0.8 s of silence (73755 expected)",
+  "native_build": "OpenSuperWhisper's two native binaries (whisper and llama, sherpa-onnx) were built by osw-ref/setup.sh without Xcode (Makefile generator, arm64 only); the transcription path measured never calls them",
+  "clips_note": "Clips: 59 LibriSpeech test-clean utterances (read speech, 5 to 20 s; one from each of its 40 speakers and a second from 19 of them, since test-clean has only 40) and 40 dictation lines each spoken by four Mac voices, trimmed tight with no silence around them",
+  "voices_note": "The dictation clips are synthetic Mac voices (Samantha, Daniel, Karen, Moira) and the read clips are other people: his own voice is untested, and his own try once built is the real judgement",
+  "model_mb": {
+   "osw": 471,
+   "v2-steps": 443,
+   "v3-steps": 471,
+   "ultra-steps": 615,
+   "v3-nosteps": 471
+  }
+ }
+}

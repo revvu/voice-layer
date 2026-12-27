@@ -1,0 +1,37 @@
+name: Test
+
+on: pull_request
+
+# Read-only and no secrets: a pull request from anyone runs here.
+permissions:
+  contents: read
+
+concurrency:
+  group: test-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # The Makefiles use the Command Line Tools' Swift and Swift Testing, not Xcode's.
+  DEVELOPER_DIR: /Library/Developer/CommandLineTools
+
+jobs:
+  example:
+    name: Example app
+    runs-on: macos-26
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: make -C examples/groceries test
+      - run: make -C examples/groceries app
+
+  app:
+    name: App tests
+    runs-on: macos-26
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - run: make -C app test

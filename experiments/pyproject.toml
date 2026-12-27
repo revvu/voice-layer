@@ -1,0 +1,9 @@
+[project]
+name = "voice-experiments"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "mlx-lm==0.32.2",
+  "huggingface-hub>=0.35",
+  "jiwer==4.0.0",
+]

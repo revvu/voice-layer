@@ -1,0 +1,951 @@
+{
+  "v16-picker-voices": {
+    "display": "flex",
+    "overflow": "clip",
+    "width": "420px",
+    "height": "fit-content",
+    "flexDirection": "column",
+    "left": "2000px",
+    "top": "0px",
+    "padding": "20px",
+    "gap": "24px",
+    "position": "absolute",
+    "backgroundColor": "#FFFFFF"
+  },
+  "v16-picker-voices/level-section": {
+    "display": "flex",
+    "flexDirection": "column",
+    "width": "380px",
+    "gap": "8px"
+  },
+  "v16-picker-voices/level-section/level-heading": {
+    "fontSize": "12px",
+    "lineHeight": "16px",
+    "letterSpacing": "0.06em",
+    "textTransform": "uppercase",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 600,
+    "whiteSpace": "pre-wrap",
+    "color": "#6B6B6B"
+  },
+  "v16-picker-voices/level-section/level-control": {
+    "display": "flex",
+    "width": "380px",
+    "padding": "2px",
+    "borderRadius": "10px",
+    "gap": "2px",
+    "backgroundColor": "#F4F4F4"
+  },
+  "v16-picker-voices/level-section/level-control/level-option-1": {
+    "display": "flex",
+    "flexDirection": "column",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "height": "52px",
+    "flexGrow": "1",
+    "flexBasis": "0%",
+    "borderRadius": "8px",
+    "gap": "2px",
+    "boxShadow": "#1111111F 0px 1px 2px",
+    "backgroundColor": "#FFFFFF"
+  },
+  "v16-picker-voices/level-section/level-control/level-option-1/level-option-1-number": {
+    "fontSize": "15px",
+    "lineHeight": "18px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 600,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  },
+  "v16-picker-voices/level-section/level-control/level-option-1/level-option-1-label": {
+    "fontSize": "12px",
+    "lineHeight": "16px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 500,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  },
+  "v16-picker-voices/level-section/level-control/level-option-2": {
+    "display": "flex",
+    "flexDirection": "column",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "height": "52px",
+    "flexGrow": "1",
+    "flexBasis": "0%",
+    "borderRadius": "8px",
+    "gap": "2px"
+  },
+  "v16-picker-voices/level-section/level-control/level-option-2/level-option-2-number": {
+    "fontSize": "15px",
+    "lineHeight": "18px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 600,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  },
+  "v16-picker-voices/level-section/level-control/level-option-2/level-option-2-label": {
+    "fontSize": "12px",
+    "lineHeight": "16px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 400,
+    "whiteSpace": "pre-wrap",
+    "color": "#4A4A4A"
+  },
+  "v16-picker-voices/level-section/level-control/level-option-3": {
+    "display": "flex",
+    "flexDirection": "column",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "height": "52px",
+    "flexGrow": "1",
+    "flexBasis": "0%",
+    "borderRadius": "8px",
+    "gap": "2px"
+  },
+  "v16-picker-voices/level-section/level-control/level-option-3/level-option-3-number": {
+    "fontSize": "15px",
+    "lineHeight": "18px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 600,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  },
+  "v16-picker-voices/level-section/level-control/level-option-3/level-option-3-label": {
+    "fontSize": "12px",
+    "lineHeight": "16px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 400,
+    "whiteSpace": "pre-wrap",
+    "color": "#4A4A4A"
+  },
+  "v16-picker-voices/model-section": {
+    "display": "flex",
+    "flexDirection": "column",
+    "width": "380px",
+    "gap": "4px"
+  },
+  "v16-picker-voices/model-section/model-heading": {
+    "fontSize": "12px",
+    "lineHeight": "16px",
+    "letterSpacing": "0.06em",
+    "textTransform": "uppercase",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 600,
+    "whiteSpace": "pre-wrap",
+    "color": "#6B6B6B"
+  },
+  "v16-picker-voices/model-section/model-list": {
+    "display": "flex",
+    "flexDirection": "column",
+    "width": "380px"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-1": {
+    "display": "flex",
+    "width": "380px",
+    "paddingBlock": "10px",
+    "gap": "12px",
+    "borderBottomWidth": "1px",
+    "borderBottomStyle": "solid",
+    "borderBottomColor": "#EEEEEE"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-1/model-row-1-radio-slot": {
+    "display": "flex",
+    "alignItems": "start",
+    "justifyContent": "center",
+    "width": "16px",
+    "flexShrink": "0",
+    "paddingTop": "1px"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-1/model-row-1-radio-slot/model-row-1-radio": {
+    "width": "16px",
+    "height": "16px",
+    "borderRadius": "8px",
+    "flexShrink": 0,
+    "borderWidth": "1.5px",
+    "borderStyle": "solid",
+    "borderColor": "#C4C4C4"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-1/model-row-1-body": {
+    "display": "flex",
+    "flexDirection": "column",
+    "flexGrow": "1",
+    "flexBasis": "0%",
+    "gap": "2px"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-1/model-row-1-body/model-row-1-top": {
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "space-between"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-1/model-row-1-body/model-row-1-top/model-row-1-name": {
+    "fontSize": "14px",
+    "lineHeight": "18px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 600,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-1/model-row-1-body/model-row-1-top/model-row-1-quality": {
+    "display": "flex",
+    "flexShrink": "0",
+    "gap": "3px"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-1/model-row-1-body/model-row-1-top/model-row-1-quality/model-row-1-dot-1": {
+    "width": "6px",
+    "height": "6px",
+    "borderRadius": "3px",
+    "flexShrink": 0,
+    "backgroundColor": "#111111"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-1/model-row-1-body/model-row-1-top/model-row-1-quality/model-row-1-dot-2": {
+    "width": "6px",
+    "height": "6px",
+    "borderRadius": "3px",
+    "flexShrink": 0,
+    "backgroundColor": "#111111"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-1/model-row-1-body/model-row-1-top/model-row-1-quality/model-row-1-dot-3": {
+    "width": "6px",
+    "height": "6px",
+    "borderRadius": "3px",
+    "flexShrink": 0,
+    "backgroundColor": "#111111"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-1/model-row-1-body/model-row-1-top/model-row-1-quality/model-row-1-dot-4": {
+    "width": "6px",
+    "height": "6px",
+    "borderRadius": "3px",
+    "flexShrink": 0,
+    "backgroundColor": "#D9D9D9"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-1/model-row-1-body/model-row-1-top/model-row-1-quality/model-row-1-dot-5": {
+    "width": "6px",
+    "height": "6px",
+    "borderRadius": "3px",
+    "flexShrink": 0,
+    "backgroundColor": "#D9D9D9"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-1/model-row-1-body/model-row-1-facts": {
+    "fontSize": "12px",
+    "lineHeight": "16px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 400,
+    "whiteSpace": "pre-wrap",
+    "color": "#6B6B6B"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-2": {
+    "display": "flex",
+    "width": "380px",
+    "paddingBlock": "10px",
+    "gap": "12px",
+    "borderBottomWidth": "1px",
+    "borderBottomStyle": "solid",
+    "borderBottomColor": "#EEEEEE"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-2/model-row-2-radio-slot": {
+    "display": "flex",
+    "alignItems": "start",
+    "justifyContent": "center",
+    "width": "16px",
+    "flexShrink": "0",
+    "paddingTop": "1px"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-2/model-row-2-radio-slot/model-row-2-radio": {
+    "width": "16px",
+    "height": "16px",
+    "borderRadius": "8px",
+    "flexShrink": 0,
+    "borderWidth": "1.5px",
+    "borderStyle": "solid",
+    "borderColor": "#C4C4C4"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-2/model-row-2-body": {
+    "display": "flex",
+    "flexDirection": "column",
+    "flexGrow": "1",
+    "flexBasis": "0%",
+    "gap": "2px"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-2/model-row-2-body/model-row-2-top": {
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "space-between"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-2/model-row-2-body/model-row-2-top/model-row-2-name": {
+    "fontSize": "14px",
+    "lineHeight": "18px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 600,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-2/model-row-2-body/model-row-2-top/model-row-2-quality": {
+    "display": "flex",
+    "flexShrink": "0",
+    "gap": "3px"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-2/model-row-2-body/model-row-2-top/model-row-2-quality/model-row-2-dot-1": {
+    "width": "6px",
+    "height": "6px",
+    "borderRadius": "3px",
+    "flexShrink": 0,
+    "backgroundColor": "#111111"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-2/model-row-2-body/model-row-2-top/model-row-2-quality/model-row-2-dot-2": {
+    "width": "6px",
+    "height": "6px",
+    "borderRadius": "3px",
+    "flexShrink": 0,
+    "backgroundColor": "#111111"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-2/model-row-2-body/model-row-2-top/model-row-2-quality/model-row-2-dot-3": {
+    "width": "6px",
+    "height": "6px",
+    "borderRadius": "3px",
+    "flexShrink": 0,
+    "backgroundColor": "#D9D9D9"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-2/model-row-2-body/model-row-2-top/model-row-2-quality/model-row-2-dot-4": {
+    "width": "6px",
+    "height": "6px",
+    "borderRadius": "3px",
+    "flexShrink": 0,
+    "backgroundColor": "#D9D9D9"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-2/model-row-2-body/model-row-2-top/model-row-2-quality/model-row-2-dot-5": {
+    "width": "6px",
+    "height": "6px",
+    "borderRadius": "3px",
+    "flexShrink": 0,
+    "backgroundColor": "#D9D9D9"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-2/model-row-2-body/model-row-2-facts": {
+    "fontSize": "12px",
+    "lineHeight": "16px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 400,
+    "whiteSpace": "pre-wrap",
+    "color": "#6B6B6B"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-3": {
+    "display": "flex",
+    "width": "380px",
+    "paddingBlock": "10px",
+    "gap": "12px",
+    "borderBottomWidth": "1px",
+    "borderBottomStyle": "solid",
+    "borderBottomColor": "#EEEEEE"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-3/model-row-3-radio-slot": {
+    "display": "flex",
+    "alignItems": "start",
+    "justifyContent": "center",
+    "width": "16px",
+    "flexShrink": "0",
+    "paddingTop": "1px"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-3/model-row-3-radio-slot/model-row-3-radio": {
+    "width": "16px",
+    "height": "16px",
+    "borderRadius": "8px",
+    "flexShrink": 0,
+    "borderWidth": "1.5px",
+    "borderStyle": "solid",
+    "borderColor": "#C4C4C4"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-3/model-row-3-body": {
+    "display": "flex",
+    "flexDirection": "column",
+    "flexGrow": "1",
+    "flexBasis": "0%",
+    "gap": "2px"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-3/model-row-3-body/model-row-3-top": {
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "space-between"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-3/model-row-3-body/model-row-3-top/model-row-3-name": {
+    "fontSize": "14px",
+    "lineHeight": "18px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 600,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-3/model-row-3-body/model-row-3-top/model-row-3-quality": {
+    "display": "flex",
+    "flexShrink": "0",
+    "gap": "3px"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-3/model-row-3-body/model-row-3-top/model-row-3-quality/model-row-3-dot-1": {
+    "width": "6px",
+    "height": "6px",
+    "borderRadius": "3px",
+    "flexShrink": 0,
+    "backgroundColor": "#111111"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-3/model-row-3-body/model-row-3-top/model-row-3-quality/model-row-3-dot-2": {
+    "width": "6px",
+    "height": "6px",
+    "borderRadius": "3px",
+    "flexShrink": 0,
+    "backgroundColor": "#111111"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-3/model-row-3-body/model-row-3-top/model-row-3-quality/model-row-3-dot-3": {
+    "width": "6px",
+    "height": "6px",
+    "borderRadius": "3px",
+    "flexShrink": 0,
+    "backgroundColor": "#111111"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-3/model-row-3-body/model-row-3-top/model-row-3-quality/model-row-3-dot-4": {
+    "width": "6px",
+    "height": "6px",
+    "borderRadius": "3px",
+    "flexShrink": 0,
+    "backgroundColor": "#D9D9D9"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-3/model-row-3-body/model-row-3-top/model-row-3-quality/model-row-3-dot-5": {
+    "width": "6px",
+    "height": "6px",
+    "borderRadius": "3px",
+    "flexShrink": 0,
+    "backgroundColor": "#D9D9D9"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-3/model-row-3-body/model-row-3-facts": {
+    "fontSize": "12px",
+    "lineHeight": "16px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 400,
+    "whiteSpace": "pre-wrap",
+    "color": "#6B6B6B"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-3/model-row-3-body/model-row-3-state": {
+    "fontSize": "12px",
+    "lineHeight": "16px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 600,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-3/model-row-3-body/model-row-3-setup-line": {
+    "fontSize": "12px",
+    "lineHeight": "16px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 400,
+    "whiteSpace": "pre-wrap",
+    "color": "#4A4A4A"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-4": {
+    "display": "flex",
+    "width": "380px",
+    "paddingBlock": "10px",
+    "gap": "12px",
+    "borderBottomWidth": "1px",
+    "borderBottomStyle": "solid",
+    "borderBottomColor": "#EEEEEE"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-4/model-row-4-radio-slot": {
+    "display": "flex",
+    "alignItems": "start",
+    "justifyContent": "center",
+    "width": "16px",
+    "flexShrink": "0",
+    "paddingTop": "1px"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-4/model-row-4-radio-slot/model-row-4-radio": {
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "width": "16px",
+    "height": "16px",
+    "borderRadius": "8px",
+    "flexShrink": 0,
+    "backgroundColor": "#1F4FFF"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-4/model-row-4-radio-slot/model-row-4-radio/model-row-4-radio-dot": {
+    "width": "6px",
+    "height": "6px",
+    "borderRadius": "3px",
+    "flexShrink": 0,
+    "backgroundColor": "#FFFFFF"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-4/model-row-4-body": {
+    "display": "flex",
+    "flexDirection": "column",
+    "flexGrow": "1",
+    "flexBasis": "0%",
+    "gap": "2px"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-4/model-row-4-body/model-row-4-top": {
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "space-between"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-4/model-row-4-body/model-row-4-top/model-row-4-name": {
+    "fontSize": "14px",
+    "lineHeight": "18px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 600,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-4/model-row-4-body/model-row-4-top/model-row-4-quality": {
+    "display": "flex",
+    "flexShrink": "0",
+    "gap": "3px"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-4/model-row-4-body/model-row-4-top/model-row-4-quality/model-row-4-dot-1": {
+    "width": "6px",
+    "height": "6px",
+    "borderRadius": "3px",
+    "flexShrink": 0,
+    "backgroundColor": "#111111"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-4/model-row-4-body/model-row-4-top/model-row-4-quality/model-row-4-dot-2": {
+    "width": "6px",
+    "height": "6px",
+    "borderRadius": "3px",
+    "flexShrink": 0,
+    "backgroundColor": "#111111"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-4/model-row-4-body/model-row-4-top/model-row-4-quality/model-row-4-dot-3": {
+    "width": "6px",
+    "height": "6px",
+    "borderRadius": "3px",
+    "flexShrink": 0,
+    "backgroundColor": "#111111"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-4/model-row-4-body/model-row-4-top/model-row-4-quality/model-row-4-dot-4": {
+    "width": "6px",
+    "height": "6px",
+    "borderRadius": "3px",
+    "flexShrink": 0,
+    "backgroundColor": "#111111"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-4/model-row-4-body/model-row-4-top/model-row-4-quality/model-row-4-dot-5": {
+    "width": "6px",
+    "height": "6px",
+    "borderRadius": "3px",
+    "flexShrink": 0,
+    "backgroundColor": "#D9D9D9"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-4/model-row-4-body/model-row-4-facts": {
+    "fontSize": "12px",
+    "lineHeight": "16px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 400,
+    "whiteSpace": "pre-wrap",
+    "color": "#6B6B6B"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-4/model-row-4-body/model-row-4-state": {
+    "fontSize": "12px",
+    "lineHeight": "16px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 600,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-5": {
+    "display": "flex",
+    "width": "380px",
+    "paddingBlock": "10px",
+    "gap": "12px"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-5/model-row-5-radio-slot": {
+    "display": "flex",
+    "alignItems": "start",
+    "justifyContent": "center",
+    "width": "16px",
+    "flexShrink": "0",
+    "paddingTop": "1px"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-5/model-row-5-radio-slot/model-row-5-radio": {
+    "width": "16px",
+    "height": "16px",
+    "borderRadius": "8px",
+    "flexShrink": 0,
+    "borderWidth": "1.5px",
+    "borderStyle": "solid",
+    "borderColor": "#C4C4C4"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-5/model-row-5-body": {
+    "display": "flex",
+    "flexDirection": "column",
+    "flexGrow": "1",
+    "flexBasis": "0%",
+    "gap": "2px"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-5/model-row-5-body/model-row-5-top": {
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "space-between"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-5/model-row-5-body/model-row-5-top/model-row-5-name": {
+    "fontSize": "14px",
+    "lineHeight": "18px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 600,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-5/model-row-5-body/model-row-5-top/model-row-5-quality": {
+    "display": "flex",
+    "flexShrink": "0",
+    "gap": "3px"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-5/model-row-5-body/model-row-5-top/model-row-5-quality/model-row-5-dot-1": {
+    "width": "6px",
+    "height": "6px",
+    "borderRadius": "3px",
+    "flexShrink": 0,
+    "backgroundColor": "#111111"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-5/model-row-5-body/model-row-5-top/model-row-5-quality/model-row-5-dot-2": {
+    "width": "6px",
+    "height": "6px",
+    "borderRadius": "3px",
+    "flexShrink": 0,
+    "backgroundColor": "#111111"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-5/model-row-5-body/model-row-5-top/model-row-5-quality/model-row-5-dot-3": {
+    "width": "6px",
+    "height": "6px",
+    "borderRadius": "3px",
+    "flexShrink": 0,
+    "backgroundColor": "#111111"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-5/model-row-5-body/model-row-5-top/model-row-5-quality/model-row-5-dot-4": {
+    "width": "6px",
+    "height": "6px",
+    "borderRadius": "3px",
+    "flexShrink": 0,
+    "backgroundColor": "#111111"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-5/model-row-5-body/model-row-5-top/model-row-5-quality/model-row-5-dot-5": {
+    "width": "6px",
+    "height": "6px",
+    "borderRadius": "3px",
+    "flexShrink": 0,
+    "backgroundColor": "#D9D9D9"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-5/model-row-5-body/model-row-5-facts": {
+    "fontSize": "12px",
+    "lineHeight": "16px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 400,
+    "whiteSpace": "pre-wrap",
+    "color": "#6B6B6B"
+  },
+  "v16-picker-voices/model-section/model-list/model-row-5/model-row-5-body/model-row-5-state": {
+    "fontSize": "12px",
+    "lineHeight": "16px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 600,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  },
+  "v16-picker-voices/key-section": {
+    "display": "flex",
+    "flexDirection": "column",
+    "width": "380px",
+    "gap": "8px"
+  },
+  "v16-picker-voices/key-section/key-heading": {
+    "fontSize": "12px",
+    "lineHeight": "16px",
+    "letterSpacing": "0.06em",
+    "textTransform": "uppercase",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 600,
+    "whiteSpace": "pre-wrap",
+    "color": "#6B6B6B"
+  },
+  "v16-picker-voices/key-section/key-field": {
+    "display": "flex",
+    "alignItems": "center",
+    "width": "380px",
+    "height": "34px",
+    "paddingInline": "12px",
+    "borderRadius": "8px",
+    "flexShrink": 0,
+    "backgroundColor": "#FFFFFF",
+    "borderWidth": "1px",
+    "borderStyle": "solid",
+    "borderColor": "#C4C4C4"
+  },
+  "v16-picker-voices/key-section/key-field/key-placeholder": {
+    "fontSize": "13px",
+    "lineHeight": "16px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 400,
+    "whiteSpace": "pre-wrap",
+    "color": "#8A8A8A"
+  },
+  "v16-picker-voices/speech-voice-row": {
+    "display": "flex",
+    "width": "380px",
+    "alignItems": "start",
+    "gap": "20px"
+  },
+  "v16-picker-voices/speech-voice-row/stt-section": {
+    "display": "flex",
+    "flexDirection": "column",
+    "flexGrow": "1",
+    "flexBasis": "0%",
+    "gap": "8px"
+  },
+  "v16-picker-voices/speech-voice-row/stt-section/stt-heading": {
+    "fontSize": "12px",
+    "lineHeight": "16px",
+    "letterSpacing": "0.06em",
+    "textTransform": "uppercase",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 600,
+    "whiteSpace": "pre-wrap",
+    "color": "#6B6B6B"
+  },
+  "v16-picker-voices/speech-voice-row/stt-section/stt-list": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "8px"
+  },
+  "v16-picker-voices/speech-voice-row/stt-section/stt-list/stt-row-1": {
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "12px"
+  },
+  "v16-picker-voices/speech-voice-row/stt-section/stt-list/stt-row-1/stt-row-1-radio": {
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "width": "16px",
+    "height": "16px",
+    "flexShrink": "0",
+    "borderRadius": "8px",
+    "backgroundColor": "#1F4FFF"
+  },
+  "v16-picker-voices/speech-voice-row/stt-section/stt-list/stt-row-1/stt-row-1-radio/stt-row-1-radio-dot": {
+    "width": "6px",
+    "height": "6px",
+    "borderRadius": "3px",
+    "flexShrink": 0,
+    "backgroundColor": "#FFFFFF"
+  },
+  "v16-picker-voices/speech-voice-row/stt-section/stt-list/stt-row-1/stt-row-1-name": {
+    "fontSize": "13px",
+    "lineHeight": "18px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 500,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  },
+  "v16-picker-voices/speech-voice-row/stt-section/stt-list/stt-row-2": {
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "12px"
+  },
+  "v16-picker-voices/speech-voice-row/stt-section/stt-list/stt-row-2/stt-row-2-radio": {
+    "width": "16px",
+    "height": "16px",
+    "flexShrink": "0",
+    "borderRadius": "8px",
+    "borderWidth": "1.5px",
+    "borderStyle": "solid",
+    "borderColor": "#C4C4C4"
+  },
+  "v16-picker-voices/speech-voice-row/stt-section/stt-list/stt-row-2/stt-row-2-name": {
+    "fontSize": "13px",
+    "lineHeight": "18px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 400,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  },
+  "v16-picker-voices/speech-voice-row/voice-section": {
+    "display": "flex",
+    "flexDirection": "column",
+    "flexGrow": "1",
+    "flexBasis": "0%",
+    "gap": "8px"
+  },
+  "v16-picker-voices/speech-voice-row/voice-section/voice-heading": {
+    "fontSize": "12px",
+    "lineHeight": "16px",
+    "letterSpacing": "0.06em",
+    "textTransform": "uppercase",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 600,
+    "whiteSpace": "pre-wrap",
+    "color": "#6B6B6B"
+  },
+  "v16-picker-voices/speech-voice-row/voice-section/voice-list": {
+    "display": "flex",
+    "flexDirection": "column",
+    "gap": "8px"
+  },
+  "v16-picker-voices/speech-voice-row/voice-section/voice-list/voice-row-1": {
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "12px"
+  },
+  "v16-picker-voices/speech-voice-row/voice-section/voice-list/voice-row-1/voice-row-1-radio": {
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "width": "16px",
+    "height": "16px",
+    "flexShrink": "0",
+    "borderRadius": "8px",
+    "backgroundColor": "#1F4FFF"
+  },
+  "v16-picker-voices/speech-voice-row/voice-section/voice-list/voice-row-1/voice-row-1-radio/voice-row-1-radio-dot": {
+    "width": "6px",
+    "height": "6px",
+    "borderRadius": "3px",
+    "flexShrink": 0,
+    "backgroundColor": "#FFFFFF"
+  },
+  "v16-picker-voices/speech-voice-row/voice-section/voice-list/voice-row-1/voice-row-1-name": {
+    "fontSize": "13px",
+    "lineHeight": "18px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 500,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  },
+  "v16-picker-voices/speech-voice-row/voice-section/voice-list/voice-row-2": {
+    "display": "flex",
+    "alignItems": "start",
+    "gap": "12px"
+  },
+  "v16-picker-voices/speech-voice-row/voice-section/voice-list/voice-row-2/voice-row-2-radio-slot": {
+    "display": "flex",
+    "alignItems": "center",
+    "height": "18px",
+    "flexShrink": "0"
+  },
+  "v16-picker-voices/speech-voice-row/voice-section/voice-list/voice-row-2/voice-row-2-radio-slot/voice-row-2-radio": {
+    "width": "16px",
+    "height": "16px",
+    "flexShrink": "0",
+    "borderRadius": "8px",
+    "borderWidth": "1.5px",
+    "borderStyle": "solid",
+    "borderColor": "#D9D9D9"
+  },
+  "v16-picker-voices/speech-voice-row/voice-section/voice-list/voice-row-2/voice-row-2-text": {
+    "display": "flex",
+    "flexDirection": "column"
+  },
+  "v16-picker-voices/speech-voice-row/voice-section/voice-list/voice-row-2/voice-row-2-text/voice-row-2-name": {
+    "fontSize": "13px",
+    "lineHeight": "18px",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 400,
+    "whiteSpace": "pre-wrap",
+    "color": "#B0B0B0"
+  },
+  "v16-picker-voices/speech-voice-row/voice-section/voice-list/voice-row-2/voice-row-2-text/voice-row-2-owner": {
+    "fontSize": "12px",
+    "lineHeight": "16px",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 400,
+    "whiteSpace": "pre-wrap",
+    "color": "#6B6B6B"
+  },
+  "v16-picker-voices/speech-voice-row/voice-section/voice-list/voice-row-3": {
+    "display": "flex",
+    "alignItems": "start",
+    "gap": "12px"
+  },
+  "v16-picker-voices/speech-voice-row/voice-section/voice-list/voice-row-3/voice-row-3-radio-slot": {
+    "display": "flex",
+    "alignItems": "center",
+    "height": "18px",
+    "flexShrink": "0"
+  },
+  "v16-picker-voices/speech-voice-row/voice-section/voice-list/voice-row-3/voice-row-3-radio-slot/voice-row-3-radio": {
+    "width": "16px",
+    "height": "16px",
+    "flexShrink": "0",
+    "borderRadius": "8px",
+    "borderWidth": "1.5px",
+    "borderStyle": "solid",
+    "borderColor": "#D9D9D9"
+  },
+  "v16-picker-voices/speech-voice-row/voice-section/voice-list/voice-row-3/voice-row-3-text": {
+    "display": "flex",
+    "flexDirection": "column"
+  },
+  "v16-picker-voices/speech-voice-row/voice-section/voice-list/voice-row-3/voice-row-3-text/voice-row-3-name": {
+    "fontSize": "13px",
+    "lineHeight": "18px",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 400,
+    "whiteSpace": "pre-wrap",
+    "color": "#B0B0B0"
+  },
+  "v16-picker-voices/speech-voice-row/voice-section/voice-list/voice-row-3/voice-row-3-text/voice-row-3-owner": {
+    "fontSize": "12px",
+    "lineHeight": "16px",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 400,
+    "whiteSpace": "pre-wrap",
+    "color": "#6B6B6B"
+  },
+  "v16-picker-voices/speech-voice-row/voice-section/voice-list/voice-row-4": {
+    "display": "flex",
+    "alignItems": "center",
+    "gap": "12px"
+  },
+  "v16-picker-voices/speech-voice-row/voice-section/voice-list/voice-row-4/voice-row-4-radio": {
+    "width": "16px",
+    "height": "16px",
+    "flexShrink": "0",
+    "borderRadius": "8px",
+    "borderWidth": "1.5px",
+    "borderStyle": "solid",
+    "borderColor": "#C4C4C4"
+  },
+  "v16-picker-voices/speech-voice-row/voice-section/voice-list/voice-row-4/voice-row-4-name": {
+    "fontSize": "13px",
+    "lineHeight": "18px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 400,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  }
+}

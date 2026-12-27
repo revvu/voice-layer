@@ -1,0 +1,12 @@
+{
+  "version": 3,
+  "name": "Groceries",
+  "voice": true,
+  "tools": [
+    {
+      "name": "list",
+      "command": "/set/by/make/install",
+      "about": "The grocery list, one item per line. show prints it; add ITEM... adds items; remove ITEM... removes items, named as show prints them. Put every item in one call, each as its own argument."
+    }
+  ]
+}

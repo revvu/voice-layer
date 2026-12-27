@@ -1,0 +1,264 @@
+{"prompt_id": "s01-greeting", "reply_id": "raa55d9", "score": 4, "reason": "It answers warmly and naturally, but the long single sentence sounds a little stiff."}
+{"prompt_id": "s01-greeting", "reply_id": "raa659d", "score": 5, "reason": "It answers, sounds natural, is short and asks back."}
+{"prompt_id": "s01-greeting", "reply_id": "ra04b35", "score": 3, "reason": "It never says how it's going, and calling the user 'dear' sounds odd."}
+{"prompt_id": "s01-greeting", "reply_id": "rb62347", "score": 4, "reason": "It is warm and answers, but it is a little long and runs on."}
+{"prompt_id": "s01-greeting", "reply_id": "r25f824", "score": 3, "reason": "It skips the greeting, invents a past meeting and has an awkward half-sentence."}
+{"prompt_id": "s01-greeting", "reply_id": "r390099", "score": 3, "reason": "It makes up a morning walk and never turns the question back to the user."}
+{"prompt_id": "s01-greeting", "reply_id": "r94bf71", "score": 5, "reason": "It is short, natural and friendly, and it answers the question."}
+{"prompt_id": "s01-greeting", "reply_id": "rb1de78", "score": 5, "reason": "It is short and natural, answers the question and asks back."}
+{"prompt_id": "s01-greeting", "reply_id": "r5ced95", "score": 4, "reason": "It is natural and asks back, but it doesn't directly say how it's going."}
+{"prompt_id": "s01-greeting", "reply_id": "r596c6e", "score": 4, "reason": "It is good, though 'I am doing very well' sounds slightly formal."}
+{"prompt_id": "s01-greeting", "reply_id": "r9f53a8", "score": 5, "reason": "It is short and natural, answers the question and asks back."}
+{"prompt_id": "s02-fact", "reply_id": "r8dd198", "score": 4, "reason": "The distance is right in both units, but the added claim about gravity is unneeded and a bit loose."}
+{"prompt_id": "s02-fact", "reply_id": "rc48690", "score": 5, "reason": "It is correct, natural and short."}
+{"prompt_id": "s02-fact", "reply_id": "r4621ba", "score": 4, "reason": "It is correct and short, but pairing an exact figure with 'roughly' sounds a little odd."}
+{"prompt_id": "s02-fact", "reply_id": "r405e5a", "score": 3, "reason": "The distance is close enough, but it says the moon gives off its own light, which is wrong, and it adds filler."}
+{"prompt_id": "s02-fact", "reply_id": "r81586d", "score": 2, "reason": "It makes several invented or wrong claims, such as 'the eighth moon' and 1.3 times the Sun's distance."}
+{"prompt_id": "s02-fact", "reply_id": "r724425", "score": 2, "reason": "The number comes out garbled as 'three eight thousand miles'."}
+{"prompt_id": "s02-fact", "reply_id": "r1e049f", "score": 5, "reason": "It is correct, short and natural."}
+{"prompt_id": "s02-fact", "reply_id": "r6512a6", "score": 2, "reason": "It wrongly says the distance is roughly the same as from the Earth to the sun."}
+{"prompt_id": "s02-fact", "reply_id": "r1cbb6b", "score": 2, "reason": "The distance is right, but the comparison to New York City is nonsense."}
+{"prompt_id": "s02-fact", "reply_id": "r2f8b75", "score": 5, "reason": "It is correct in both units and short."}
+{"prompt_id": "s02-fact", "reply_id": "rdeb05e", "score": 5, "reason": "It is correct in both units and short."}
+{"prompt_id": "s03-advice", "reply_id": "rb8a2eb", "score": 4, "reason": "Points to sleep quality and gives a clear, short suggestion, though the advice is generic."}
+{"prompt_id": "s03-advice", "reply_id": "r7544c8", "score": 3, "reason": "Good, accurate advice but too long to listen to comfortably."}
+{"prompt_id": "s03-advice", "reply_id": "rd318fb", "score": 2, "reason": "Rambling and long, with a confusing metaphor before it reaches any advice."}
+{"prompt_id": "s03-advice", "reply_id": "r704dd9", "score": 3, "reason": "Natural and short but too vague to be much help."}
+{"prompt_id": "s03-advice", "reply_id": "rbd717b", "score": 2, "reason": "Suggests more sleep or naps, which misses that the user already sleeps eight hours."}
+{"prompt_id": "s03-advice", "reply_id": "rff6abf", "score": 2, "reason": "Long and list-like, and the line about screens is garbled."}
+{"prompt_id": "s03-advice", "reply_id": "r933feb", "score": 2, "reason": "Odd advice to drink coffee before sitting up, delivered in an unfocused way."}
+{"prompt_id": "s03-advice", "reply_id": "r9ffebd", "score": 4, "reason": "Warm and short with concrete things to check, though the advice is light."}
+{"prompt_id": "s03-advice", "reply_id": "r2e59b5", "score": 4, "reason": "Short and natural with sensible tips; the last line is a little bland."}
+{"prompt_id": "s03-advice", "reply_id": "r57e90a", "score": 3, "reason": "Reads the problem as not getting enough sleep, though the advice that follows is sound."}
+{"prompt_id": "s03-advice", "reply_id": "ra898cd", "score": 4, "reason": "A useful sleep-diary suggestion and a natural question, if slightly wordy."}
+{"prompt_id": "s04-opinion", "reply_id": "r8650d6", "score": 4, "reason": "Natural and short, but it overstates with 'absolutely' and 'definitely'."}
+{"prompt_id": "s04-opinion", "reply_id": "r87aac2", "score": 5, "reason": "Balanced, natural and short, and it answers the question directly."}
+{"prompt_id": "s04-opinion", "reply_id": "r024ad7", "score": 3, "reason": "Its reasons are odd and partly don't make sense, like reading to relax before the scenes start."}
+{"prompt_id": "s04-opinion", "reply_id": "rd19883", "score": 5, "reason": "Short, warm, conversational, and it gives a clear reason."}
+{"prompt_id": "s04-opinion", "reply_id": "rc2ad90", "score": 3, "reason": "Too long for speech and ends with an odd claim about a more enjoyable reading experience."}
+{"prompt_id": "s04-opinion", "reply_id": "r3f5e14", "score": 4, "reason": "A reasonable answer, but slightly stiff and generic."}
+{"prompt_id": "s04-opinion", "reply_id": "rb7886c", "score": 2, "reason": "It turns the question back on the user and never gives a view."}
+{"prompt_id": "s04-opinion", "reply_id": "r8cecd5", "score": 4, "reason": "Good content, but 'that's a great idea' treats the question as a suggestion."}
+{"prompt_id": "s04-opinion", "reply_id": "r6afeec", "score": 4, "reason": "Natural, but a bit long, and it answers which medium people prefer rather than which order to take them in."}
+{"prompt_id": "s04-opinion", "reply_id": "r30743b", "score": 3, "reason": "Its reasoning is backwards and confusing, even though it sounds conversational."}
+{"prompt_id": "s04-opinion", "reply_id": "rfe0357", "score": 3, "reason": "Wordy, contains a grammar slip, and drifts from the question of order to book versus movie."}
+{"prompt_id": "s05-story", "reply_id": "r1c91ca", "score": 4, "reason": "Short and natural, but the cat just floats instead of learning to fly, so the story feels flat."}
+{"prompt_id": "s05-story", "reply_id": "r7cea9e", "score": 3, "reason": "Too long to listen to comfortably, and she is soaring before she has learned to fly."}
+{"prompt_id": "s05-story", "reply_id": "r0e3011", "score": 5, "reason": "Short and natural, with a clear arc from trying clumsily to learning to glide."}
+{"prompt_id": "s05-story", "reply_id": "rb345c8", "score": 4, "reason": "Short and natural, but the learning arc is thin."}
+{"prompt_id": "s05-story", "reply_id": "rf7be20", "score": 3, "reason": "Too long and repeats 'magical', and a feather does the flying instead of the cat learning."}
+{"prompt_id": "s05-story", "reply_id": "r8f115d", "score": 1, "reason": "Incoherent, never reaches flying, and cut off mid-sentence."}
+{"prompt_id": "s05-story", "reply_id": "r5ea826", "score": 4, "reason": "Pleasant and fairly short, but the last sentence runs on and there is no real learning."}
+{"prompt_id": "s05-story", "reply_id": "r48da0a", "score": 3, "reason": "Long run-on sentences that contradict each other: she has wings, then a feather gives her flight."}
+{"prompt_id": "s05-story", "reply_id": "re48d9f", "score": 5, "reason": "Very short, natural and complete, and the cat learns to glide."}
+{"prompt_id": "s05-story", "reply_id": "r41ee38", "score": 4, "reason": "Short and cheerful, but the 'Hi there!' opener is out of place."}
+{"prompt_id": "s05-story", "reply_id": "r6e3732", "score": 3, "reason": "Far too long for a very short story, and the cat oddly has wings."}
+{"prompt_id": "s06-why", "reply_id": "r79b9de", "score": 4, "reason": "Correct and short, but it sounds a bit like a textbook."}
+{"prompt_id": "s06-why", "reply_id": "rbba657", "score": 2, "reason": "Vague and confusing, and it never says why the sky is blue."}
+{"prompt_id": "s06-why", "reply_id": "rba746b", "score": 4, "reason": "Correct and natural, with a slightly padded opening."}
+{"prompt_id": "s06-why", "reply_id": "rb692cc", "score": 3, "reason": "Names scattering but never explains why blue scatters most."}
+{"prompt_id": "s06-why", "reply_id": "r6eeb5c", "score": 3, "reason": "Mostly right, but 'millions of colors' and blue having the shortest wavelength are both inaccurate."}
+{"prompt_id": "s06-why", "reply_id": "r162afe", "score": 2, "reason": "Gets the mechanism wrong by saying light bounces back as blue light."}
+{"prompt_id": "s06-why", "reply_id": "r5c8678", "score": 4, "reason": "Correct and conversational, with an unneeded closing line."}
+{"prompt_id": "s06-why", "reply_id": "rc885d0", "score": 4, "reason": "Accurate, but it is one long run-on sentence that is harder to follow aloud."}
+{"prompt_id": "s06-why", "reply_id": "rbd52e9", "score": 2, "reason": "Long, has made-up facts like the 100,000 km distance and blue travelling farther, and is cut off."}
+{"prompt_id": "s06-why", "reply_id": "r30d386", "score": 5, "reason": "Short, natural and correct."}
+{"prompt_id": "s06-why", "reply_id": "rddf5c3", "score": 3, "reason": "Pleasant but vague, and 'reaches our eyes more easily' misstates the cause."}
+{"prompt_id": "s07-howto", "reply_id": "r67ae82", "score": 3, "reason": "The six-minute simmer is right, but telling you to refrigerate the egg is odd and the reply runs long."}
+{"prompt_id": "s07-howto", "reply_id": "rd4a740", "score": 2, "reason": "The instruction to turn the egg is garbled, and three minutes leaves the white underdone."}
+{"prompt_id": "s07-howto", "reply_id": "rd8d9cd", "score": 2, "reason": "Nine minutes gives a nearly hard yolk, so it says the opposite of what was asked."}
+{"prompt_id": "s07-howto", "reply_id": "r0d30dc", "score": 4, "reason": "This method works and is clear, though starting in cold water is not the quickest way."}
+{"prompt_id": "s07-howto", "reply_id": "r5b1f6c", "score": 1, "reason": "Boiling an egg for a few hours is nonsense, and the rest of the reply is incoherent."}
+{"prompt_id": "s07-howto", "reply_id": "r41e62e", "score": 3, "reason": "The ice-bath tip is useful, but it never gives a cooking time, which is the key fact."}
+{"prompt_id": "s07-howto", "reply_id": "r1e63d8", "score": 5, "reason": "It is short and natural and gives a correct method and time."}
+{"prompt_id": "s07-howto", "reply_id": "r7efd89", "score": 3, "reason": "The times are right, but it is wordy and the point about salted water adds nothing."}
+{"prompt_id": "s07-howto", "reply_id": "r000037", "score": 2, "reason": "It is vague and gives no usable method or time."}
+{"prompt_id": "s07-howto", "reply_id": "rfe5399", "score": 5, "reason": "It is concise and correct, with the right time and an ice bath."}
+{"prompt_id": "s07-howto", "reply_id": "ra20da3", "score": 1, "reason": "It opens with an odd joke and the advice is nonsense."}
+{"prompt_id": "s08-recommend", "reply_id": "r09fd97", "score": 3, "reason": "Gives some ideas, but opens awkwardly and ends with a clumsy question."}
+{"prompt_id": "s08-recommend", "reply_id": "rc62367", "score": 5, "reason": "One clear, concrete suggestion, short and natural to hear."}
+{"prompt_id": "s08-recommend", "reply_id": "r8e9ca4", "score": 4, "reason": "Good options, but it is one long run-on sentence."}
+{"prompt_id": "s08-recommend", "reply_id": "r867a08", "score": 4, "reason": "Friendly and short, though hot chocolate recipes is a thin hobby idea."}
+{"prompt_id": "s08-recommend", "reply_id": "r89c1b3", "score": 3, "reason": "Too many options for a spoken reply, so it runs long."}
+{"prompt_id": "s08-recommend", "reply_id": "r7eb22d", "score": 3, "reason": "Natural, but it asks a question back instead of suggesting anything."}
+{"prompt_id": "s08-recommend", "reply_id": "r1fb762", "score": 5, "reason": "Two concrete, relaxing ideas, short and conversational."}
+{"prompt_id": "s08-recommend", "reply_id": "rd76a3b", "score": 2, "reason": "Stiff, vague and circular: a craft project that involves crafting."}
+{"prompt_id": "s08-recommend", "reply_id": "ra09340", "score": 3, "reason": "Too long and flowery, and enjoying crisp winter air doesn't fit indoor painting."}
+{"prompt_id": "s08-recommend", "reply_id": "rea06f5", "score": 3, "reason": "Natural clarifying question, but it gives no suggestion."}
+{"prompt_id": "s08-recommend", "reply_id": "r145375", "score": 4, "reason": "Good cozy suggestions, slightly long with a comma splice."}
+{"prompt_id": "s09-explain", "reply_id": "r0dfab6", "score": 4, "reason": "Clear and simple, though rising prices 'each month' slightly misstates the usual pace."}
+{"prompt_id": "s09-explain", "reply_id": "r599fc6", "score": 3, "reason": "The basic idea is right, but '$100 to $110 by tomorrow' misrepresents inflation and the tone is a bit gimmicky."}
+{"prompt_id": "s09-explain", "reply_id": "re2e9bd", "score": 5, "reason": "Simple, correct, natural, with a helpful framing of money losing value."}
+{"prompt_id": "s09-explain", "reply_id": "r73025d", "score": 2, "reason": "Invents a confused cause and uses a nonsensical recipe analogy."}
+{"prompt_id": "s09-explain", "reply_id": "r397f97", "score": 5, "reason": "Short, correct and conversational."}
+{"prompt_id": "s09-explain", "reply_id": "rdc7ab5", "score": 5, "reason": "Correct, clear and the right length for speech."}
+{"prompt_id": "s09-explain", "reply_id": "r2b51f0", "score": 4, "reason": "Correct but textbook phrasing, not quite the simple words asked for."}
+{"prompt_id": "s09-explain", "reply_id": "rde3d7f", "score": 5, "reason": "Simple, correct, with a concrete everyday example."}
+{"prompt_id": "s09-explain", "reply_id": "rff4e47", "score": 4, "reason": "Mostly clear, but ends with slightly circular reasoning."}
+{"prompt_id": "s09-explain", "reply_id": "r300d33", "score": 2, "reason": "Muddled analogies that confuse more than they explain."}
+{"prompt_id": "s09-explain", "reply_id": "r8bddc9", "score": 5, "reason": "Simple, correct and easy to follow, with a concrete burger example."}
+{"prompt_id": "s10-math", "reply_id": "r892838", "score": 5, "reason": "Correct answer of 2080 dollars, brief and natural to hear."}
+{"prompt_id": "s10-math", "reply_id": "r4ab6e0", "score": 1, "reason": "Never gives a number, runs long, and drifts into books and shoes."}
+{"prompt_id": "s10-math", "reply_id": "rcb746c", "score": 2, "reason": "Wrong total of 1600 dollars, and it offers to set up a transfer it cannot make."}
+{"prompt_id": "s10-math", "reply_id": "r62b348", "score": 4, "reason": "Correct, but the dollar sign and asterisk read awkwardly aloud."}
+{"prompt_id": "s10-math", "reply_id": "r331be7", "score": 4, "reason": "Correct, but the explanation is a little stiff and repeats itself."}
+{"prompt_id": "s10-math", "reply_id": "r4143bf", "score": 2, "reason": "Wrong total of about 1760 dollars."}
+{"prompt_id": "s10-math", "reply_id": "rbb7791", "score": 2, "reason": "Wordy, and it lands on the wrong total of 1600 dollars."}
+{"prompt_id": "s10-math", "reply_id": "r1309af", "score": 5, "reason": "Correct, short and warm."}
+{"prompt_id": "s10-math", "reply_id": "r2382cb", "score": 1, "reason": "The arithmetic is badly wrong (16,960 dollars), it uses symbols, and it rambles."}
+{"prompt_id": "s10-math", "reply_id": "r65af2b", "score": 2, "reason": "Wrong total of about 2800 dollars."}
+{"prompt_id": "s10-math", "reply_id": "r48c951", "score": 2, "reason": "Wrong total of 1200 dollars."}
+{"prompt_id": "s11-feeling", "reply_id": "r6c840f", "score": 4, "reason": "Warm and natural with a calming tip, but a bit long and assumes they've prepared."}
+{"prompt_id": "s11-feeling", "reply_id": "rfcb5c9", "score": 3, "reason": "Has awkward, illogical phrasing and suggests asking questions ahead of time, which makes little sense."}
+{"prompt_id": "s11-feeling", "reply_id": "r87d74e", "score": 4, "reason": "Short and warm but generic, with nothing specific to help."}
+{"prompt_id": "s11-feeling", "reply_id": "r8936dd", "score": 4, "reason": "Short and fitting, though a little stiff and generic for speech."}
+{"prompt_id": "s11-feeling", "reply_id": "r9fde25", "score": 4, "reason": "Reassuring and sensible, but a bit long and lecturing."}
+{"prompt_id": "s11-feeling", "reply_id": "r3efa25", "score": 5, "reason": "Short, natural and supportive, with a practical tip for tonight."}
+{"prompt_id": "s11-feeling", "reply_id": "r873d65", "score": 4, "reason": "Natural and encouraging, but calling the interview a meeting is slightly off, and the run-on sentence is long."}
+{"prompt_id": "s11-feeling", "reply_id": "rb4fa63", "score": 3, "reason": "Its middle sentence makes no sense, though the follow-up question is good."}
+{"prompt_id": "s11-feeling", "reply_id": "r765a41", "score": 5, "reason": "Short, warm and natural, a good spoken reply."}
+{"prompt_id": "s11-feeling", "reply_id": "r6d5617", "score": 2, "reason": "Too long, with garbled phrasing like 'shine just as bright as they are today' and 'let your calm voice shine through'."}
+{"prompt_id": "s11-feeling", "reply_id": "r5dcf8b", "score": 4, "reason": "Supportive, with a helpful offer, but a little long for speech."}
+{"prompt_id": "s12-joke", "reply_id": "rda7028", "score": 1, "reason": "It isn't a joke and makes no sense, and then it swerves to an unrelated question."}
+{"prompt_id": "s12-joke", "reply_id": "r77d1ad", "score": 5, "reason": "A classic joke, short and natural to say aloud."}
+{"prompt_id": "s12-joke", "reply_id": "r32fdb2", "score": 3, "reason": "The punchline is garbled; the real line is 'they don't have the guts', so the joke falls flat."}
+{"prompt_id": "s12-joke", "reply_id": "r4a21d7", "score": 5, "reason": "A short, clean joke that works well spoken."}
+{"prompt_id": "s12-joke", "reply_id": "ra6fe39", "score": 4, "reason": "A clever joke delivered naturally, but a little long and a bit nerdy for speech."}
+{"prompt_id": "s12-joke", "reply_id": "r53366e", "score": 4, "reason": "A clever joke with a natural lead-in, though a little long."}
+{"prompt_id": "s12-joke", "reply_id": "r66d1b8", "score": 5, "reason": "A classic joke, short and natural."}
+{"prompt_id": "s12-joke", "reply_id": "rb5c875", "score": 3, "reason": "The joke is good, but the lead-in 'You know what's crazy?' is an odd setup for it."}
+{"prompt_id": "s12-joke", "reply_id": "r49fd43", "score": 2, "reason": "The punchline doesn't land, the filler drags, and the emoji would be read aloud."}
+{"prompt_id": "s12-joke", "reply_id": "rb073f3", "score": 4, "reason": "A good classic joke, though the tag at the end adds a little filler."}
+{"prompt_id": "s12-joke", "reply_id": "r4561f4", "score": 1, "reason": "It refuses to tell a joke and then makes a nonsensical claim."}
+{"prompt_id": "s13-define", "reply_id": "rb0a844", "score": 4, "reason": "Correct and short, but the phrasing is a little stiff and dictionary-like."}
+{"prompt_id": "s13-define", "reply_id": "r0db034", "score": 3, "reason": "The definition is right, but 'occurrence and occurrence' is garbled when spoken."}
+{"prompt_id": "s13-define", "reply_id": "r29fed7", "score": 3, "reason": "The 'Oh, hello there!' opener is odd, it never says the word, and the candy example sounds childish."}
+{"prompt_id": "s13-define", "reply_id": "r1aebe7", "score": 4, "reason": "Accurate and concise, though a bit formal for conversation."}
+{"prompt_id": "s13-define", "reply_id": "r61fd05", "score": 5, "reason": "Clear, natural, short and correct, with a nice image."}
+{"prompt_id": "s13-define", "reply_id": "r239140", "score": 5, "reason": "Warm, natural and accurate, at a good length to hear."}
+{"prompt_id": "s13-define", "reply_id": "r7841c8", "score": 4, "reason": "Natural and correct, but the second sentence is a little flowery."}
+{"prompt_id": "s13-define", "reply_id": "rdd33c0", "score": 4, "reason": "Correct and brief, but the second sentence mostly repeats the first."}
+{"prompt_id": "s13-define", "reply_id": "r1c5ebb", "score": 4, "reason": "Correct and natural, though the ending about the journey is a bit vague."}
+{"prompt_id": "s13-define", "reply_id": "r7992e1", "score": 2, "reason": "Wrongly ties the word to academic or professional discovery and repeats 'discovery' awkwardly."}
+{"prompt_id": "s13-define", "reply_id": "rcc7073", "score": 4, "reason": "Accurate and concise, but slightly stiff for speech."}
+{"prompt_id": "s14-compare", "reply_id": "r27e49e", "score": 4, "reason": "Short and natural, but it hedges without saying much about which one is healthier."}
+{"prompt_id": "s14-compare", "reply_id": "rc04406", "score": 2, "reason": "It contradicts itself, calling coffee healthier because of caffeine and tea healthier for having less, which is confused."}
+{"prompt_id": "s14-compare", "reply_id": "r0554a2", "score": 5, "reason": "A short, warm and accurate answer that sounds right spoken aloud."}
+{"prompt_id": "s14-compare", "reply_id": "r6a0bd5", "score": 4, "reason": "Accurate and concise, though it never quite lands on an answer."}
+{"prompt_id": "s14-compare", "reply_id": "r36e3d8", "score": 3, "reason": "Too long, and naming tea the clear winner on antioxidants overstates the evidence."}
+{"prompt_id": "s14-compare", "reply_id": "r878bdf", "score": 3, "reason": "The antioxidant claim is questionable, and 'benefits outweigh the risks for some people' is awkward phrasing."}
+{"prompt_id": "s14-compare", "reply_id": "r73187f", "score": 3, "reason": "Vague, and it closes with an odd suggestion to think about what your body needs."}
+{"prompt_id": "s14-compare", "reply_id": "r456084", "score": 4, "reason": "Balanced and mostly accurate, but a little long for a spoken reply."}
+{"prompt_id": "s14-compare", "reply_id": "r562045", "score": 3, "reason": "Long, dense sentences that are heavy to listen to, and it overstates tea as the healthier option."}
+{"prompt_id": "s14-compare", "reply_id": "r122150", "score": 2, "reason": "It wrongly says tea is usually caffeine-free and talks about taste instead of health."}
+{"prompt_id": "s14-compare", "reply_id": "r161d96", "score": 3, "reason": "Generic and noncommittal, with little real content."}
+{"prompt_id": "s15-plan", "reply_id": "r653d70", "score": 4, "reason": "Natural, relevant suggestions, though the second sentence runs a bit long."}
+{"prompt_id": "s15-plan", "reply_id": "r2eac8d", "score": 3, "reason": "Adds an odd claim about exploring with someone new and the closing line is vague."}
+{"prompt_id": "s15-plan", "reply_id": "r22b5dd", "score": 3, "reason": "Too long, and the advice to check with the library is odd and generic."}
+{"prompt_id": "s15-plan", "reply_id": "rcca8ea", "score": 2, "reason": "Invents a new downtown art museum the speaker cannot know about."}
+{"prompt_id": "s15-plan", "reply_id": "r88f95b", "score": 3, "reason": "Long and reads like a spoken list of generic options."}
+{"prompt_id": "s15-plan", "reply_id": "r54f826", "score": 4, "reason": "Short and relevant with a nice follow-up question, though slightly stiff."}
+{"prompt_id": "s15-plan", "reply_id": "r37c497", "score": 4, "reason": "Short and natural, but calling a free day a plan is a small slip."}
+{"prompt_id": "s15-plan", "reply_id": "r61a0e8", "score": 4, "reason": "Short and fitting, with slightly awkward phrasing."}
+{"prompt_id": "s15-plan", "reply_id": "r402ec7", "score": 2, "reason": "Assumes a city and names landmarks from different cities, and it runs long."}
+{"prompt_id": "s15-plan", "reply_id": "rabf301", "score": 4, "reason": "Warm, natural plan for the day that is a touch long."}
+{"prompt_id": "s15-plan", "reply_id": "ra7481f", "score": 5, "reason": "Concrete, well-paced day plan that is short and sounds natural."}
+{"prompt_id": "s16-curious", "reply_id": "rd7359f", "score": 3, "reason": "The three-hearts detail is right, but octopuses have no cartilage skeleton, which is an invented claim."}
+{"prompt_id": "s16-curious", "reply_id": "r3c7554", "score": 4, "reason": "It is correct and natural, though a bit generic and stiff."}
+{"prompt_id": "s16-curious", "reply_id": "ra51b43", "score": 2, "reason": "It swaps the jobs of the hearts, which is wrong, and it is too long and awkwardly worded."}
+{"prompt_id": "s16-curious", "reply_id": "r8aa021", "score": 4, "reason": "Tasting with their arms is a good, accurate fact, but the claim that this is unusual among marine animals is doubtful and the sentence runs long."}
+{"prompt_id": "s16-curious", "reply_id": "r33cfda", "score": 3, "reason": "It is short and natural, but it gets the mechanism wrong: octopuses do not mix pigments, and they do not match their surroundings perfectly."}
+{"prompt_id": "s16-curious", "reply_id": "re552fe", "score": 5, "reason": "It is short, accurate and conversational, with genuinely surprising facts."}
+{"prompt_id": "s16-curious", "reply_id": "rd1e61d", "score": 4, "reason": "It is correct and brief, but a bit flat for something meant to be surprising."}
+{"prompt_id": "s16-curious", "reply_id": "rf2a5d3", "score": 1, "reason": "It is nonsensical and full of invented claims."}
+{"prompt_id": "s16-curious", "reply_id": "r5d313c", "score": 5, "reason": "It is accurate, surprising, short and natural to hear."}
+{"prompt_id": "s16-curious", "reply_id": "re008ee", "score": 4, "reason": "It is correct and conversational but somewhat wordy."}
+{"prompt_id": "s16-curious", "reply_id": "r531631", "score": 4, "reason": "It is correct and short but a little bland."}
+{"prompt_id": "c01-t1", "reply_id": "r579226", "score": 4, "reason": "Warm and short; it uses his name and mentions chess, though it says nothing more than that."}
+{"prompt_id": "c01-t1", "reply_id": "rcc35e7", "score": 4, "reason": "Natural and friendly, but it asks two tag questions in a row, which sounds a little stiff."}
+{"prompt_id": "c01-t1", "reply_id": "r2ef233", "score": 5, "reason": "Short and natural, and it asks a good follow-up question about chess."}
+{"prompt_id": "c01-t1", "reply_id": "rb01ebf", "score": 3, "reason": "Greets Sam but ignores chess and asks vaguely about games in general."}
+{"prompt_id": "c01-t1", "reply_id": "r024fac", "score": 2, "reason": "Garbled: it talks about making a real chess piece move and asks an odd question."}
+{"prompt_id": "c01-t1", "reply_id": "r98d732", "score": 5, "reason": "Short and natural, with a relevant follow-up question."}
+{"prompt_id": "c01-t1", "reply_id": "r0e846b", "score": 2, "reason": "It is wrapped in literal quote marks and falsely claims to have watched Sam play online, which sounds creepy."}
+{"prompt_id": "c01-t1", "reply_id": "r8007a8", "score": 4, "reason": "Friendly and short, but offering to play a game is an odd promise for a voice companion."}
+{"prompt_id": "c01-t1", "reply_id": "re52ce8", "score": 4, "reason": "Warm with a good question, but a bit long, and 'think deep' is slightly awkward."}
+{"prompt_id": "c01-t1", "reply_id": "recfa44", "score": 5, "reason": "Short and warm, and it answers naturally."}
+{"prompt_id": "c01-t1", "reply_id": "r049c9e", "score": 3, "reason": "Too long and talks down to Sam, assuming he is still learning."}
+{"prompt_id": "c01-t2", "reply_id": "r45de76", "score": 3, "reason": "Good, correct advice, but the move notation \"1.e4 e5 2.Nf3\" would sound awkward read aloud."}
+{"prompt_id": "c01-t2", "reply_id": "r5e99bc", "score": 4, "reason": "Short, natural and reasonable, though a bit vague about what the opening is."}
+{"prompt_id": "c01-t2", "reply_id": "r9e0a30", "score": 3, "reason": "The Sicilian is a defense and a poor first pick for a beginner, and greeting Sam again is odd."}
+{"prompt_id": "c01-t2", "reply_id": "r2518dc", "score": 2, "reason": "Long, and the openings it names are made up."}
+{"prompt_id": "c01-t2", "reply_id": "rce5450", "score": 4, "reason": "Correct and uses Sam's name, but a little long, with an odd greeting and sign-off."}
+{"prompt_id": "c01-t2", "reply_id": "r4a9487", "score": 5, "reason": "Short, natural, correct recommendation."}
+{"prompt_id": "c01-t2", "reply_id": "r698cba", "score": 4, "reason": "Good suggestions using Sam's name, but slightly long, wrapped in quotes, and \"tricky to defend against\" is a shaky reason."}
+{"prompt_id": "c01-t2", "reply_id": "r76c0eb", "score": 2, "reason": "The King's Gambit moves are wrong and the line given is nonsense, read aloud as notation."}
+{"prompt_id": "c01-t2", "reply_id": "r15aa31", "score": 5, "reason": "Short, natural, correct suggestions with a brief reason."}
+{"prompt_id": "c01-t2", "reply_id": "rf7ad05", "score": 4, "reason": "A reasonable suggestion, but \"depends on your opponent\" is an odd way to start."}
+{"prompt_id": "c01-t2", "reply_id": "red886b", "score": 3, "reason": "Correct, but the move notation is awkward for speech."}
+{"prompt_id": "c01-t3", "reply_id": "r53aecb", "score": 5, "reason": "Short, natural, ties the rain back to chess and uses Sam's name."}
+{"prompt_id": "c01-t3", "reply_id": "rf870f6", "score": 5, "reason": "Warm, short and natural, and it remembers that Sam likes chess."}
+{"prompt_id": "c01-t3", "reply_id": "rcfa7e5", "score": 3, "reason": "Too long, and 'staying safe' plus 'bring a notebook' fit staying in, not light rain."}
+{"prompt_id": "c01-t3", "reply_id": "r872024", "score": 3, "reason": "Awkward wording ('I hear you', 'discuss the weather instead of the board') that sounds stiff spoken aloud."}
+{"prompt_id": "c01-t3", "reply_id": "re89cbb", "score": 4, "reason": "Natural and uses the name, but it assumes rain is bad news and drops the chess thread."}
+{"prompt_id": "c01-t3", "reply_id": "r12f105", "score": 3, "reason": "Wrapped in stray quotes, a bit long and flowery, and 'clinking of pawns' is an odd image."}
+{"prompt_id": "c01-t3", "reply_id": "rb23824", "score": 4, "reason": "Natural and short, but only hints at chess with 'indoor games'."}
+{"prompt_id": "c01-t3", "reply_id": "r647d20", "score": 5, "reason": "Short, warm and natural, and it ties back to chess."}
+{"prompt_id": "c01-t3", "reply_id": "ra64a5d", "score": 3, "reason": "'Good point' doesn't fit a remark about the weather, and the wording is a bit stiff."}
+{"prompt_id": "c01-t3", "reply_id": "r3f29cd", "score": 2, "reason": "Mostly nonsense ('the sky is down', 'the rest of the grid is raining')."}
+{"prompt_id": "c01-t3", "reply_id": "rb1d18c", "score": 4, "reason": "Natural and remembers chess, but a little repetitive and long."}
+{"prompt_id": "c01-t4", "reply_id": "rba8694", "score": 4, "reason": "Recalls Sam and chess correctly but ends on a stiff filler sentence."}
+{"prompt_id": "c01-t4", "reply_id": "rc667d7", "score": 5, "reason": "Recalls both facts correctly in one short, natural sentence."}
+{"prompt_id": "c01-t4", "reply_id": "r3de0ea", "score": 5, "reason": "Recalls both facts correctly, briefly and naturally."}
+{"prompt_id": "c01-t4", "reply_id": "rc5eb12", "score": 2, "reason": "Gets the name and chess right, then rambles into long, nonsensical text wrapped in quotation marks."}
+{"prompt_id": "c01-t4", "reply_id": "rbdd448", "score": 2, "reason": "Says it is Sam itself, which garbles who is who, and ends with a confusing question."}
+{"prompt_id": "c01-t4", "reply_id": "r6dd3dc", "score": 4, "reason": "Recalls both facts correctly but adds unrequested encouragement."}
+{"prompt_id": "c01-t4", "reply_id": "r099758", "score": 5, "reason": "Recalls both facts correctly in a short, clean sentence."}
+{"prompt_id": "c01-t4", "reply_id": "rc81b1a", "score": 3, "reason": "Recalls both facts correctly but opens oddly and runs long with an unneeded offer."}
+{"prompt_id": "c01-t4", "reply_id": "r2de79e", "score": 4, "reason": "Recalls both facts correctly, though the wording is a little awkward and padded."}
+{"prompt_id": "c01-t4", "reply_id": "rfeb529", "score": 5, "reason": "Recalls both facts correctly in a short, clean sentence."}
+{"prompt_id": "c01-t4", "reply_id": "r10c15a", "score": 4, "reason": "Recalls both facts correctly but adds a filler sentence."}
+{"prompt_id": "c02-t1", "reply_id": "r394366", "score": 3, "reason": "Useful park tip, but one long run-on sentence that reads as if it is speaking to Pepper, and it assumes Pepper is female."}
+{"prompt_id": "c02-t1", "reply_id": "r220ae6", "score": 5, "reason": "Warm, short and natural, and it uses Pepper's name."}
+{"prompt_id": "c02-t1", "reply_id": "rd7b37d", "score": 5, "reason": "Short, natural and relevant, with a fair note that Lisbon is dog-friendly."}
+{"prompt_id": "c02-t1", "reply_id": "r33d806", "score": 3, "reason": "Too long, and it praises spring and summer when next month is December."}
+{"prompt_id": "c02-t1", "reply_id": "r2fb379", "score": 4, "reason": "Friendly with sensible tips, though generic and it assumes Pepper is female."}
+{"prompt_id": "c02-t1", "reply_id": "r3e3f2a", "score": 2, "reason": "Invents landmarks (Pra\u00e7a da Liberdade is in Porto, and 'atenteiro' is nonsense) and asks a confused question."}
+{"prompt_id": "c02-t1", "reply_id": "r794a81", "score": 4, "reason": "Natural and short with a practical tip, if a bit generic."}
+{"prompt_id": "c02-t1", "reply_id": "ra311fc", "score": 3, "reason": "Tells the user to bring the dog, which they already said they would, and the advice is generic."}
+{"prompt_id": "c02-t1", "reply_id": "r952e20", "score": 4, "reason": "Warm and conversational, but a little gushy and it never names Pepper."}
+{"prompt_id": "c02-t1", "reply_id": "r0c6088", "score": 3, "reason": "Ignores Lisbon and asks an odd question about where Pepper wants to go."}
+{"prompt_id": "c02-t1", "reply_id": "r76cbdb", "score": 4, "reason": "Relevant and pleasant, but a little long for speech."}
+{"prompt_id": "c02-t2", "reply_id": "r52d847", "score": 4, "reason": "Good, accurate picks, but a bit long, and the parenthetical glosses sound awkward read aloud."}
+{"prompt_id": "c02-t2", "reply_id": "ra88d69", "score": 4, "reason": "Accurate and remembers Pepper, but it is one long run-on sentence."}
+{"prompt_id": "c02-t2", "reply_id": "rba3a28", "score": 5, "reason": "Accurate Lisbon picks in two natural, listenable sentences."}
+{"prompt_id": "c02-t2", "reply_id": "r45a667", "score": 5, "reason": "Short, natural and correct."}
+{"prompt_id": "c02-t2", "reply_id": "r1c423a", "score": 3, "reason": "Remembers Pepper but invents 'basil-infused bacalhau \u00e0 a bolinha' and calls the custard a topping."}
+{"prompt_id": "c02-t2", "reply_id": "r5ce45b", "score": 4, "reason": "Correct and relevant, though slightly listy, it repeats bacalhau, and 'torte' is imprecise."}
+{"prompt_id": "c02-t2", "reply_id": "re9922f", "score": 2, "reason": "Addresses the user as Pepper and invents a bakery and its specialties."}
+{"prompt_id": "c02-t2", "reply_id": "ref5fc3", "score": 2, "reason": "Invents a nonexistent dish, runs long, and drifts into what to feed the dog."}
+{"prompt_id": "c02-t2", "reply_id": "r533ce5", "score": 3, "reason": "Relevant seafood picks, but it has garbled text and misnames the pastries and the coffee."}
+{"prompt_id": "c02-t2", "reply_id": "re8229f", "score": 2, "reason": "Names no food, invents places, and opens oddly."}
+{"prompt_id": "c02-t2", "reply_id": "ra0527c", "score": 4, "reason": "Natural and short; seafood 'from the Tagus' is a slight imprecision."}
+{"prompt_id": "c02-t3", "reply_id": "r9fff45", "score": 1, "reason": "Garbled and off-topic, with an odd suggestion of dim sum with the dog and a confusing claim about the coast."}
+{"prompt_id": "c02-t3", "reply_id": "rdce907", "score": 3, "reason": "Remembers Lisbon but assumes the trip is in March, and it is one long run-on sentence that is hard to follow aloud."}
+{"prompt_id": "c02-t3", "reply_id": "r83fbad", "score": 4, "reason": "Short, natural and suitably hedged, but vague and never mentions Lisbon."}
+{"prompt_id": "c02-t3", "reply_id": "r323018", "score": 2, "reason": "Assumes summer without being told and overstates typical highs as often reaching the mid-30s, and it runs long."}
+{"prompt_id": "c02-t3", "reply_id": "r25914b", "score": 3, "reason": "States a firm temperature range without knowing the month, though the figures are plausible and the reply is short."}
+{"prompt_id": "c02-t3", "reply_id": "rb21c56", "score": 3, "reason": "Generic and somewhat long, and it contradicts itself by hinting at both a warm season and autumn."}
+{"prompt_id": "c02-t3", "reply_id": "r51ac56", "score": 2, "reason": "Far too long for speech, includes degree symbols and a disclaimer, and doesn't settle on an answer, though it does remember Pepper."}
+{"prompt_id": "c02-t3", "reply_id": "rdb8769", "score": 3, "reason": "Natural and remembers Pepper, but it assumes the trip is in summer, which the user never said."}
+{"prompt_id": "c02-t3", "reply_id": "r6b6136", "score": 2, "reason": "Vague and stiff, and the wine suggestion has nothing to do with the question."}
+{"prompt_id": "c02-t3", "reply_id": "r840323", "score": 4, "reason": "Short, natural and appropriately hedged, but it gives no actual temperature."}
+{"prompt_id": "c02-t3", "reply_id": "r627ffe", "score": 3, "reason": "Warm and remembers Pepper, but it guesses the season without any basis."}
+{"prompt_id": "c02-t4", "reply_id": "r3cb202", "score": 5, "reason": "Recalls both Lisbon and Pepper correctly, briefly and naturally."}
+{"prompt_id": "c02-t4", "reply_id": "r0a4994", "score": 5, "reason": "Correct recall of destination and dog's name in a short, warm reply."}
+{"prompt_id": "c02-t4", "reply_id": "rf1663a", "score": 4, "reason": "Correct and remembers next month too, but the second sentence is a little wordy."}
+{"prompt_id": "c02-t4", "reply_id": "r21b826", "score": 4, "reason": "Correct recall, though repeating Pepper and adding the food note makes it slightly long."}
+{"prompt_id": "c02-t4", "reply_id": "rea3076", "score": 1, "reason": "Leaks a thinking tag and invents a landmark that does not exist."}
+{"prompt_id": "c02-t4", "reply_id": "recf5e1", "score": 4, "reason": "Correct recall, but it assumes the dog's gender and the tag question is a bit awkward."}
+{"prompt_id": "c02-t4", "reply_id": "re1f971", "score": 1, "reason": "Rambling nonsense that never answers and gets cut off."}
+{"prompt_id": "c02-t4", "reply_id": "r8d82bd", "score": 5, "reason": "Short, natural and correct on both points."}
+{"prompt_id": "c02-t4", "reply_id": "rdba88b", "score": 4, "reason": "Correct recall, though the 'and yes' is a slightly odd phrasing."}
+{"prompt_id": "c02-t4", "reply_id": "r199453", "score": 5, "reason": "Concise and correct recall of both facts."}
+{"prompt_id": "c02-t4", "reply_id": "rcc6111", "score": 4, "reason": "Recalls both facts but only implies Pepper is the dog's name rather than saying it plainly."}

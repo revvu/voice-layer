@@ -1,0 +1,58 @@
+{
+  "v20-app-icon": {
+    "display": "flex",
+    "overflow": "clip",
+    "width": "1024px",
+    "height": "1024px",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "left": "0px",
+    "top": "0px",
+    "position": "absolute",
+    "backgroundColor": "#FFFFFF"
+  },
+  "v20-app-icon/waveform": {
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "width": "656px",
+    "height": "656px",
+    "flexShrink": "0",
+    "gap": "64px"
+  },
+  "v20-app-icon/waveform/bar-1": {
+    "width": "80px",
+    "height": "288px",
+    "flexShrink": "0",
+    "borderRadius": "40px",
+    "backgroundColor": "#1F4FFF"
+  },
+  "v20-app-icon/waveform/bar-2": {
+    "width": "80px",
+    "height": "512px",
+    "flexShrink": "0",
+    "borderRadius": "40px",
+    "backgroundColor": "#1F4FFF"
+  },
+  "v20-app-icon/waveform/bar-3": {
+    "width": "80px",
+    "height": "656px",
+    "flexShrink": "0",
+    "borderRadius": "40px",
+    "backgroundColor": "#1F4FFF"
+  },
+  "v20-app-icon/waveform/bar-4": {
+    "width": "80px",
+    "height": "512px",
+    "flexShrink": "0",
+    "borderRadius": "40px",
+    "backgroundColor": "#1F4FFF"
+  },
+  "v20-app-icon/waveform/bar-5": {
+    "width": "80px",
+    "height": "288px",
+    "flexShrink": "0",
+    "borderRadius": "40px",
+    "backgroundColor": "#1F4FFF"
+  }
+}

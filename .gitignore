@@ -1,0 +1,7 @@
+.build/
+.venv/
+.swiftpm/
+__pycache__/
+*.gguf
+app/samples/*/voice-layer/
+list.txt

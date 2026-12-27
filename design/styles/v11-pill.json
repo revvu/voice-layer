@@ -1,0 +1,104 @@
+{
+  "v11-pill": {
+    "display": "flex",
+    "overflow": "clip",
+    "width": "800px",
+    "height": "200px",
+    "flexDirection": "column",
+    "left": "2220px",
+    "top": "0px",
+    "position": "absolute",
+    "backgroundColor": "#FFFFFF"
+  },
+  "v11-pill/menu-bar": {
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "end",
+    "width": "800px",
+    "height": "28px",
+    "flexShrink": "0",
+    "paddingRight": "120px",
+    "backgroundColor": "#F4F4F4"
+  },
+  "v11-pill/menu-bar/status-item": {
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "width": "32px",
+    "height": "28px",
+    "flexShrink": 0
+  },
+  "v11-pill/menu-bar/status-item/icon-listening": {
+    "display": "inline-block",
+    "flexShrink": 0
+  },
+  "v11-pill/menu-bar/status-item/icon-listening/ring": {
+    "fill": "none",
+    "stroke": "#111111"
+  },
+  "v11-pill/menu-bar/status-item/icon-listening/core": {
+    "fill": "#111111"
+  },
+  "v11-pill/app-area": {
+    "display": "flex",
+    "flexDirection": "column",
+    "alignItems": "center",
+    "justifyContent": "space-between",
+    "width": "800px",
+    "height": "172px",
+    "paddingTop": "8px",
+    "paddingBottom": "16px",
+    "flexShrink": 0,
+    "paddingInline": "20px",
+    "backgroundColor": "#FFFFFF"
+  },
+  "v11-pill/app-area/pill": {
+    "display": "flex",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "height": "32px",
+    "flexShrink": "0",
+    "paddingInline": "16px",
+    "borderRadius": "16px",
+    "boxShadow": "#1111111F 0px 4px 16px",
+    "backgroundColor": "#FFFFFF",
+    "borderWidth": "1px",
+    "borderStyle": "solid",
+    "borderColor": "#EEEEEE"
+  },
+  "v11-pill/app-area/pill/listening-shape": {
+    "width": "20px",
+    "height": "20px",
+    "flexShrink": "0",
+    "position": "relative"
+  },
+  "v11-pill/app-area/pill/listening-shape/halo": {
+    "left": "0px",
+    "top": "0px",
+    "width": "20px",
+    "height": "20px",
+    "borderRadius": "50%",
+    "position": "absolute",
+    "backgroundColor": "#1F4FFF24"
+  },
+  "v11-pill/app-area/pill/listening-shape/core": {
+    "left": "4px",
+    "top": "4px",
+    "width": "12px",
+    "height": "12px",
+    "borderRadius": "50%",
+    "position": "absolute",
+    "backgroundColor": "#1F4FFF"
+  },
+  "v11-pill/app-area/board-label": {
+    "alignSelf": "start",
+    "fontSize": "12px",
+    "lineHeight": "16px",
+    "letterSpacing": "0.06em",
+    "textTransform": "uppercase",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 600,
+    "whiteSpace": "pre-wrap",
+    "color": "#6B6B6B"
+  }
+}

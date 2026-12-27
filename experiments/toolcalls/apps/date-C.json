@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "name": "date",
+  "command": "/Users/user/src/voice-layer/experiments/toolcalls/split_args.py",
+  "about": "date prints the current date and time; date +%A prints only the weekday.",
+  "model": "mlx-community/gemma-4-e4b-it-4bit",
+  "confirm": "never"
+}

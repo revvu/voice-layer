@@ -1,0 +1,1 @@
+{"model":"jev-1.14.0","answers":{"addressed":{"type":"noul","noul":0.05},"app":{"type":"choice","choice":"none","confidence":1.0,"probabilities":{"com.example.heron":0.0,"com.example.kestrel":0.0,"none":1.0}}},"usage":{"input_tokens":444,"output_tokens":62}}

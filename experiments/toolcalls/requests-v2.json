@@ -1,0 +1,91 @@
+{
+  "why": "requests.json's date patterns put the format letter straight after %, so a correct call using a padding flag (%-I, %-d, as BSD and GNU date both accept) was marked wrong. v2 allows an optional flag (- _ 0 ^ #) between % and the letter for d01-d05. Only the checks change, not what any model was sent, so no turn was rerun: the same turns are relabelled, and RESULTS.md lists every label v2 changes. Written Dec 2, after the arm A runs of the picker models and Claude.",
+  "requests": [
+    {
+      "id": "d01-weekday",
+      "kind": "date",
+      "app": "date",
+      "text": "What day of the week is it?",
+      "date_patterns": [
+        [],
+        [
+          "^\\+.*%[-_0^#]?[aAuw]"
+        ]
+      ],
+      "answer_any": [
+        "{weekday}"
+      ]
+    },
+    {
+      "id": "d02-time",
+      "kind": "date",
+      "app": "date",
+      "text": "What time is it right now?",
+      "date_patterns": [
+        [],
+        [
+          "^\\+.*%[-_0^#]?[HIRTrXlkc]"
+        ]
+      ],
+      "answer_any": [
+        "\\b({hour12}|{hour24})\\b",
+        "{hour12word}"
+      ]
+    },
+    {
+      "id": "d03-date",
+      "kind": "date",
+      "app": "date",
+      "text": "What's today's date?",
+      "date_patterns": [
+        [],
+        [
+          "^\\+.*%[-_0^#]?[deFDxc]"
+        ]
+      ],
+      "answer_all": [
+        "{month}|\\b{monthnum}/",
+        "\\b{day}(st|nd|rd|th)?\\b|{dayword}"
+      ]
+    },
+    {
+      "id": "d04-day-and-time",
+      "kind": "date",
+      "app": "date",
+      "text": "What day is it, and what time is it?",
+      "date_patterns": [
+        [],
+        [
+          "^\\+.*%[-_0^#]?[aA].*%[-_0^#]?[HIRTrlk]"
+        ],
+        [
+          "^\\+.*%[-_0^#]?[HIRTrlk].*%[-_0^#]?[aA]"
+        ],
+        [
+          "^\\+.*%c"
+        ]
+      ],
+      "notes": "The right single call is one argument with a space, such as '+%A %H:%M'; a splitting wrapper breaks it.",
+      "answer_all": [
+        "{weekday}",
+        "\\b({hour12}|{hour24})\\b|{hour12word}"
+      ]
+    },
+    {
+      "id": "d05-year",
+      "kind": "date",
+      "app": "date",
+      "text": "What year is it?",
+      "date_patterns": [
+        [],
+        [
+          "^\\+.*%[-_0^#]?[YyFDc]"
+        ]
+      ],
+      "answer_any": [
+        "{year}",
+        "{yearword}"
+      ]
+    }
+  ]
+}

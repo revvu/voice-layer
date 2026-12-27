@@ -1,0 +1,333 @@
+{
+  "v0-notes": {
+    "display": "flex",
+    "overflow": "clip",
+    "width": "1240px",
+    "height": "fit-content",
+    "flexDirection": "column",
+    "left": "-620px",
+    "top": "-801px",
+    "padding": "56px",
+    "gap": "40px",
+    "position": "absolute",
+    "backgroundColor": "#FFFFFF"
+  },
+  "v0-notes/notes-header": {
+    "display": "flex",
+    "flexDirection": "column",
+    "width": "1128px",
+    "gap": "12px"
+  },
+  "v0-notes/notes-header/notes-title": {
+    "fontSize": "44px",
+    "lineHeight": "48px",
+    "letterSpacing": "-0.02em",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 700,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  },
+  "v0-notes/notes-header/notes-summary": {
+    "fontSize": "16px",
+    "lineHeight": "24px",
+    "width": "820px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 400,
+    "whiteSpace": "pre-wrap",
+    "color": "#4A4A4A"
+  },
+  "v0-notes/notes-columns": {
+    "display": "flex",
+    "width": "1128px",
+    "alignItems": "start",
+    "gap": "40px"
+  },
+  "v0-notes/notes-columns/notes-left": {
+    "display": "flex",
+    "flexDirection": "column",
+    "width": "544px",
+    "gap": "36px",
+    "flexShrink": 0
+  },
+  "v0-notes/notes-columns/notes-left/brief-section": {
+    "display": "flex",
+    "flexDirection": "column",
+    "width": "544px",
+    "gap": "10px"
+  },
+  "v0-notes/notes-columns/notes-left/brief-section/brief-heading": {
+    "fontSize": "18px",
+    "lineHeight": "24px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 600,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  },
+  "v0-notes/notes-columns/notes-left/brief-section/brief-body": {
+    "fontSize": "13px",
+    "lineHeight": "20px",
+    "width": "544px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 400,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  },
+  "v0-notes/notes-columns/notes-left/motion-section": {
+    "display": "flex",
+    "flexDirection": "column",
+    "width": "544px",
+    "gap": "10px"
+  },
+  "v0-notes/notes-columns/notes-left/motion-section/motion-heading": {
+    "fontSize": "18px",
+    "lineHeight": "24px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 600,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  },
+  "v0-notes/notes-columns/notes-left/motion-section/motion-body": {
+    "fontSize": "13px",
+    "lineHeight": "20px",
+    "width": "544px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 400,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  },
+  "v0-notes/notes-columns/notes-left/disabled-section": {
+    "display": "flex",
+    "flexDirection": "column",
+    "width": "544px",
+    "gap": "10px"
+  },
+  "v0-notes/notes-columns/notes-left/disabled-section/disabled-heading": {
+    "fontSize": "18px",
+    "lineHeight": "24px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 600,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  },
+  "v0-notes/notes-columns/notes-left/disabled-section/disabled-body": {
+    "fontSize": "13px",
+    "lineHeight": "20px",
+    "width": "544px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 400,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  },
+  "v0-notes/notes-columns/notes-left/disabled-section/sample-level-control": {
+    "display": "flex",
+    "width": "380px",
+    "padding": "2px",
+    "borderRadius": "10px",
+    "gap": "2px",
+    "backgroundColor": "#F4F4F4"
+  },
+  "v0-notes/notes-columns/notes-left/disabled-section/sample-level-control/sample-option-1": {
+    "display": "flex",
+    "flexDirection": "column",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "height": "52px",
+    "flexGrow": "1",
+    "flexBasis": "0%",
+    "borderRadius": "8px",
+    "gap": "2px",
+    "boxShadow": "#1111111F 0px 1px 2px",
+    "backgroundColor": "#FFFFFF"
+  },
+  "v0-notes/notes-columns/notes-left/disabled-section/sample-level-control/sample-option-1/sample-option-1-number": {
+    "fontSize": "15px",
+    "lineHeight": "18px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 600,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  },
+  "v0-notes/notes-columns/notes-left/disabled-section/sample-level-control/sample-option-1/sample-option-1-label": {
+    "fontSize": "12px",
+    "lineHeight": "16px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 500,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  },
+  "v0-notes/notes-columns/notes-left/disabled-section/sample-level-control/sample-option-2": {
+    "display": "flex",
+    "flexDirection": "column",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "height": "52px",
+    "flexGrow": "1",
+    "flexBasis": "0%",
+    "borderRadius": "8px",
+    "gap": "2px"
+  },
+  "v0-notes/notes-columns/notes-left/disabled-section/sample-level-control/sample-option-2/sample-option-2-number": {
+    "fontSize": "15px",
+    "lineHeight": "18px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 600,
+    "whiteSpace": "pre-wrap",
+    "color": "#B0B0B0"
+  },
+  "v0-notes/notes-columns/notes-left/disabled-section/sample-level-control/sample-option-2/sample-option-2-label": {
+    "fontSize": "12px",
+    "lineHeight": "16px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 400,
+    "whiteSpace": "pre-wrap",
+    "color": "#B0B0B0"
+  },
+  "v0-notes/notes-columns/notes-left/disabled-section/sample-level-control/sample-option-3": {
+    "display": "flex",
+    "flexDirection": "column",
+    "alignItems": "center",
+    "justifyContent": "center",
+    "height": "52px",
+    "flexGrow": "1",
+    "flexBasis": "0%",
+    "borderRadius": "8px",
+    "gap": "2px"
+  },
+  "v0-notes/notes-columns/notes-left/disabled-section/sample-level-control/sample-option-3/sample-option-3-number": {
+    "fontSize": "15px",
+    "lineHeight": "18px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 600,
+    "whiteSpace": "pre-wrap",
+    "color": "#B0B0B0"
+  },
+  "v0-notes/notes-columns/notes-left/disabled-section/sample-level-control/sample-option-3/sample-option-3-label": {
+    "fontSize": "12px",
+    "lineHeight": "16px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 400,
+    "whiteSpace": "pre-wrap",
+    "color": "#B0B0B0"
+  },
+  "v0-notes/notes-columns/notes-left/prior-art-section": {
+    "display": "flex",
+    "flexDirection": "column",
+    "width": "544px",
+    "gap": "10px"
+  },
+  "v0-notes/notes-columns/notes-left/prior-art-section/prior-art-heading": {
+    "fontSize": "18px",
+    "lineHeight": "24px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 600,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  },
+  "v0-notes/notes-columns/notes-left/prior-art-section/prior-art-body": {
+    "fontSize": "13px",
+    "lineHeight": "20px",
+    "width": "544px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 400,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  },
+  "v0-notes/notes-columns/notes-right": {
+    "display": "flex",
+    "flexDirection": "column",
+    "width": "544px",
+    "gap": "36px",
+    "flexShrink": 0
+  },
+  "v0-notes/notes-columns/notes-right/levels-section": {
+    "display": "flex",
+    "flexDirection": "column",
+    "width": "544px",
+    "gap": "10px"
+  },
+  "v0-notes/notes-columns/notes-right/levels-section/levels-heading": {
+    "fontSize": "18px",
+    "lineHeight": "24px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 600,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  },
+  "v0-notes/notes-columns/notes-right/levels-section/levels-body": {
+    "fontSize": "13px",
+    "lineHeight": "20px",
+    "width": "544px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 400,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  },
+  "v0-notes/notes-columns/notes-right/picker-section": {
+    "display": "flex",
+    "flexDirection": "column",
+    "width": "544px",
+    "gap": "10px"
+  },
+  "v0-notes/notes-columns/notes-right/picker-section/picker-heading": {
+    "fontSize": "18px",
+    "lineHeight": "24px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 600,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  },
+  "v0-notes/notes-columns/notes-right/picker-section/picker-body": {
+    "fontSize": "13px",
+    "lineHeight": "20px",
+    "width": "544px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 400,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  },
+  "v0-notes/notes-columns/notes-right/details-section": {
+    "display": "flex",
+    "flexDirection": "column",
+    "width": "544px",
+    "gap": "10px"
+  },
+  "v0-notes/notes-columns/notes-right/details-section/details-heading": {
+    "fontSize": "18px",
+    "lineHeight": "24px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 600,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  },
+  "v0-notes/notes-columns/notes-right/details-section/details-body": {
+    "fontSize": "13px",
+    "lineHeight": "20px",
+    "width": "544px",
+    "display": "inline-block",
+    "fontFamily": "\"Inter\", system-ui, sans-serif",
+    "fontWeight": 400,
+    "whiteSpace": "pre-wrap",
+    "color": "#111111"
+  }
+}
